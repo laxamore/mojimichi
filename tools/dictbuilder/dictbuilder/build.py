@@ -295,7 +295,7 @@ def build(cfg: BuildConfig) -> bool:
         for req in dict.fromkeys(reqs):
             db.execute("INSERT INTO prerequisite VALUES (?,?)", (key, req))
 
-    mnemonic_count = _write_mnemonics(db, cfg.content_dir, kanji)
+    mnemonic_count = _write_mnemonics(db, cfg.content_dir, kanji, {lit: pr for lit, (pr, _) in primary.items()})
 
     # ---- metadata and attribution
     meta = {
@@ -331,7 +331,7 @@ def build(cfg: BuildConfig) -> bool:
     return True
 
 
-def _write_mnemonics(db: sqlite3.Connection, content_dir: Path, kanji: dict) -> int:
+def _write_mnemonics(db: sqlite3.Connection, content_dir: Path, kanji: dict, primary: dict[str, str | None]) -> int:
     """content/mnemonics/<lang>/*.json: {"k:生": {"meaning": "...", "reading": "...", "draft": true}}."""
     count = 0
     root = content_dir / "mnemonics"
@@ -344,9 +344,13 @@ def _write_mnemonics(db: sqlite3.Connection, content_dir: Path, kanji: dict) -> 
                     text = entry.get(kind)
                     if not text:
                         continue
-                    if key.startswith("k:") and kind == "reading" and not _reading_mnemonic_ok(text, kanji.get(key[2:])):
-                        log.warning("rejected %s reading mnemonic for %s: mentions a reading it doesn't have", lang_dir.name, key)
-                        continue
+                    if key.startswith("k:") and kind == "reading":
+                        if not _reading_mnemonic_ok(text, kanji.get(key[2:])):
+                            log.warning("rejected %s reading mnemonic for %s: mentions a reading it doesn't have", lang_dir.name, key)
+                            continue
+                        if set(re.findall("[(\uff08]([\u3040-\u30ff]+)[)\uff09]", text)) != {primary.get(key[2:])}:
+                            log.warning("rejected %s reading mnemonic for %s: doesn't teach the taught reading %s", lang_dir.name, key, primary.get(key[2:]))
+                            continue
                     db.execute(
                         "INSERT OR REPLACE INTO mnemonic VALUES (?,?,?,?,?)",
                         (key, lang_dir.name, kind, text, int(entry.get("draft", True))),
@@ -356,15 +360,14 @@ def _write_mnemonics(db: sqlite3.Connection, content_dir: Path, kanji: dict) -> 
 
 
 def _reading_mnemonic_ok(text: str, k) -> bool:
-    """Any kana quoted in a reading mnemonic must be a real reading of the kanji."""
+    """The reading a mnemonic teaches is written in parentheses, e.g. "SAY (せい)"; it must be
+    a real reading of the kanji. Kana elsewhere (example words such as 出す) is not checked."""
     if k is None:
         return False
     valid = {kata_to_hira(r).replace("-", "") for r in k.on} | {kun_stem(r) for r in k.kun}
     valid |= {kata_to_hira(r).replace(".", "").replace("-", "") for r in k.kun}
-    for run in re.findall(r"[぀-ヿ]+", text):
-        if kata_to_hira(run) not in valid:
-            return False
-    return True
+    taught = re.findall("[(\uff08]([\u3040-\u30ff]+)[)\uff09]", text)
+    return bool(taught) and all(kata_to_hira(t) in valid for t in taught)
 
 
 # --------------------------------------------------------------------------- validation

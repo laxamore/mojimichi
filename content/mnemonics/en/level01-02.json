@@ -1,0 +1,406 @@
+{
+ "c:卜": {
+  "meaning": "A stick with a little mark sticking out, like the cracks a fortune-teller reads in a heated bone. That's DIVINATION.",
+  "draft": false
+ },
+ "c:儿": {
+  "meaning": "Two strokes leaning apart at the bottom of a kanji: a pair of LEGS walking away.",
+  "draft": false
+ },
+ "c:囗": {
+  "meaning": "A big box drawn all the way around: an ENCLOSURE nothing can escape from.",
+  "draft": false
+ },
+ "c:冂": {
+  "meaning": "Three sides of a box with the bottom open, like a picture FRAME hanging on the wall.",
+  "draft": false
+ },
+ "c:亠": {
+  "meaning": "A dot on top of a flat line: the handle and LID of a pot.",
+  "draft": false
+ },
+ "c:｜": {
+  "meaning": "One straight vertical line: a plain STICK.",
+  "draft": false
+ },
+ "c:尚": {
+  "meaning": "Three little strokes crowded at the top, like the kanji 小 squeezed flat. It's SMALL (top).",
+  "draft": false
+ },
+ "c:冖": {
+  "meaning": "A roof with no chimney, spread over whatever is underneath: a COVER.",
+  "draft": false
+ },
+ "c:ハ": {
+  "meaning": "Two strokes spreading apart, the same shape as the number 八. This is EIGHT.",
+  "draft": false
+ },
+ "c:气": {
+  "meaning": "Wavy lines rising out of a pot: STEAM.",
+  "draft": false
+ },
+ "c:丶": {
+  "meaning": "Just a single drop of ink: a DOT.",
+  "draft": false
+ },
+ "c:ノ": {
+  "meaning": "One stroke sweeping down to the left, like a sword SLASH.",
+  "draft": false
+ },
+ "c:乞": {
+  "meaning": "A hunched figure with a hooked hand held out: someone who has to BEG.",
+  "draft": false
+ },
+ "c:凵": {
+  "meaning": "A box with the top missing: an OPEN BOX you can drop things into.",
+  "draft": false
+ },
+ "c:个": {
+  "meaning": "A person's arms spread like a roof over the top of a kanji: PERSON (TOP).",
+  "draft": false
+ },
+ "c:厶": {
+  "meaning": "A little closed loop, like someone curled up keeping something to themselves. It's PRIVATE.",
+  "draft": false
+ },
+ "k:一": {
+  "meaning": "A single horizontal line: ONE.",
+  "reading": "You draw ONE line and it makes you ITCHY (いち) to draw more.",
+  "draft": false
+ },
+ "k:人": {
+  "meaning": "Two legs leaning on each other, walking: a PERSON.",
+  "reading": "A PERSON pours a glass of GIN (じん).",
+  "draft": false
+ },
+ "k:日": {
+  "meaning": "A box with a line through the middle, a window with the SUN shining in: SUN, DAY.",
+  "reading": "The SUN finds its own NICHE (にち) in the sky every DAY.",
+  "draft": false
+ },
+ "k:十": {
+  "meaning": "A cross: one line for your hands and one for your feet, all TEN fingers counted.",
+  "reading": "Count TEN JEWELs (じゅう) in a cross-shaped box.",
+  "draft": false
+ },
+ "k:二": {
+  "meaning": "Two lines: TWO.",
+  "reading": "You fall on your TWO KNEEs (に).",
+  "draft": false
+ },
+ "k:大": {
+  "meaning": "A person with arms stretched as wide as they can: BIG.",
+  "reading": "Roll a BIG pair of DICE (だい).",
+  "draft": false
+ },
+ "k:三": {
+  "meaning": "ONE and TWO stacked together make THREE lines: THREE.",
+  "reading": "THREE SUNs (さん) rise at once.",
+  "draft": false
+ },
+ "k:月": {
+  "meaning": "A thin crescent with two stripes, the MOON. A full cycle of it is a MONTH.",
+  "reading": "Once a MONTH you GET (げつ) to see a full MOON.",
+  "draft": false
+ },
+ "k:五": {
+  "meaning": "A shape with FIVE strokes stacked like the number counted on one hand: FIVE.",
+  "reading": "Ready, set, GO (ご) on the count of FIVE.",
+  "draft": false
+ },
+ "k:生": {
+  "meaning": "A plant pushing up out of the ground with a new shoot: LIFE, BIRTH.",
+  "reading": "A new LIFE is born and the first thing it does is SAY (せい) hello.",
+  "draft": false
+ },
+ "k:上": {
+  "meaning": "DIVINATION on top of ONE line (the ground): the fortune points UP. ABOVE.",
+  "reading": "JOE (じょう) climbs UP to the top of the ladder.",
+  "draft": false
+ },
+ "k:四": {
+  "meaning": "LEGS locked in an ENCLOSURE: four walls, FOUR.",
+  "reading": "SHE (し) has FOUR cats.",
+  "draft": false
+ },
+ "k:九": {
+  "meaning": "A hooked arm reaching out, one short of ten: NINE.",
+  "reading": "NINE pigeons COO (く) on the roof.",
+  "draft": false
+ },
+ "k:入": {
+  "meaning": "A person leaning forward to step through a doorway: ENTER.",
+  "reading": "When you ENTER, you put yourself in: い (い) as in 入れる, to put in.",
+  "draft": false
+ },
+ "k:手": {
+  "meaning": "Lines for fingers and a wrist: a HAND.",
+  "reading": "Your HAND is て (て) in 手紙 and 上手: wave it as you say it.",
+  "draft": false
+ },
+ "k:立": {
+  "meaning": "A person standing on the ground with arms out: STAND UP.",
+  "reading": "STAND UP tall and say た (た) as in 立つ.",
+  "draft": false
+ },
+ "k:円": {
+  "meaning": "A LID and a FRAME around a STICK and ONE coin: a round YEN coin, a CIRCLE.",
+  "reading": "Your last YEN rolls in a CIRCLE until the END (えん).",
+  "draft": false
+ },
+ "k:子": {
+  "meaning": "A baby wrapped up with its arms out: CHILD.",
+  "reading": "SHE (し) is the CHILD.",
+  "draft": false
+ },
+ "k:学": {
+  "meaning": "A CHILD under a COVER with SMALL things falling on it: a schoolroom where you STUDY.",
+  "reading": "Tourists GAWK (がく) at the students who STUDY all night.",
+  "draft": false
+ },
+ "k:目": {
+  "meaning": "A face drawn sideways: an EYE.",
+  "reading": "Your EYE is め (め): blink and say it.",
+  "draft": false
+ },
+ "k:見": {
+  "meaning": "An EYE on LEGS walking around: it goes to SEE things.",
+  "reading": "SEE it with your own eyes: み (み) as in 見る.",
+  "draft": false
+ },
+ "k:八": {
+  "meaning": "Two lines spreading apart: EIGHT.",
+  "reading": "EIGHT chicks HATCH (はち) at once.",
+  "draft": false
+ },
+ "k:六": {
+  "meaning": "A LID over EIGHT: six lines in all, SIX.",
+  "reading": "SIX ROCKs (ろく) stacked in a pile.",
+  "draft": false
+ },
+ "k:下": {
+  "meaning": "ONE line on top with a STICK and DIVINATION hanging under it: pointing DOWN. BELOW.",
+  "reading": "The CAR (か) rolls DOWN the hill.",
+  "draft": false
+ },
+ "k:小": {
+  "meaning": "A stick with two tiny drops beside it: SMALL, LITTLE.",
+  "reading": "A SMALL thing is こ (こ), as in 小鳥, a little bird.",
+  "draft": false
+ },
+ "k:気": {
+  "meaning": "STEAM rising, a SLASH and a DOT, someone who has to BEG for air: SPIRIT, MIND, AIR.",
+  "reading": "Your SPIRIT is the KEY (き) to everything.",
+  "draft": false
+ },
+ "k:山": {
+  "meaning": "Three peaks rising from the ground: MOUNTAIN.",
+  "reading": "The SUN (さん) rises over the MOUNTAIN.",
+  "draft": false
+ },
+ "k:出": {
+  "meaning": "A MOUNTAIN stacked on an OPEN BOX with a STICK through it: something pushing its way OUT. EXIT.",
+  "reading": "EXIT through the door: だ (だ) as in 出す, put it out.",
+  "draft": false
+ },
+ "k:女": {
+  "meaning": "A figure kneeling gracefully with crossed arms: WOMAN.",
+  "reading": "The WOMAN goes for a JOG (じょ).",
+  "draft": false
+ },
+ "k:会": {
+  "meaning": "A PERSON (TOP) over TWO people keeping something PRIVATE: they MEET in secret.",
+  "reading": "Everyone MEETs to fly a KITE (かい).",
+  "draft": false
+ },
+ "c:彳": {
+  "meaning": "A double slash with a stick, the left half of a walking figure: a STEP.",
+  "draft": false
+ },
+ "c:夂": {
+  "meaning": "A figure dragging its feet through snow: WINTER.",
+  "draft": false
+ },
+ "c:幺": {
+  "meaning": "A little twisted loop: a SHORT THREAD.",
+  "draft": false
+ },
+ "c:刈": {
+  "meaning": "Two vertical strokes on the right side of a kanji, a blade and its edge: KNIFE (SIDE).",
+  "draft": false
+ },
+ "c:并": {
+  "meaning": "Two little strokes sticking up at the top: HORNS.",
+  "draft": false
+ },
+ "c:礼": {
+  "meaning": "The left-side form of an altar, with a dot and a sweep: ALTAR (SIDE).",
+  "draft": false
+ },
+ "c:匕": {
+  "meaning": "A curved handle and a scoop: a SPOON.",
+  "draft": false
+ },
+ "c:爿": {
+  "meaning": "A log cut down the middle, one half standing: SPLIT WOOD.",
+  "draft": false
+ },
+ "c:聿": {
+  "meaning": "A hand holding a stick upright over paper: a BRUSH.",
+  "draft": false
+ },
+ "c:宀": {
+  "meaning": "A roof with a chimney dot on top: ROOF.",
+  "draft": false
+ },
+ "k:長": {
+  "meaning": "Hair flowing down a figure's back, longer than anyone's: LONG. The one with the longest hair is the LEADER.",
+  "reading": "The LEADER orders a LONG table of CHOW (ちょう).",
+  "draft": false
+ },
+ "k:川": {
+  "meaning": "Three lines flowing down side by side: a RIVER.",
+  "reading": "A RIVER is かわ (かわ): say it while the water flows.",
+  "draft": false
+ },
+ "k:行": {
+  "meaning": "A STEP on the left and a crossroads on the right: GOING on a JOURNEY.",
+  "reading": "GOING on a JOURNEY? Grab your COAT (こう).",
+  "draft": false
+ },
+ "k:後": {
+  "meaning": "A STEP, a SHORT THREAD and WINTER: you trail BEHIND, dragging a thread through the snow. LATER.",
+  "reading": "GO (ご) on, I'll catch up LATER from BEHIND.",
+  "draft": false
+ },
+ "k:千": {
+  "meaning": "A SLASH over TEN: ten stretched out a hundred times, a THOUSAND.",
+  "reading": "A THOUSAND CENTs (せん) in a jar.",
+  "draft": false
+ },
+ "k:前": {
+  "meaning": "HORNS on top, ONE MONTH and a KNIFE (SIDE): the bull charges IN FRONT of you, BEFORE you can run.",
+  "reading": "Meditate in ZEN (ぜん) BEFORE everything else, IN FRONT of the temple.",
+  "draft": false
+ },
+ "k:今": {
+  "meaning": "A PERSON (TOP) over ONE line: one person, right here, right NOW.",
+  "reading": "NOW is the time for an ice CONE (こん).",
+  "draft": false
+ },
+ "k:水": {
+  "meaning": "A stream with drops splashing off both sides: WATER.",
+  "reading": "WATER that tastes SWEET (すい).",
+  "draft": false
+ },
+ "k:言": {
+  "meaning": "Lines of words coming out of a MOUTH: SAY.",
+  "reading": "SAY it: い (い) as in 言う.",
+  "draft": false
+ },
+ "k:口": {
+  "meaning": "A square opening: a MOUTH.",
+  "reading": "MOUTH is くち (くち): open wide and say it.",
+  "draft": false
+ },
+ "k:中": {
+  "meaning": "A STICK straight through the middle of a MOUTH: IN, INSIDE, MIDDLE.",
+  "reading": "CHEW (ちゅう) your food in the MIDDLE of your mouth.",
+  "draft": false
+ },
+ "k:高": {
+  "meaning": "A LID on a MOUTH on a FRAME on another mouth: a building stacked TALL, HIGH, and EXPENSIVE.",
+  "reading": "A TALL man in an EXPENSIVE COAT (こう).",
+  "draft": false
+ },
+ "k:土": {
+  "meaning": "A cross stuck into a line of ground: SOIL, EARTH.",
+  "reading": "The SOIL piles up against the DOOR (ど).",
+  "draft": false
+ },
+ "k:先": {
+  "meaning": "A SLASH, SOIL and LEGS: someone already walking AHEAD of you, there BEFORE you.",
+  "reading": "AHEAD is さき (さき), as in 先に, before anyone else.",
+  "draft": false
+ },
+ "k:社": {
+  "meaning": "An ALTAR (SIDE) next to SOIL: a shrine on company ground, the COMPANY.",
+  "reading": "The COMPANY started in a SHACK (しゃ).",
+  "draft": false
+ },
+ "k:北": {
+  "meaning": "A SPOON and SPLIT WOOD standing back to back, facing away from the sun: NORTH.",
+  "reading": "Hang your HOOK (ほく) on the NORTH wall.",
+  "draft": false
+ },
+ "k:木": {
+  "meaning": "A trunk with branches and roots: TREE, WOOD.",
+  "reading": "A TREE is き (き), as in 木.",
+  "draft": false
+ },
+ "k:本": {
+  "meaning": "A TREE with ONE line marking its roots, the base of things: a BOOK, the MAIN thing.",
+  "reading": "HONK (ほん) at the car while reading a BOOK.",
+  "draft": false
+ },
+ "k:書": {
+  "meaning": "A BRUSH over a DAY: you spend the day WRITING.",
+  "reading": "WRITE your name on the SHORE (しょ).",
+  "draft": false
+ },
+ "k:車": {
+  "meaning": "A cart seen from above: wheels on an axle. CAR.",
+  "reading": "Park your CAR next to the SHACK (しゃ).",
+  "draft": false
+ },
+ "k:力": {
+  "meaning": "An arm flexing its muscle: POWER, STRENGTH.",
+  "reading": "RIO (りょく) has the POWER of a superhero.",
+  "draft": false
+ },
+ "k:半": {
+  "meaning": "HORNS on top of TWO lines with a STICK cutting them: split in HALF.",
+  "reading": "Give me HALF with your HAND (はん).",
+  "draft": false
+ },
+ "k:田": {
+  "meaning": "A square field divided into four plots: RICE FIELD.",
+  "reading": "A RICE FIELD is た (た), as in 田んぼ.",
+  "draft": false
+ },
+ "k:東": {
+  "meaning": "The SUN rising behind a TREE: EAST.",
+  "reading": "Stub your TOE (とう) walking EAST into the sunrise.",
+  "draft": false
+ },
+ "k:男": {
+  "meaning": "POWER in a RICE FIELD: the one doing the heavy field work, a MALE.",
+  "reading": "The MAN starts to DANCE (だん) in the field.",
+  "draft": false
+ },
+ "k:西": {
+  "meaning": "A wine jar with a lid, the sun setting into it: WEST.",
+  "reading": "SAY (せい) goodbye to the sun in the WEST.",
+  "draft": false
+ },
+ "k:少": {
+  "meaning": "LITTLE with a SLASH cutting off a piece: even less, FEW.",
+  "reading": "Only a FEW people came to the SHOW (しょう).",
+  "draft": false
+ },
+ "k:安": {
+  "meaning": "A WOMAN under a ROOF: safe at home, RELAX. Staying home is CHEAP.",
+  "reading": "RELAX, it's just an ANT (あん).",
+  "draft": false
+ },
+ "k:同": {
+  "meaning": "A FRAME around ONE MOUTH: everyone inside says the SAME thing.",
+  "reading": "All the DOUGH (どう) is the SAME.",
+  "draft": false
+ },
+ "k:語": {
+  "meaning": "SAY, FIVE and MOUTH: five mouths saying WORDs, a whole LANGUAGE.",
+  "reading": "GO (ご) learn a new LANGUAGE.",
+  "draft": false
+ }
+}

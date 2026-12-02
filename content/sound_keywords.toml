@@ -1,0 +1,207 @@
+# Sound keywords for readings, used consistently in every reading mnemonic.
+#
+# Each reading gets one keyword per language: a word that sounds like it. Once learned,
+# "COAT" always means こう and "KOPI" always means こう, so a reading story only needs to
+# put the keyword next to the kanji's meaning. Keywords are our own.
+#
+# reading = hiragana, en = English keyword, id = Indonesian keyword
+
+[[keyword]]
+reading = "いち"
+en = "ITCHY"
+id = "ICIP"
+
+[[keyword]]
+reading = "じん"
+en = "GIN"
+id = "JIN"
+
+[[keyword]]
+reading = "にち"
+en = "NICHE"
+id = "NYICIL"
+
+[[keyword]]
+reading = "じゅう"
+en = "JEWEL"
+id = "JUARA"
+
+[[keyword]]
+reading = "に"
+en = "KNEE"
+id = "NIH"
+
+[[keyword]]
+reading = "だい"
+en = "DICE"
+id = "DAYUNG"
+
+[[keyword]]
+reading = "さん"
+en = "SUN"
+id = "SANDAL"
+
+[[keyword]]
+reading = "げつ"
+en = "GET"
+id = "GETUK"
+
+[[keyword]]
+reading = "ご"
+en = "GO"
+id = "GORENG"
+
+[[keyword]]
+reading = "せい"
+en = "SAY"
+id = "SEIMBANG"
+
+[[keyword]]
+reading = "じょう"
+en = "JOE"
+id = "JOGJA"
+
+[[keyword]]
+reading = "し"
+en = "SHE"
+id = "SIAP"
+
+[[keyword]]
+reading = "く"
+en = "COO"
+id = "KUDA"
+
+[[keyword]]
+reading = "えん"
+en = "END"
+id = "ENAK"
+
+[[keyword]]
+reading = "がく"
+en = "GAWK"
+id = "GAGAK"
+
+[[keyword]]
+reading = "はち"
+en = "HATCH"
+id = "HACI"
+
+[[keyword]]
+reading = "ろく"
+en = "ROCK"
+id = "ROKOK"
+
+[[keyword]]
+reading = "か"
+en = "CAR"
+id = "KAKI"
+
+[[keyword]]
+reading = "き"
+en = "KEY"
+id = "KIPAS"
+
+[[keyword]]
+reading = "じょ"
+en = "JOG"
+id = "JOMBLO"
+
+[[keyword]]
+reading = "かい"
+en = "KITE"
+id = "KAIL"
+
+[[keyword]]
+reading = "ちょう"
+en = "CHOW"
+id = "COKLAT"
+
+[[keyword]]
+reading = "こう"
+en = "COAT"
+id = "KOPI"
+
+[[keyword]]
+reading = "せん"
+en = "CENT"
+id = "SENAM"
+
+[[keyword]]
+reading = "ぜん"
+en = "ZEN"
+id = "ZEN"
+
+[[keyword]]
+reading = "こん"
+en = "CONE"
+id = "KONSER"
+
+[[keyword]]
+reading = "すい"
+en = "SWEET"
+id = "SUIT"
+
+[[keyword]]
+reading = "ちゅう"
+en = "CHEW"
+id = "CIUM"
+
+[[keyword]]
+reading = "ど"
+en = "DOOR"
+id = "DONAT"
+
+[[keyword]]
+reading = "しゃ"
+en = "SHACK"
+id = "SYAL"
+
+[[keyword]]
+reading = "ほく"
+en = "HOOK"
+id = "HOKI"
+
+[[keyword]]
+reading = "ほん"
+en = "HONK"
+id = "HONOR"
+
+[[keyword]]
+reading = "しょ"
+en = "SHORE"
+id = "SYOK"
+
+[[keyword]]
+reading = "りょく"
+en = "RIO"
+id = "RIO"
+
+[[keyword]]
+reading = "はん"
+en = "HAND"
+id = "HANDUK"
+
+[[keyword]]
+reading = "とう"
+en = "TOE"
+id = "TOKO"
+
+[[keyword]]
+reading = "だん"
+en = "DANCE"
+id = "DANAU"
+
+[[keyword]]
+reading = "しょう"
+en = "SHOW"
+id = "SHOW"
+
+[[keyword]]
+reading = "あん"
+en = "ANT"
+id = "ANTRE"
+
+[[keyword]]
+reading = "どう"
+en = "DOUGH"
+id = "DOA"
