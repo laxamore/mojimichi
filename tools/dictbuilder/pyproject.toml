@@ -5,6 +5,10 @@ description = "Builds Mojimichi's offline dictionary database from open Japanese
 requires-python = ">=3.11"
 dependencies = []
 
+[project.optional-dependencies]
+# Only for `dictbuilder generate-mnemonics`.
+generate = ["anthropic>=2"]
+
 [project.scripts]
 dictbuilder = "dictbuilder.__main__:main"
 

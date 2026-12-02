@@ -18,3 +18,5 @@ composeApp/src/androidMain/assets/dict.db.json
 tools/dictbuilder/cache/
 __pycache__/
 *.pyc
+tools/dictbuilder/.venv/
+tools/dictbuilder/generation-log.jsonl

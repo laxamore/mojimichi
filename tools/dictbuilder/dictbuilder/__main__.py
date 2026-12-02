@@ -37,7 +37,15 @@ def main(argv: list[str] | None = None) -> int:
     p_check = sub.add_parser("check-mnemonics", help="validate content/mnemonics against the built dict.db")
     p_check.add_argument("first", type=int, nargs="?")
     p_check.add_argument("last", type=int, nargs="?")
-    for p in (p_brief, p_check):
+    p_gen = sub.add_parser("generate-mnemonics", help="draft mnemonics with the Claude API (uses API credits)")
+    p_gen.add_argument("first", type=int)
+    p_gen.add_argument("last", type=int)
+    p_gen.add_argument("--model", default="claude-opus-5-5", choices=["claude-opus-5-5", "claude-sonnet-5-5"])
+    p_gen.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
+    p_gen.add_argument("--batch", action="store_true", help="use the Message Batches API (50%% cheaper, slower)")
+    p_gen.add_argument("--force", action="store_true", help="regenerate items that already have a mnemonic")
+
+    for p in (p_brief, p_check, p_gen):
         p.add_argument("--db", type=Path, default=DEFAULT_OUT)
 
     for p in (p_fetch, p_build):
@@ -67,6 +75,15 @@ def main(argv: list[str] | None = None) -> int:
             print(problem)
         print(f"{len(problems)} problem(s)")
         return 1 if problems else 0
+
+    if args.command == "generate-mnemonics":
+        from .generate import generate
+
+        generate(
+            args.db, DEFAULT_CONTENT, TOOL_DIR / "generation-log.jsonl", args.first, args.last,
+            model=args.model, effort=args.effort, use_batch=args.batch, force=args.force,
+        )
+        return 0
 
     if args.command == "build":
         from .build import BuildConfig, build
