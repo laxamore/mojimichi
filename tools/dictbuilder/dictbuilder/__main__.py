@@ -44,8 +44,16 @@ def main(argv: list[str] | None = None) -> int:
     p_gen.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
     p_gen.add_argument("--batch", action="store_true", help="use the Message Batches API (50%% cheaper, slower)")
     p_gen.add_argument("--force", action="store_true", help="regenerate items that already have a mnemonic")
+    p_gen.add_argument("--redo-readings", action="store_true", help="only rewrite reading mnemonics that teach an outdated reading")
 
-    for p in (p_brief, p_check, p_gen):
+    p_tr = sub.add_parser("translate-meanings", help="translate learning-path meanings to Indonesian (uses API credits)")
+    p_tr.add_argument("what", choices=["kanji", "words"])
+    p_tr.add_argument("--model", default="claude-opus-5-5", choices=["claude-opus-5-5", "claude-sonnet-5-5"])
+    p_tr.add_argument("--effort", default="medium", choices=["low", "medium", "high"])
+    p_tr.add_argument("--chunk-size", type=int, default=0, help="items per request (default: 100 kanji or 40 words)")
+    p_tr.add_argument("--limit", type=int, help="translate at most this many items (for a pilot)")
+
+    for p in (p_brief, p_check, p_gen, p_tr):
         p.add_argument("--db", type=Path, default=DEFAULT_OUT)
 
     for p in (p_fetch, p_build):
@@ -76,12 +84,21 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{len(problems)} problem(s)")
         return 1 if problems else 0
 
+    if args.command == "translate-meanings":
+        from .translate import translate
+
+        translate(
+            args.db, DEFAULT_CONTENT, TOOL_DIR / "generation-log.jsonl", args.what, args.model, args.effort,
+            args.chunk_size or (100 if args.what == "kanji" else 40), args.limit,
+        )
+        return 0
+
     if args.command == "generate-mnemonics":
         from .generate import generate
 
         generate(
             args.db, DEFAULT_CONTENT, TOOL_DIR / "generation-log.jsonl", args.first, args.last,
-            model=args.model, effort=args.effort, use_batch=args.batch, force=args.force,
+            model=args.model, effort=args.effort, use_batch=args.batch, force=args.force, redo_readings=args.redo_readings,
         )
         return 0
 

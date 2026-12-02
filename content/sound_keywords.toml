@@ -1405,3 +1405,28 @@ id = "WAIFU"
 reading = "わく"
 en = "WACKY"
 id = "WAKIL"
+
+[[keyword]]
+reading = "ぎょく"
+en = "GEOCACHE"
+id = "GIOK"
+
+[[keyword]]
+reading = "しゅつ"
+en = "SHOOTOUT"
+id = "SUTRADARA"
+
+[[keyword]]
+reading = "じゃん"
+en = "JAM"
+id = "JANGKAR"
+
+[[keyword]]
+reading = "でい"
+en = "DAY"
+id = "DEWI"
+
+[[keyword]]
+reading = "ふつ"
+en = "FUTURE"
+id = "PUTUS"

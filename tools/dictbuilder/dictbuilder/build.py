@@ -75,6 +75,23 @@ def _match_reading(rt: str, cands: dict[str, str]) -> str | None:
     return None
 
 
+# A kanji card teaches its on'yomi whenever common words use it at least this often relative to
+# the most-used reading; the kun'yomi is then learned through the kanji's vocabulary (手 the
+# word is て). Kanji whose on'yomi is barely used (込, 箱, 何) keep their kun'yomi.
+ON_READING_SHARE = 0.1
+
+
+def _taught_reading(scores: Counter, cands: dict[str, str]) -> str:
+    top = scores.most_common(1)[0][0]
+    if cands[top] == "kun":
+        ons = [(base, v) for base, v in scores.items() if cands[base] == "on"]
+        if ons:
+            base, v = max(ons, key=lambda x: x[1])
+            if v >= ON_READING_SHARE * scores[top]:
+                return base
+    return top
+
+
 def _word_weight(priority: int) -> float:
     return max(1.0, 101 - priority) if priority <= 60 else 0.2
 
@@ -159,8 +176,8 @@ def build(cfg: BuildConfig) -> bool:
     for lit, k in kanji.items():
         cands = cand_cache[lit]
         if reading_score[lit]:
-            base, _ = reading_score[lit].most_common(1)[0]
-            primary[lit] = (base, cands[base])
+            primary[lit] = (_taught_reading(reading_score[lit], cands), None)
+            primary[lit] = (primary[lit][0], cands[primary[lit][0]])
         elif k.reg_on or k.on:
             primary[lit] = (kata_to_hira((k.reg_on or k.on)[0]).replace("-", ""), "on")
         elif k.reg_kun or k.kun:

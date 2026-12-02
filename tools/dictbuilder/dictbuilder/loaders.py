@@ -69,6 +69,10 @@ def load_kanjidic(path: Path) -> dict[str, KanjiEntry]:
                 elif r["type"] == "ja_kun":
                     kun.append(r["value"])
             meanings += [m["value"] for m in group["meanings"] if m["lang"] == "en"]
+        # KANJIDIC2 also lists radical descriptions ("one radical (no.1)") as meanings. Drop them,
+        # unless that is all there is ("seal radical (no. 26)" then becomes "seal").
+        real = [m for m in meanings if "radical (no" not in m and m != "(kokuji)"]
+        meanings = real or [re.sub(r"\s*radical \(no\.?\s*\d+\)", "", m).strip() for m in meanings]
         out[c["literal"]] = KanjiEntry(
             literal=c["literal"],
             strokes=misc["strokeCounts"][0],

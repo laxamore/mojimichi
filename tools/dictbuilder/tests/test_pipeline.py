@@ -39,6 +39,17 @@ class ReadingTest(unittest.TestCase):
         self.assertEqual(_kanji_candidates(k), {"あ": "on", "つ": "kun"})
 
 
+class TaughtReadingTest(unittest.TestCase):
+    def test_on_yomi_preferred_when_used(self):
+        from collections import Counter
+        from dictbuilder.build import _taught_reading
+
+        # 入: kun い dominates, but にゅう is common too -> teach にゅう.
+        self.assertEqual(_taught_reading(Counter({"い": 87, "にゅう": 75}), {"い": "kun", "にゅう": "on"}), "にゅう")
+        # 何: か is barely used -> keep なに.
+        self.assertEqual(_taught_reading(Counter({"なに": 280, "か": 16}), {"なに": "kun", "か": "on"}), "なに")
+
+
 class PriorityTest(unittest.TestCase):
     def test_nf_band_wins(self):
         self.assertEqual(_priority_from_tags(["news1", "nf03"]), 3)

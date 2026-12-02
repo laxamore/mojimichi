@@ -244,37 +244,49 @@ def request_params(model: str, effort: str, system: str, message: str) -> dict:
     }
 
 
-def _parse(message) -> dict[str, dict]:
+def _parse_json_text(message) -> dict:
+    """The JSON object of a structured-output response."""
     if message.stop_reason == "refusal":
         raise RuntimeError(f"request declined: {getattr(message, 'stop_details', None)}")
     if message.stop_reason == "max_tokens":
         raise RuntimeError("response hit max_tokens")
-    text = next(b.text for b in message.content if b.type == "text")
-    return {row["key"]: row for row in json.loads(text)["items"]}
+    return json.loads(next(b.text for b in message.content if b.type == "text"))
 
 
-def write_level(content_dir: Path, level: int, accepted: dict[str, dict], items: list[Item]) -> None:
+def _parse(message) -> dict[str, dict]:
+    return {row["key"]: row for row in _parse_json_text(message)["items"]}
+
+
+def write_level(content_dir: Path, level: int, accepted: dict[str, dict], items: list[Item], readings_only: bool = False) -> None:
+    """Writes accepted items into the level's files, keeping entries already there. With
+    readings_only, only the reading mnemonics of existing entries are replaced."""
     for lang in ("en", "id"):
-        out = {}
+        path = content_dir / "mnemonics" / lang / f"level{level:02d}.json"
+        out = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         for it in items:
             if it.key not in accepted:
                 continue
             row = accepted[it.key]
+            if readings_only and it.key in out:
+                out[it.key]["reading"] = row[f"{lang}_reading"].strip()
+                out[it.key]["draft"] = True
+                continue
             entry = {"meaning": row[f"{lang}_meaning"].strip()}
             if it.kind == "kanji":
                 entry["reading"] = row[f"{lang}_reading"].strip()
             entry["draft"] = True
             out[it.key] = entry
-        path = content_dir / "mnemonics" / lang / f"level{level:02d}.json"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def _existing_keys(content_dir: Path) -> set[str]:
-    keys: set[str] = set()
-    for f in (content_dir / "mnemonics" / "en").glob("*.json"):
-        keys |= set(json.loads(f.read_text(encoding="utf-8")))
-    return keys
+def _existing(content_dir: Path) -> dict[str, dict[str, dict]]:
+    """lang -> key -> entry, over every mnemonic file."""
+    out: dict[str, dict[str, dict]] = {}
+    for lang in ("en", "id"):
+        for f in (content_dir / "mnemonics" / lang).glob("*.json"):
+            out.setdefault(lang, {}).update(json.loads(f.read_text(encoding="utf-8")))
+    return out
 
 
 def generate(
@@ -288,18 +300,35 @@ def generate(
     use_batch: bool = False,
     max_rounds: int = 3,
     force: bool = False,
+    redo_readings: bool = False,
 ) -> float:
     import anthropic
 
     client = anthropic.Anthropic(max_retries=4)
     db = sqlite3.connect(db_path)
     keywords = {k["reading"]: k for k in tomllib.loads((content_dir / "sound_keywords.toml").read_text(encoding="utf-8"))["keyword"]}
-    done = set() if force else _existing_keys(content_dir)
+    existing = _existing(content_dir)
+    done = set() if force else set(existing.get("en", {}))
     system = system_prompt(content_dir)
+
+    def outdated(it: Item) -> bool:
+        """A kanji whose saved reading mnemonic teaches a reading that is no longer the taught one."""
+        if it.kind != "kanji":
+            return False
+        return any(
+            it.key in existing.get(lang, {}) and TAUGHT.findall(existing[lang][it.key].get("reading", "")) != [it.primary]
+            for lang in ("en", "id")
+        )
 
     todo: dict[int, list[Item]] = {}
     for level in range(first, last + 1):
-        items = [it for it in load_items(db, keywords, level) if it.key not in done]
+        items = load_items(db, keywords, level)
+        if redo_readings:
+            items = [it for it in items if outdated(it)]
+            for it in items:
+                it.brief += f"; keep its meaning story: {existing['en'][it.key]['meaning']!r} / {existing['id'][it.key]['meaning']!r}"
+        else:
+            items = [it for it in items if it.key not in done]
         if items:
             todo[level] = items
         else:
@@ -328,7 +357,7 @@ def generate(
                     feedback[lv].pop(it.key, None)
 
     for lv, items in todo.items():
-        write_level(content_dir, lv, accepted[lv], items)
+        write_level(content_dir, lv, accepted[lv], items, readings_only=redo_readings)
         failed = {k: v for k, v in feedback[lv].items() if k not in accepted[lv]}
         log.info("level %d: %d/%d items written", lv, len(accepted[lv]), len(items))
         for k, problems in failed.items():
