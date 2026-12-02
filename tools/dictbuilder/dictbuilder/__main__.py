@@ -31,6 +31,15 @@ def main(argv: list[str] | None = None) -> int:
     p_build.add_argument("--kanji-per-level", type=int, default=30)
     p_build.add_argument("--words-per-kanji", type=int, default=3)
 
+    p_brief = sub.add_parser("brief", help="print the data needed to write mnemonics for a level range")
+    p_brief.add_argument("first", type=int)
+    p_brief.add_argument("last", type=int)
+    p_check = sub.add_parser("check-mnemonics", help="validate content/mnemonics against the built dict.db")
+    p_check.add_argument("first", type=int, nargs="?")
+    p_check.add_argument("last", type=int, nargs="?")
+    for p in (p_brief, p_check):
+        p.add_argument("--db", type=Path, default=DEFAULT_OUT)
+
     for p in (p_fetch, p_build):
         p.add_argument("--lock", type=Path, default=DEFAULT_LOCK)
         p.add_argument("--cache", type=Path, default=DEFAULT_CACHE)
@@ -43,6 +52,21 @@ def main(argv: list[str] | None = None) -> int:
             fetch_mod.update_lock(args.lock)
         fetch_mod.fetch(args.lock, args.cache)
         return 0
+
+    if args.command == "brief":
+        from .mnemonics import brief
+
+        print(brief(args.db, DEFAULT_CONTENT, args.first, args.last))
+        return 0
+
+    if args.command == "check-mnemonics":
+        from .mnemonics import check
+
+        problems = check(args.db, DEFAULT_CONTENT, args.first, args.last)
+        for problem in problems:
+            print(problem)
+        print(f"{len(problems)} problem(s)")
+        return 1 if problems else 0
 
     if args.command == "build":
         from .build import BuildConfig, build

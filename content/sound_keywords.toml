@@ -205,3 +205,1203 @@ id = "ANTRE"
 reading = "どう"
 en = "DOUGH"
 id = "DOA"
+
+[[keyword]]
+reading = "かん"
+en = "CAN"
+id = "KANTOR"
+
+[[keyword]]
+reading = "そう"
+en = "SOAP"
+id = "SOTO"
+
+[[keyword]]
+reading = "けん"
+en = "KENNEL"
+id = "KENTANG"
+
+[[keyword]]
+reading = "けい"
+en = "CAKE"
+id = "KEINGINAN"
+
+[[keyword]]
+reading = "きょう"
+en = "KYOTO"
+id = "KYOTO"
+
+[[keyword]]
+reading = "い"
+en = "EAGLE"
+id = "IKAN"
+
+[[keyword]]
+reading = "しゅう"
+en = "SHOE"
+id = "SYUKURAN"
+
+[[keyword]]
+reading = "さい"
+en = "SIGH"
+id = "SAYUR"
+
+[[keyword]]
+reading = "しん"
+en = "SHIN"
+id = "SINAR"
+
+[[keyword]]
+reading = "てい"
+en = "TAPE"
+id = "TEPI"
+
+[[keyword]]
+reading = "よう"
+en = "YOGA"
+id = "YOGA"
+
+[[keyword]]
+reading = "ふ"
+en = "FOOL"
+id = "FUTSAL"
+
+[[keyword]]
+reading = "ほう"
+en = "HOE"
+id = "HOBI"
+
+[[keyword]]
+reading = "きゅう"
+en = "CUE"
+id = "KUE"
+
+[[keyword]]
+reading = "ひ"
+en = "HE"
+id = "HIU"
+
+[[keyword]]
+reading = "ゆう"
+en = "YOU"
+id = "YUK"
+
+[[keyword]]
+reading = "りょう"
+en = "RIOT"
+id = "RIUH"
+
+[[keyword]]
+reading = "ぼう"
+en = "BOW"
+id = "BOLU"
+
+[[keyword]]
+reading = "たい"
+en = "TIE"
+id = "TAIWAN"
+
+[[keyword]]
+reading = "かく"
+en = "CACTUS"
+id = "KAKU"
+
+[[keyword]]
+reading = "じ"
+en = "JEEP"
+id = "JIP"
+
+[[keyword]]
+reading = "たん"
+en = "TAN"
+id = "TANDU"
+
+[[keyword]]
+reading = "こ"
+en = "COCOA"
+id = "KOALA"
+
+[[keyword]]
+reading = "れい"
+en = "RAY"
+id = "REL"
+
+[[keyword]]
+reading = "ぎ"
+en = "GEEK"
+id = "GILA"
+
+[[keyword]]
+reading = "そ"
+en = "SOW"
+id = "SOSIS"
+
+[[keyword]]
+reading = "おう"
+en = "OWE"
+id = "OPA"
+
+[[keyword]]
+reading = "きん"
+en = "KIN"
+id = "KINCIR"
+
+[[keyword]]
+reading = "さ"
+en = "SAW"
+id = "SABUN"
+
+[[keyword]]
+reading = "じゅん"
+en = "JUNE"
+id = "JUNI"
+
+[[keyword]]
+reading = "えい"
+en = "ACE"
+id = "EIFFEL"
+
+[[keyword]]
+reading = "げん"
+en = "GENTLE"
+id = "GENDANG"
+
+[[keyword]]
+reading = "せき"
+en = "SECTOR"
+id = "SEKITAR"
+
+[[keyword]]
+reading = "り"
+en = "REED"
+id = "RIBUT"
+
+[[keyword]]
+reading = "りん"
+en = "RINK"
+id = "RINDU"
+
+[[keyword]]
+reading = "ろう"
+en = "ROW"
+id = "ROTI"
+
+[[keyword]]
+reading = "たく"
+en = "TACO"
+id = "TAKUT"
+
+[[keyword]]
+reading = "ち"
+en = "CHEESE"
+id = "CINTA"
+
+[[keyword]]
+reading = "はい"
+en = "HIGH"
+id = "HAI"
+
+[[keyword]]
+reading = "ほ"
+en = "HOME"
+id = "HOTEL"
+
+[[keyword]]
+reading = "いん"
+en = "INK"
+id = "INTAN"
+
+[[keyword]]
+reading = "がい"
+en = "GUY"
+id = "GAIB"
+
+[[keyword]]
+reading = "しゅ"
+en = "SHOOT"
+id = "SYUTING"
+
+[[keyword]]
+reading = "そく"
+en = "SOCK"
+id = "SOKONG"
+
+[[keyword]]
+reading = "てん"
+en = "TENT"
+id = "TENDA"
+
+[[keyword]]
+reading = "ひょう"
+en = "HYENA"
+id = "HYENA"
+
+[[keyword]]
+reading = "へい"
+en = "HAY"
+id = "HEI"
+
+[[keyword]]
+reading = "りゅう"
+en = "REUNION"
+id = "REUNI"
+
+[[keyword]]
+reading = "こく"
+en = "COKE"
+id = "KOKI"
+
+[[keyword]]
+reading = "さつ"
+en = "SATCHEL"
+id = "SATPAM"
+
+[[keyword]]
+reading = "しつ"
+en = "SITCOM"
+id = "SITUS"
+
+[[keyword]]
+reading = "せつ"
+en = "SET"
+id = "SETRIKA"
+
+[[keyword]]
+reading = "はく"
+en = "HACK"
+id = "HAKIM"
+
+[[keyword]]
+reading = "ふく"
+en = "FOOT"
+id = "PUKUL"
+
+[[keyword]]
+reading = "れん"
+en = "RENT"
+id = "RENANG"
+
+[[keyword]]
+reading = "かつ"
+en = "CATS"
+id = "KATUN"
+
+[[keyword]]
+reading = "きょ"
+en = "TOKYO"
+id = "TOKYO"
+
+[[keyword]]
+reading = "けつ"
+en = "KETTLE"
+id = "KETUPAT"
+
+[[keyword]]
+reading = "さく"
+en = "SACK"
+id = "SAKU"
+
+[[keyword]]
+reading = "じゅ"
+en = "JUICE"
+id = "JUS"
+
+[[keyword]]
+reading = "ぞう"
+en = "ZONE"
+id = "ZONA"
+
+[[keyword]]
+reading = "ちん"
+en = "CHIN"
+id = "CINCIN"
+
+[[keyword]]
+reading = "ばい"
+en = "BYE"
+id = "BAIK"
+
+[[keyword]]
+reading = "ひん"
+en = "HINT"
+id = "HINGGAP"
+
+[[keyword]]
+reading = "ぼく"
+en = "BOOK"
+id = "BOKS"
+
+[[keyword]]
+reading = "らい"
+en = "RICE"
+id = "RAIH"
+
+[[keyword]]
+reading = "らん"
+en = "RUN"
+id = "RANJANG"
+
+[[keyword]]
+reading = "が"
+en = "GARLIC"
+id = "GAJAH"
+
+[[keyword]]
+reading = "がん"
+en = "GUN"
+id = "GANTENG"
+
+[[keyword]]
+reading = "しゅん"
+en = "SHUN"
+id = "SUNTIK"
+
+[[keyword]]
+reading = "と"
+en = "TOAST"
+id = "TOPI"
+
+[[keyword]]
+reading = "とく"
+en = "TOKEN"
+id = "TOKEK"
+
+[[keyword]]
+reading = "とん"
+en = "TON"
+id = "TONG"
+
+[[keyword]]
+reading = "は"
+en = "HARP"
+id = "HALO"
+
+[[keyword]]
+reading = "ふん"
+en = "FUN"
+id = "FUNGSI"
+
+[[keyword]]
+reading = "ぼ"
+en = "BOAT"
+id = "BOM"
+
+[[keyword]]
+reading = "まん"
+en = "MAN"
+id = "MANGGA"
+
+[[keyword]]
+reading = "やく"
+en = "YAK"
+id = "YAKIN"
+
+[[keyword]]
+reading = "ごう"
+en = "GOAT"
+id = "GOA"
+
+[[keyword]]
+reading = "しゃく"
+en = "SHACKLE"
+id = "SHAKE"
+
+[[keyword]]
+reading = "しゅく"
+en = "SHOOK"
+id = "SYUKUR"
+
+[[keyword]]
+reading = "しょく"
+en = "SHOCK"
+id = "SOKET"
+
+[[keyword]]
+reading = "そん"
+en = "SONG"
+id = "SONGKOK"
+
+[[keyword]]
+reading = "てき"
+en = "TEQUILA"
+id = "TEKA-TEKI"
+
+[[keyword]]
+reading = "ばん"
+en = "BUN"
+id = "BANTAL"
+
+[[keyword]]
+reading = "び"
+en = "BEE"
+id = "BIOLA"
+
+[[keyword]]
+reading = "へん"
+en = "HEN"
+id = "HENING"
+
+[[keyword]]
+reading = "めい"
+en = "MAY"
+id = "MEI"
+
+[[keyword]]
+reading = "もう"
+en = "MOW"
+id = "MOGOK"
+
+[[keyword]]
+reading = "や"
+en = "YARD"
+id = "YAYASAN"
+
+[[keyword]]
+reading = "ゆ"
+en = "YULE"
+id = "YUNANI"
+
+[[keyword]]
+reading = "よ"
+en = "YOLK"
+id = "YOYO"
+
+[[keyword]]
+reading = "よく"
+en = "YOKE"
+id = "YOGURT"
+
+[[keyword]]
+reading = "ろ"
+en = "ROPE"
+id = "RODA"
+
+[[keyword]]
+reading = "おん"
+en = "ONION"
+id = "ONTA"
+
+[[keyword]]
+reading = "くん"
+en = "KUNG-FU"
+id = "KUNCI"
+
+[[keyword]]
+reading = "ざい"
+en = "XYLOPHONE"
+id = "ZAITUN"
+
+[[keyword]]
+reading = "ぞく"
+en = "ZOOKEEPER"
+id = "ZODIAK"
+
+[[keyword]]
+reading = "だ"
+en = "DAD"
+id = "DADU"
+
+[[keyword]]
+reading = "ちく"
+en = "CHICK"
+id = "CICAK"
+
+[[keyword]]
+reading = "てつ"
+en = "TETANUS"
+id = "TETES"
+
+[[keyword]]
+reading = "のう"
+en = "NO"
+id = "NONA"
+
+[[keyword]]
+reading = "ひつ"
+en = "HIT"
+id = "HITUNG"
+
+[[keyword]]
+reading = "ぶ"
+en = "BOO"
+id = "BUAYA"
+
+[[keyword]]
+reading = "まい"
+en = "MY"
+id = "MAIN"
+
+[[keyword]]
+reading = "み"
+en = "ME"
+id = "MIE"
+
+[[keyword]]
+reading = "りょ"
+en = "TRIO"
+id = "TRIO"
+
+[[keyword]]
+reading = "るい"
+en = "RUIN"
+id = "RUWET"
+
+[[keyword]]
+reading = "わ"
+en = "WAR"
+id = "WAYANG"
+
+[[keyword]]
+reading = "あい"
+en = "EYE"
+id = "AISKRIM"
+
+[[keyword]]
+reading = "う"
+en = "OOZE"
+id = "UDANG"
+
+[[keyword]]
+reading = "えき"
+en = "ECHO"
+id = "EKOR"
+
+[[keyword]]
+reading = "ぎょう"
+en = "GYOZA"
+id = "GYOZA"
+
+[[keyword]]
+reading = "ぐ"
+en = "GOOSE"
+id = "GULA"
+
+[[keyword]]
+reading = "ぐう"
+en = "GOO"
+id = "GUA"
+
+[[keyword]]
+reading = "げき"
+en = "GECKO"
+id = "GEKO"
+
+[[keyword]]
+reading = "た"
+en = "TART"
+id = "TAS"
+
+[[keyword]]
+reading = "ちょ"
+en = "CHOKE"
+id = "COLOK"
+
+[[keyword]]
+reading = "ねん"
+en = "NEON"
+id = "NENEK"
+
+[[keyword]]
+reading = "ばく"
+en = "BACK"
+id = "BAKSO"
+
+[[keyword]]
+reading = "ばつ"
+en = "BAT"
+id = "BATIK"
+
+[[keyword]]
+reading = "べん"
+en = "BENCH"
+id = "BENSIN"
+
+[[keyword]]
+reading = "ま"
+en = "MARS"
+id = "MAMA"
+
+[[keyword]]
+reading = "めん"
+en = "MEN"
+id = "MENTEGA"
+
+[[keyword]]
+reading = "ら"
+en = "RAFT"
+id = "RAKIT"
+
+[[keyword]]
+reading = "らく"
+en = "RACKET"
+id = "RAKUS"
+
+[[keyword]]
+reading = "れつ"
+en = "LETTUCE"
+id = "RETAK"
+
+[[keyword]]
+reading = "あ"
+en = "APPLE"
+id = "APEL"
+
+[[keyword]]
+reading = "あく"
+en = "ACORN"
+id = "AKU"
+
+[[keyword]]
+reading = "うん"
+en = "UNCLE"
+id = "UNTUNG"
+
+[[keyword]]
+reading = "え"
+en = "EGG"
+id = "ES"
+
+[[keyword]]
+reading = "えつ"
+en = "ETCH"
+id = "ETNIK"
+
+[[keyword]]
+reading = "おく"
+en = "OAK"
+id = "OKE"
+
+[[keyword]]
+reading = "きゃく"
+en = "KAYAK"
+id = "KAYAK"
+
+[[keyword]]
+reading = "きょく"
+en = "KIOSK"
+id = "KIOS"
+
+[[keyword]]
+reading = "ぐん"
+en = "GOON"
+id = "GUNTING"
+
+[[keyword]]
+reading = "げい"
+en = "GAME"
+id = "GEISHA"
+
+[[keyword]]
+reading = "ざ"
+en = "PIZZA"
+id = "ZAMAN"
+
+[[keyword]]
+reading = "すう"
+en = "SOUP"
+id = "SUSU"
+
+[[keyword]]
+reading = "ずい"
+en = "ZUMBA"
+id = "ZUMBA"
+
+[[keyword]]
+reading = "ちょく"
+en = "CHOCK"
+id = "COKOT"
+
+[[keyword]]
+reading = "でん"
+en = "DEN"
+id = "DENDA"
+
+[[keyword]]
+reading = "どん"
+en = "DON"
+id = "DONGENG"
+
+[[keyword]]
+reading = "なん"
+en = "NUN"
+id = "NANAS"
+
+[[keyword]]
+reading = "にん"
+en = "NINJA"
+id = "NINJA"
+
+[[keyword]]
+reading = "びょう"
+en = "BIOLOGY"
+id = "BIOSKOP"
+
+[[keyword]]
+reading = "びん"
+en = "BIN"
+id = "BINTANG"
+
+[[keyword]]
+reading = "へき"
+en = "HECK"
+id = "HEKTAR"
+
+[[keyword]]
+reading = "べつ"
+en = "BET"
+id = "BETIS"
+
+[[keyword]]
+reading = "まつ"
+en = "MAT"
+id = "MATRAS"
+
+[[keyword]]
+reading = "む"
+en = "MOO"
+id = "MUSIK"
+
+[[keyword]]
+reading = "もん"
+en = "MONSTER"
+id = "MONYET"
+
+[[keyword]]
+reading = "りつ"
+en = "BLITZ"
+id = "RITSLETING"
+
+[[keyword]]
+reading = "れき"
+en = "WRECK"
+id = "REKOR"
+
+[[keyword]]
+reading = "わん"
+en = "WAND"
+id = "WANGI"
+
+[[keyword]]
+reading = "あつ"
+en = "ATLAS"
+id = "ATLET"
+
+[[keyword]]
+reading = "いく"
+en = "ICKY"
+id = "IKUT"
+
+[[keyword]]
+reading = "お"
+en = "OATS"
+id = "OBAT"
+
+[[keyword]]
+reading = "きく"
+en = "KICK"
+id = "KIKIR"
+
+[[keyword]]
+reading = "きつ"
+en = "KIT"
+id = "KITA"
+
+[[keyword]]
+reading = "ぎゃく"
+en = "JACKAL"
+id = "JAKET"
+
+[[keyword]]
+reading = "ぎょ"
+en = "GEODE"
+id = "GEOGRAFI"
+
+[[keyword]]
+reading = "ぎん"
+en = "GINGER"
+id = "GINJAL"
+
+[[keyword]]
+reading = "くつ"
+en = "COOTIE"
+id = "KUTU"
+
+[[keyword]]
+reading = "ざつ"
+en = "ZAP"
+id = "ZAT"
+
+[[keyword]]
+reading = "ざん"
+en = "ZANY"
+id = "ZAMRUD"
+
+[[keyword]]
+reading = "しき"
+en = "SKI"
+id = "SIKAT"
+
+[[keyword]]
+reading = "じく"
+en = "JIGSAW"
+id = "JIGSAW"
+
+[[keyword]]
+reading = "じつ"
+en = "JITTER"
+id = "JITU"
+
+[[keyword]]
+reading = "じゃ"
+en = "JAR"
+id = "JAHE"
+
+[[keyword]]
+reading = "じゃく"
+en = "JACKET"
+id = "JAKARTA"
+
+[[keyword]]
+reading = "じゅく"
+en = "JUKEBOX"
+id = "JUKIR"
+
+[[keyword]]
+reading = "じゅつ"
+en = "JUJITSU"
+id = "JUTA"
+
+[[keyword]]
+reading = "ず"
+en = "ZOO"
+id = "ZUKINI"
+
+[[keyword]]
+reading = "だつ"
+en = "DART"
+id = "DATAR"
+
+[[keyword]]
+reading = "ちつ"
+en = "CHEETAH"
+id = "CITRA"
+
+[[keyword]]
+reading = "ちゃく"
+en = "CHUCK"
+id = "CAKWE"
+
+[[keyword]]
+reading = "つい"
+en = "TWEET"
+id = "TWEET"
+
+[[keyword]]
+reading = "つう"
+en = "TSUNAMI"
+id = "TSUNAMI"
+
+[[keyword]]
+reading = "どく"
+en = "DOCK"
+id = "DOKTER"
+
+[[keyword]]
+reading = "な"
+en = "NACHOS"
+id = "NASI"
+
+[[keyword]]
+reading = "ない"
+en = "NIGHT"
+id = "NAIK"
+
+[[keyword]]
+reading = "ね"
+en = "NET"
+id = "NETRAL"
+
+[[keyword]]
+reading = "はつ"
+en = "HATS"
+id = "HAT-TRICK"
+
+[[keyword]]
+reading = "ば"
+en = "BAR"
+id = "BAJU"
+
+[[keyword]]
+reading = "ふう"
+en = "FOOD"
+id = "FUTON"
+
+[[keyword]]
+reading = "ぶつ"
+en = "BOOTS"
+id = "BUTIK"
+
+[[keyword]]
+reading = "ぶん"
+en = "BOON"
+id = "BUNGA"
+
+[[keyword]]
+reading = "ぼつ"
+en = "BOTTLE"
+id = "BOTOL"
+
+[[keyword]]
+reading = "ぼん"
+en = "BONE"
+id = "BONEKA"
+
+[[keyword]]
+reading = "まく"
+en = "MACKEREL"
+id = "MAKARONI"
+
+[[keyword]]
+reading = "みつ"
+en = "MITT"
+id = "MITRA"
+
+[[keyword]]
+reading = "みょう"
+en = "MEOW"
+id = "MEONG"
+
+[[keyword]]
+reading = "みん"
+en = "MINT"
+id = "MINYAK"
+
+[[keyword]]
+reading = "りゃく"
+en = "RACCOON"
+id = "RIAK"
+
+[[keyword]]
+reading = "いき"
+en = "IKEBANA"
+id = "IKLAN"
+
+[[keyword]]
+reading = "いつ"
+en = "IT"
+id = "ITIK"
+
+[[keyword]]
+reading = "うつ"
+en = "UTOPIA"
+id = "UTUS"
+
+[[keyword]]
+reading = "おつ"
+en = "OTTER"
+id = "OTOT"
+
+[[keyword]]
+reading = "かっ"
+en = "CUT"
+id = "KAPAL"
+
+[[keyword]]
+reading = "きち"
+en = "KITCHEN"
+id = "KICAU"
+
+[[keyword]]
+reading = "ぎゅう"
+en = "GUITAR"
+id = "GITAR"
+
+[[keyword]]
+reading = "くう"
+en = "COOL"
+id = "KUANTUM"
+
+[[keyword]]
+reading = "け"
+en = "KEG"
+id = "KECAP"
+
+[[keyword]]
+reading = "こつ"
+en = "COT"
+id = "KOTA"
+
+[[keyword]]
+reading = "ごく"
+en = "GO-KART"
+id = "GOKIL"
+
+[[keyword]]
+reading = "しち"
+en = "SHEET"
+id = "SICILIA"
+
+[[keyword]]
+reading = "じょく"
+en = "JOCKEY"
+id = "JOKI"
+
+[[keyword]]
+reading = "す"
+en = "SUE"
+id = "SUP"
+
+[[keyword]]
+reading = "すん"
+en = "SOON"
+id = "SUNDA"
+
+[[keyword]]
+reading = "せ"
+en = "SELL"
+id = "SEPEDA"
+
+[[keyword]]
+reading = "ぜ"
+en = "ZEBRA"
+id = "ZEBRA"
+
+[[keyword]]
+reading = "ぜい"
+en = "ZEITGEIST"
+id = "ZEITGEIST"
+
+[[keyword]]
+reading = "ぜつ"
+en = "JETS"
+id = "ZETA"
+
+[[keyword]]
+reading = "そつ"
+en = "SOOT"
+id = "SOTONG"
+
+[[keyword]]
+reading = "たつ"
+en = "TATTOO"
+id = "TATO"
+
+[[keyword]]
+reading = "だく"
+en = "DUCK"
+id = "DAKI"
+
+[[keyword]]
+reading = "ちゃ"
+en = "CHAI"
+id = "CABAI"
+
+[[keyword]]
+reading = "とつ"
+en = "TOTE"
+id = "TOTAL"
+
+[[keyword]]
+reading = "なつ"
+en = "NUTS"
+id = "NATA"
+
+[[keyword]]
+reading = "にく"
+en = "NICKEL"
+id = "NIKEL"
+
+[[keyword]]
+reading = "にゅう"
+en = "NEW"
+id = "NYUT"
+
+[[keyword]]
+reading = "にょう"
+en = "GNOME"
+id = "NYONYA"
+
+[[keyword]]
+reading = "ねい"
+en = "NAY"
+id = "NEKAT"
+
+[[keyword]]
+reading = "ねつ"
+en = "NETTLE"
+id = "NETIZEN"
+
+[[keyword]]
+reading = "ひき"
+en = "HICCUP"
+id = "HIKAYAT"
+
+[[keyword]]
+reading = "ひゃく"
+en = "HYACINTH"
+id = "HIASAN"
+
+[[keyword]]
+reading = "べい"
+en = "BAY"
+id = "BEIJING"
+
+[[keyword]]
+reading = "みゃく"
+en = "MIAMI"
+id = "MIAMI"
+
+[[keyword]]
+reading = "めつ"
+en = "METAL"
+id = "METEOR"
+
+[[keyword]]
+reading = "も"
+en = "MORE"
+id = "MOTOR"
+
+[[keyword]]
+reading = "もく"
+en = "MOCK"
+id = "MOKA"
+
+[[keyword]]
+reading = "もち"
+en = "MOCHI"
+id = "MOCHI"
+
+[[keyword]]
+reading = "ゆい"
+en = "YUAN"
+id = "YUAN"
+
+[[keyword]]
+reading = "らつ"
+en = "RAT"
+id = "RATU"
+
+[[keyword]]
+reading = "りく"
+en = "RICKSHAW"
+id = "RIKSA"
+
+[[keyword]]
+reading = "る"
+en = "ROOF"
+id = "RUSUH"
+
+[[keyword]]
+reading = "ろん"
+en = "LONDON"
+id = "LONTONG"
+
+[[keyword]]
+reading = "わい"
+en = "WHY"
+id = "WAIFU"
+
+[[keyword]]
+reading = "わく"
+en = "WACKY"
+id = "WAKIL"
