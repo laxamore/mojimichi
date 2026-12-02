@@ -115,6 +115,8 @@ def build_path(
     # A short last level in a tier (fewer than half the usual kanji) joins the level before it.
     for tier in set(TIER.values()):
         tier_levels = Counter(kanji_level[l] for l in order if TIER[path_kanji[l].kanji_set] == tier)
+        if not tier_levels:
+            continue
         last = max(tier_levels)
         if tier_levels[last] < kanji_per_level / 2 and last - 1 in tier_levels:
             for l in order:

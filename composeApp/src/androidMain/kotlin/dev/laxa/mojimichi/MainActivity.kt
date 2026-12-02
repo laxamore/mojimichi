@@ -11,26 +11,38 @@ import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.ContextCompat
 import dev.laxa.mojimichi.platform.ActivityDocumentPicker
+import dev.laxa.mojimichi.platform.ActivityPermissions
 import dev.laxa.mojimichi.platform.ExternalLookup
+import dev.laxa.mojimichi.platform.Permissions
 import dev.laxa.mojimichi.ui.App
 import org.koin.android.ext.android.inject
 
-class MainActivity : ComponentActivity() {
+class MainActivity : ComponentActivity(), Permissions {
     private val picker: ActivityDocumentPicker by inject()
     private val lookup: ExternalLookup by inject()
+    private val permissionHolder: ActivityPermissions by inject()
     private val notificationPermission = registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         picker.attach(this)
+        permissionHolder.activity = this
         handle(intent)
+        setContent { App() }
+    }
+
+    override fun onDestroy() {
+        if (permissionHolder.activity === this) permissionHolder.activity = null
+        super.onDestroy()
+    }
+
+    override fun requestNotifications() {
         if (Build.VERSION.SDK_INT >= 33 &&
             ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) {
             notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
         }
-        setContent { App() }
     }
 
     override fun onNewIntent(intent: Intent) {

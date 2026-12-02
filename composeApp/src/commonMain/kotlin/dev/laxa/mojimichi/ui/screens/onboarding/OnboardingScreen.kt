@@ -29,6 +29,7 @@ import dev.laxa.mojimichi.data.backup.BackupProblem
 import dev.laxa.mojimichi.data.backup.RestoreMode
 import dev.laxa.mojimichi.data.user.SettingsRepository
 import dev.laxa.mojimichi.platform.DocumentPicker
+import dev.laxa.mojimichi.platform.Permissions
 import dev.laxa.mojimichi.study.StudyService
 import dev.laxa.mojimichi.ui.components.ColSpacer
 import dev.laxa.mojimichi.ui.components.JText
@@ -48,12 +49,14 @@ fun OnboardingScreen() {
     val backup = koinInject<BackupManager>()
     val picker = koinInject<DocumentPicker>()
     val study = koinInject<StudyService>()
+    val permissions = koinInject<Permissions>()
     val scope = rememberCoroutineScope()
     val current by settings.settings.collectAsState(initial = null)
     val s = LocalStrings.current
     var error by remember { mutableStateOf<String?>(null) }
 
     fun finish(placement: Boolean) = scope.launch {
+        permissions.requestNotifications()
         settings.update { it.copy(onboarded = true, pendingPlacement = placement) }
         study.sync()
     }

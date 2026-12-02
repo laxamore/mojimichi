@@ -198,6 +198,14 @@ class ActivityDocumentPicker(private val context: Context) : DocumentPicker {
     }
 }
 
+/** Forwards permission requests to the running activity (requests need an activity). */
+class ActivityPermissions : Permissions {
+    var activity: Permissions? = null
+    override fun requestNotifications() {
+        activity?.requestNotifications()
+    }
+}
+
 class AndroidLinks(private val context: Context) : Links {
     override fun open(url: String) {
         runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }

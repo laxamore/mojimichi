@@ -6,6 +6,7 @@ import dev.laxa.mojimichi.core.model.Lang
 import dev.laxa.mojimichi.data.user.AppSettings
 import dev.laxa.mojimichi.data.user.UserDatabase
 import dev.laxa.mojimichi.platform.ActivityDocumentPicker
+import dev.laxa.mojimichi.platform.ActivityPermissions
 import dev.laxa.mojimichi.platform.AndroidBackupStorage
 import dev.laxa.mojimichi.platform.AndroidCameraCapture
 import dev.laxa.mojimichi.platform.AndroidDictionaryInstaller
@@ -18,6 +19,7 @@ import dev.laxa.mojimichi.platform.DocumentPicker
 import dev.laxa.mojimichi.platform.HandwritingRecognizer
 import dev.laxa.mojimichi.platform.Links
 import dev.laxa.mojimichi.platform.MlKitHandwriting
+import dev.laxa.mojimichi.platform.Permissions
 import dev.laxa.mojimichi.platform.ReminderScheduler
 import dev.laxa.mojimichi.platform.SpeechService
 import dev.laxa.mojimichi.platform.WorkReminders
@@ -40,5 +42,6 @@ val androidModule = module {
     single<BackupStorage> { AndroidBackupStorage(androidContext()) }
     single { ActivityDocumentPicker(androidContext()) } bind DocumentPicker::class
     single<Links> { AndroidLinks(androidContext()) }
+    single { ActivityPermissions() } bind Permissions::class
     single<CameraTextCapture> { AndroidCameraCapture() }
 }

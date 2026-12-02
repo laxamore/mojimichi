@@ -62,6 +62,12 @@ interface DocumentPicker {
     fun pickFolder(onResult: (String?) -> Unit)
 }
 
+/** Asks for runtime permissions at the moment they become useful. */
+interface Permissions {
+    /** Review reminders: asked when onboarding finishes, not on first launch. */
+    fun requestNotifications()
+}
+
 /** Opens links in the browser and shares text. */
 interface Links {
     fun open(url: String)
