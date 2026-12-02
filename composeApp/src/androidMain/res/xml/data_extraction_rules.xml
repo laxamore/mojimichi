@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: back up progress and settings (user.db) but never the bundled dictionary,
+     which would push app data past Auto Backup's 25 MB limit and stop backups entirely. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="user.db" />
+        <include domain="file" path="snapshots/" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="user.db" />
+        <include domain="file" path="snapshots/" />
+    </device-transfer>
+</data-extraction-rules>

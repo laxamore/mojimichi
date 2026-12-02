@@ -1,0 +1,47 @@
+-- Every answer that changed a card. The full history lets backups merge (by uuid) and lets
+-- card states be rebuilt by replaying it.
+CREATE TABLE review_log (
+    uuid TEXT NOT NULL PRIMARY KEY,
+    item_key TEXT NOT NULL,
+    skill TEXT NOT NULL,
+    at INTEGER NOT NULL,
+    grade INTEGER NOT NULL,             -- 1 again, 2 hard, 3 good, 4 easy
+    kind TEXT NOT NULL,                 -- 'lesson' | 'review' | 'exam' | 'verify' | 'check'
+    elapsed_days REAL NOT NULL,
+    scheduled_days REAL NOT NULL,
+    duration_ms INTEGER NOT NULL,
+    meaning_wrong INTEGER NOT NULL,
+    reading_wrong INTEGER NOT NULL,
+    stroke_misses INTEGER NOT NULL
+);
+
+CREATE INDEX review_log_at ON review_log(at);
+CREATE INDEX review_log_item ON review_log(item_key, skill, at);
+
+insert:
+INSERT OR IGNORE INTO review_log VALUES ?;
+
+all:
+SELECT * FROM review_log ORDER BY at, uuid;
+
+since:
+SELECT * FROM review_log WHERE at >= ? ORDER BY at;
+
+forItem:
+SELECT * FROM review_log WHERE item_key = ? ORDER BY at;
+
+count:
+SELECT COUNT(*) FROM review_log;
+
+countByDay:
+SELECT (at - :offset) / 86400000 AS day, COUNT(*) AS reviews, SUM(CASE WHEN grade > 1 THEN 1 ELSE 0 END) AS correct
+FROM review_log
+WHERE at >= :from AND kind IN ('review', 'verify')
+GROUP BY day
+ORDER BY day;
+
+lastAt:
+SELECT MAX(at) FROM review_log;
+
+deleteAll:
+DELETE FROM review_log;

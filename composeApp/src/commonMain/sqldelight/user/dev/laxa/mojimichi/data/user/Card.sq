@@ -1,0 +1,78 @@
+-- One card per item and skill. A card exists once its item is unlocked.
+CREATE TABLE card (
+    item_key TEXT NOT NULL,             -- c:<id> | k:<kanji> | w:<ent_seq>:<form>
+    skill TEXT NOT NULL,                -- 'recognition' | 'writing'
+    item_type TEXT NOT NULL,            -- 'component' | 'kanji' | 'word'
+    level INTEGER,                      -- path level, NULL for items added from the dictionary
+    state TEXT NOT NULL,                -- 'lesson' | 'learning' | 'review' | 'relearning' | 'verify' | 'suspended'
+    stability REAL,
+    difficulty REAL,
+    due INTEGER,                        -- epoch millis, NULL while waiting for its lesson
+    last_review INTEGER,
+    learning_step INTEGER NOT NULL DEFAULT 0,
+    reps INTEGER NOT NULL DEFAULT 0,
+    lapses INTEGER NOT NULL DEFAULT 0,
+    leech INTEGER NOT NULL DEFAULT 0,
+    passed INTEGER NOT NULL DEFAULT 0,  -- reached Guru or was proven in an exam: counts for unlocking
+    unlocked_at INTEGER NOT NULL,
+    started_at INTEGER,
+    cached_text TEXT NOT NULL,          -- display text, kept in case the item leaves the dictionary
+    PRIMARY KEY (item_key, skill)
+);
+
+CREATE INDEX card_due ON card(state, due);
+CREATE INDEX card_level ON card(level);
+
+upsert:
+INSERT OR REPLACE INTO card VALUES ?;
+
+byKey:
+SELECT * FROM card WHERE item_key = ? AND skill = ?;
+
+forItem:
+SELECT * FROM card WHERE item_key = ?;
+
+all:
+SELECT * FROM card;
+
+passedKeys:
+SELECT item_key FROM card WHERE skill = 'recognition' AND passed = 1;
+
+dueBefore:
+SELECT * FROM card
+WHERE state IN ('learning', 'review', 'relearning', 'verify') AND due <= :now
+ORDER BY due;
+
+dueCount:
+SELECT COUNT(*) FROM card WHERE state IN ('learning', 'review', 'relearning', 'verify') AND due <= :now;
+
+lessonQueue:
+SELECT * FROM card WHERE state = 'lesson' AND skill = 'recognition'
+ORDER BY CASE item_type WHEN 'component' THEN 0 WHEN 'kanji' THEN 1 ELSE 2 END, level, unlocked_at;
+
+lessonCount:
+SELECT COUNT(*) FROM card WHERE state = 'lesson' AND skill = 'recognition';
+
+writingLessonQueue:
+SELECT * FROM card WHERE state = 'lesson' AND skill = 'writing' ORDER BY level, unlocked_at;
+
+upcomingDue:
+SELECT due FROM card WHERE state IN ('learning', 'review', 'relearning', 'verify') AND due > :from AND due <= :to;
+
+inLevel:
+SELECT * FROM card WHERE level = ?;
+
+startedToday:
+SELECT COUNT(*) FROM card WHERE started_at >= :dayStart AND skill = 'recognition';
+
+verifiedToday:
+SELECT COUNT(*) FROM review_log WHERE kind = 'verify' AND at >= :dayStart;
+
+leeches:
+SELECT * FROM card WHERE leech = 1 AND state != 'suspended';
+
+delete:
+DELETE FROM card WHERE item_key = ? AND skill = ?;
+
+deleteAll:
+DELETE FROM card;

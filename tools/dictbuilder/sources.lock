@@ -1,0 +1,126 @@
+{
+  "generated": "2026-12-02T21:01:53+00:00",
+  "sources": {
+    "jmdict": {
+      "version": "3.6.2+20261201004531",
+      "license": "CC BY-SA 4.0",
+      "rolling": false,
+      "files": [
+        {
+          "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261201004531/jmdict-examples-eng-3.6.2%2B20261201004531.json.zip",
+          "file": "jmdict-examples-eng-3.6.2+20261201004531.json.zip",
+          "sha256": "c7119f1d8f179f0263f7aa3d72a2abb172ca989075b6ab1cdff15fcc5d3247f1"
+        }
+      ]
+    },
+    "jmdict_priority": {
+      "version": "2026-12-02",
+      "license": "CC BY-SA 4.0",
+      "rolling": true,
+      "files": [
+        {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+          "file": "JMdict_e.gz",
+          "sha256": "7210afb93380e3b543d2c3830770d373429e53645cf807d7a17838071ff1c27c"
+        }
+      ]
+    },
+    "kanjidic": {
+      "version": "3.6.2+20261201004531",
+      "license": "CC BY-SA 4.0",
+      "rolling": false,
+      "files": [
+        {
+          "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261201004531/kanjidic2-en-3.6.2%2B20261201004531.json.zip",
+          "file": "kanjidic2-en-3.6.2+20261201004531.json.zip",
+          "sha256": "f931e5bc830398607b886cc276ab7872cc6a88030ee039c09723a879ad3ff763"
+        }
+      ]
+    },
+    "kradfile": {
+      "version": "3.6.2+20261201004531",
+      "license": "CC BY-SA 4.0",
+      "rolling": false,
+      "files": [
+        {
+          "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261201004531/kradfile-3.6.2%2B20261201004531.json.zip",
+          "file": "kradfile-3.6.2+20261201004531.json.zip",
+          "sha256": "2bcad1ba6095c593fb61cd0a0b3f883104dbea6f9919a87a9082046fa08b48a7"
+        }
+      ]
+    },
+    "radkfile": {
+      "version": "3.6.2+20261201004531",
+      "license": "CC BY-SA 4.0",
+      "rolling": false,
+      "files": [
+        {
+          "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261201004531/radkfile-3.6.2%2B20261201004531.json.zip",
+          "file": "radkfile-3.6.2+20261201004531.json.zip",
+          "sha256": "52954896310977c98fdaf397af95efd5a61d5a306fa6628d4528c928d96de4bf"
+        }
+      ]
+    },
+    "furigana": {
+      "version": "2.3.1+2026-11-25",
+      "license": "CC BY-SA 4.0",
+      "rolling": false,
+      "files": [
+        {
+          "url": "https://github.com/Doublevil/JmdictFurigana/releases/download/2.3.1%2B2026-11-25/JmdictFurigana.json.zip",
+          "file": "JmdictFurigana.json.zip",
+          "sha256": "6d35f54965f66c6a27bdea4b75ce1edd0fc4f9f7e6f773403fb297377ea315e8"
+        }
+      ]
+    },
+    "kanjivg": {
+      "version": "r20260714",
+      "license": "CC BY-SA 3.0",
+      "rolling": false,
+      "files": [
+        {
+          "url": "https://github.com/KanjiVG/kanjivg/releases/download/r20260714/kanjivg-20260714.xml.gz",
+          "file": "kanjivg-20260714.xml.gz",
+          "sha256": "d4a8e5e11533fe6a5d81a158b2c153964322641d2982c90a919461f3c06dca6b"
+        }
+      ]
+    },
+    "kanjium": {
+      "version": "9ebca4589565c696e7c39e089e2e928ad65f678c",
+      "license": "CC BY-SA 4.0",
+      "rolling": false,
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/raw/accents.txt",
+          "file": "accents.txt",
+          "sha256": "8bd0dd127dab32ceec94cb03ab1ba6b68858ea73421dfa1731af2f373deb4f20"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/kanjidict.txt",
+          "file": "kanjidict.txt",
+          "sha256": "78afcdee20b3291268ef1a85595b2e33c415547beb98b02413097ac759886419"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/edict.txt",
+          "file": "edict.txt",
+          "sha256": "785dda9a80b982d0cd5e56966572b1488c8e0890961318c1a9ce54d0f6c636e0"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/lookalikes.txt",
+          "file": "lookalikes.txt",
+          "sha256": "3f48b21d3eb3206366d16981b40261c91fd37396c7afc21e1c76001c84f52d20"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/radicals.txt",
+          "file": "radicals.txt",
+          "sha256": "f1b4cb8d63d5eda1ff3cf45a3f9ee2f2f4069c1d8cd9fed29ebd699bc6057250"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/radicals_variants.txt",
+          "file": "radicals_variants.txt",
+          "sha256": "6cd63cad7111150768dff9ccccbb2315a091ce79270f681d28f9042928e03740"
+        }
+      ]
+    }
+  }
+}

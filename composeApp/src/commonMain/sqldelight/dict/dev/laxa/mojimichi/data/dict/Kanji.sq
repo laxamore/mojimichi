@@ -1,0 +1,50 @@
+-- Kanji from KANJIDIC2 (~10k characters with English meanings), enriched by the pipeline.
+-- JSON columns hold arrays of strings.
+CREATE TABLE kanji (
+    literal TEXT NOT NULL PRIMARY KEY,
+    strokes INTEGER NOT NULL,
+    grade INTEGER,
+    kanji_set TEXT NOT NULL,            -- 'joyo' | 'jinmeiyo' | 'other'
+    jlpt INTEGER,                       -- 5..1 (N5..N1), NULL if not listed
+    freq_rank INTEGER,                  -- newspaper frequency rank (1..2500), NULL if outside
+    meanings TEXT NOT NULL,             -- JSON, English
+    meanings_id TEXT,                   -- JSON, Indonesian, NULL if none
+    on_readings TEXT NOT NULL,          -- JSON, katakana
+    kun_readings TEXT NOT NULL,         -- JSON, hiragana with '.' before okurigana
+    nanori TEXT NOT NULL,               -- JSON
+    primary_reading TEXT,               -- hiragana, the reading taught first
+    primary_reading_type TEXT,          -- 'on' | 'kun'
+    lookalikes TEXT NOT NULL,           -- JSON array of kanji
+    stroke_count_vg INTEGER NOT NULL    -- number of KanjiVG strokes, 0 if no stroke data
+);
+
+CREATE INDEX kanji_set_freq ON kanji(kanji_set, freq_rank);
+
+CREATE TABLE stroke (
+    kanji TEXT NOT NULL,
+    idx INTEGER NOT NULL,
+    type TEXT NOT NULL,                 -- KanjiVG stroke type, e.g. '㇐'
+    path TEXT NOT NULL,                 -- absolute cubic segments in a 109x109 box: "x y,x1 y1 x2 y2 x y,..."
+    PRIMARY KEY (kanji, idx)
+) WITHOUT ROWID;
+
+byLiteral:
+SELECT * FROM kanji WHERE literal = ?;
+
+byLiterals:
+SELECT * FROM kanji WHERE literal IN ?;
+
+strokesFor:
+SELECT * FROM stroke WHERE kanji = ? ORDER BY idx;
+
+byFilter:
+SELECT * FROM kanji
+WHERE (:kanjiSet IS NULL OR kanji_set = :kanjiSet)
+  AND (:jlpt IS NULL OR jlpt = :jlpt)
+  AND (:grade IS NULL OR grade = :grade)
+  AND (:strokes IS NULL OR strokes = :strokes)
+ORDER BY CASE WHEN freq_rank IS NULL THEN 1 ELSE 0 END, freq_rank, strokes
+LIMIT :limit;
+
+count:
+SELECT COUNT(*) FROM kanji;

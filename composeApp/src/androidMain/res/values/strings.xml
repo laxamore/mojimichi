@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mojimichi</string>
+    <string name="look_up">Look up in Mojimichi</string>
+    <string name="widget_description">Reviews due now</string>
+</resources>

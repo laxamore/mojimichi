@@ -1,0 +1,44 @@
+package dev.laxa.mojimichi.di
+
+import app.cash.sqldelight.db.SqlDriver
+import app.cash.sqldelight.driver.android.AndroidSqliteDriver
+import dev.laxa.mojimichi.core.model.Lang
+import dev.laxa.mojimichi.data.user.AppSettings
+import dev.laxa.mojimichi.data.user.UserDatabase
+import dev.laxa.mojimichi.platform.ActivityDocumentPicker
+import dev.laxa.mojimichi.platform.AndroidBackupStorage
+import dev.laxa.mojimichi.platform.AndroidCameraCapture
+import dev.laxa.mojimichi.platform.AndroidDictionaryInstaller
+import dev.laxa.mojimichi.platform.AndroidLinks
+import dev.laxa.mojimichi.platform.AndroidSpeech
+import dev.laxa.mojimichi.platform.BackupStorage
+import dev.laxa.mojimichi.platform.CameraTextCapture
+import dev.laxa.mojimichi.platform.DictionaryInstaller
+import dev.laxa.mojimichi.platform.DocumentPicker
+import dev.laxa.mojimichi.platform.HandwritingRecognizer
+import dev.laxa.mojimichi.platform.Links
+import dev.laxa.mojimichi.platform.MlKitHandwriting
+import dev.laxa.mojimichi.platform.ReminderScheduler
+import dev.laxa.mojimichi.platform.SpeechService
+import dev.laxa.mojimichi.platform.WorkReminders
+import org.koin.android.ext.koin.androidContext
+import org.koin.dsl.bind
+import org.koin.dsl.module
+import java.util.Locale
+
+val androidModule = module {
+    single { AndroidDictionaryInstaller(androidContext()) } bind DictionaryInstaller::class
+    single<SqlDriver>(DICT_DRIVER) { get<AndroidDictionaryInstaller>().openDriver() }
+    single<SqlDriver>(USER_DRIVER) { AndroidSqliteDriver(UserDatabase.Schema, androidContext(), "user.db") }
+    single(DEFAULT_SETTINGS) {
+        val lang = if (Locale.getDefault().language in setOf("in", "id")) Lang.Indonesian else Lang.English
+        AppSettings(appLang = lang, meaningLang = lang)
+    }
+    single<SpeechService> { AndroidSpeech(androidContext()) }
+    single<HandwritingRecognizer> { MlKitHandwriting() }
+    single<ReminderScheduler> { WorkReminders(androidContext()) }
+    single<BackupStorage> { AndroidBackupStorage(androidContext()) }
+    single { ActivityDocumentPicker(androidContext()) } bind DocumentPicker::class
+    single<Links> { AndroidLinks(androidContext()) }
+    single<CameraTextCapture> { AndroidCameraCapture() }
+}

@@ -1,0 +1,164 @@
+-- Words from JMdict. Full-text indexes over glosses (gloss_fts, gloss_fts_id) are created
+-- by the pipeline (tools/dictbuilder/dictbuilder/fts.sql) and queried directly.
+CREATE TABLE word (
+    ent_seq INTEGER NOT NULL PRIMARY KEY,
+    priority INTEGER NOT NULL,          -- 1 (most common) .. 100 (rare)
+    common INTEGER NOT NULL,
+    jlpt INTEGER,
+    primary_form TEXT,                  -- most common kanji spelling, NULL for kana-only words
+    primary_reading TEXT NOT NULL
+);
+
+CREATE TABLE word_form (
+    ent_seq INTEGER NOT NULL,
+    idx INTEGER NOT NULL,
+    text TEXT NOT NULL,
+    tags TEXT NOT NULL,                 -- JSON, e.g. ["rK"]
+    common INTEGER NOT NULL,
+    PRIMARY KEY (ent_seq, idx)
+) WITHOUT ROWID;
+
+CREATE INDEX word_form_text ON word_form(text);
+
+CREATE TABLE word_reading (
+    ent_seq INTEGER NOT NULL,
+    idx INTEGER NOT NULL,
+    text TEXT NOT NULL,
+    text_hira TEXT NOT NULL,            -- katakana folded to hiragana, for search
+    applies_to TEXT NOT NULL,           -- JSON list of forms, ["*"] for all
+    tags TEXT NOT NULL,
+    common INTEGER NOT NULL,
+    pitch TEXT,                         -- Kanjium accent positions, e.g. "0" or "0,2"
+    PRIMARY KEY (ent_seq, idx)
+) WITHOUT ROWID;
+
+CREATE INDEX word_reading_hira ON word_reading(text_hira);
+
+CREATE TABLE sense (
+    ent_seq INTEGER NOT NULL,
+    idx INTEGER NOT NULL,
+    pos TEXT NOT NULL,                  -- JSON tags
+    misc TEXT NOT NULL,
+    field TEXT NOT NULL,
+    dialect TEXT NOT NULL,
+    info TEXT NOT NULL,
+    applies_to_forms TEXT NOT NULL,
+    applies_to_readings TEXT NOT NULL,
+    glosses TEXT NOT NULL,              -- JSON, English
+    PRIMARY KEY (ent_seq, idx)
+) WITHOUT ROWID;
+
+-- Translated glosses, aligned sense by sense (content/translations/<lang>/words.json).
+CREATE TABLE sense_tr (
+    ent_seq INTEGER NOT NULL,
+    sense_idx INTEGER NOT NULL,
+    lang TEXT NOT NULL,
+    glosses TEXT NOT NULL,              -- JSON
+    source TEXT NOT NULL,               -- 'wiktionary' | 'translated' | 'manual'
+    verified INTEGER NOT NULL,
+    PRIMARY KEY (ent_seq, sense_idx, lang)
+) WITHOUT ROWID;
+
+CREATE TABLE furigana (
+    ent_seq INTEGER NOT NULL,
+    form TEXT NOT NULL,
+    reading TEXT NOT NULL,
+    segments TEXT NOT NULL,             -- "学:がく|生:せい" (kana segments have no reading: "き|る")
+    PRIMARY KEY (ent_seq, form, reading)
+) WITHOUT ROWID;
+
+-- Which word uses which kanji with which reading ("words grouped by reading"); top 60 words per kanji.
+CREATE TABLE kanji_word (
+    kanji TEXT NOT NULL,
+    reading TEXT NOT NULL,              -- the kanji's base reading in hiragana
+    ent_seq INTEGER NOT NULL,
+    form TEXT NOT NULL,
+    priority INTEGER NOT NULL,
+    PRIMARY KEY (kanji, ent_seq, form)
+) WITHOUT ROWID;
+
+CREATE INDEX kanji_word_by_kanji ON kanji_word(kanji, priority);
+
+CREATE TABLE sentence (
+    id INTEGER NOT NULL PRIMARY KEY,    -- Tatoeba sentence id
+    jp TEXT NOT NULL,
+    en TEXT NOT NULL,
+    id_text TEXT                        -- Indonesian translation, NULL if none
+);
+
+CREATE TABLE sentence_word (
+    ent_seq INTEGER NOT NULL,
+    sense_idx INTEGER NOT NULL,
+    sentence_id INTEGER NOT NULL,
+    form TEXT NOT NULL,                 -- the word as it appears in the sentence
+    PRIMARY KEY (ent_seq, sentence_id)
+) WITHOUT ROWID;
+
+wordById:
+SELECT * FROM word WHERE ent_seq = ?;
+
+wordsByIds:
+SELECT * FROM word WHERE ent_seq IN ?;
+
+formsFor:
+SELECT * FROM word_form WHERE ent_seq = ? ORDER BY idx;
+
+readingsFor:
+SELECT * FROM word_reading WHERE ent_seq = ? ORDER BY idx;
+
+sensesFor:
+SELECT * FROM sense WHERE ent_seq = ? ORDER BY idx;
+
+translationsFor:
+SELECT * FROM sense_tr WHERE ent_seq = ? AND lang = ? ORDER BY sense_idx;
+
+furiganaFor:
+SELECT * FROM furigana WHERE ent_seq = ? AND form = ?;
+
+sentencesFor:
+SELECT sentence.*, sentence_word.form AS word_form, sentence_word.sense_idx FROM sentence
+JOIN sentence_word ON sentence_word.sentence_id = sentence.id
+WHERE sentence_word.ent_seq = ?
+ORDER BY length(sentence.jp)
+LIMIT :limit;
+
+wordsForKanji:
+SELECT kanji_word.reading AS kw_reading, kanji_word.form AS kw_form, word.*
+FROM kanji_word JOIN word ON word.ent_seq = kanji_word.ent_seq
+WHERE kanji_word.kanji = ?
+ORDER BY kanji_word.priority, length(kanji_word.form)
+LIMIT :limit;
+
+idsByFormExact:
+SELECT DISTINCT word.ent_seq, word.priority FROM word_form JOIN word ON word.ent_seq = word_form.ent_seq
+WHERE word_form.text = ?
+ORDER BY word.priority
+LIMIT :limit;
+
+idsByFormPrefix:
+SELECT DISTINCT word.ent_seq, word.priority FROM word_form JOIN word ON word.ent_seq = word_form.ent_seq
+WHERE word_form.text >= :prefix AND word_form.text < :prefixEnd
+ORDER BY word.priority, length(word_form.text)
+LIMIT :limit;
+
+idsByReadingExact:
+SELECT DISTINCT word.ent_seq, word.priority FROM word_reading JOIN word ON word.ent_seq = word_reading.ent_seq
+WHERE word_reading.text_hira = ?
+ORDER BY word.priority
+LIMIT :limit;
+
+idsByReadingPrefix:
+SELECT DISTINCT word.ent_seq, word.priority FROM word_reading JOIN word ON word.ent_seq = word_reading.ent_seq
+WHERE word_reading.text_hira >= :prefix AND word_reading.text_hira < :prefixEnd
+ORDER BY word.priority, length(word_reading.text_hira)
+LIMIT :limit;
+
+posForForm:
+SELECT DISTINCT sense.pos FROM sense
+JOIN word_form ON word_form.ent_seq = sense.ent_seq
+WHERE word_form.text = ?;
+
+posForReading:
+SELECT DISTINCT sense.pos FROM sense
+JOIN word_reading ON word_reading.ent_seq = sense.ent_seq
+WHERE word_reading.text_hira = ?;

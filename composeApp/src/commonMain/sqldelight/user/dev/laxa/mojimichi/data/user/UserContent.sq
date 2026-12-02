@@ -1,0 +1,194 @@
+-- Settings, the learner's own content, lists and level-skip records.
+CREATE TABLE setting (
+    key TEXT NOT NULL PRIMARY KEY,
+    value TEXT NOT NULL
+);
+
+CREATE TABLE user_synonym (
+    item_key TEXT NOT NULL,
+    lang TEXT NOT NULL,
+    text TEXT NOT NULL,
+    PRIMARY KEY (item_key, lang, text)
+);
+
+CREATE TABLE user_mnemonic (
+    item_key TEXT NOT NULL,
+    lang TEXT NOT NULL,
+    kind TEXT NOT NULL,                 -- 'meaning' | 'reading'
+    text TEXT NOT NULL,
+    updated_at INTEGER NOT NULL,
+    PRIMARY KEY (item_key, lang, kind)
+);
+
+CREATE TABLE user_note (
+    item_key TEXT NOT NULL PRIMARY KEY,
+    text TEXT NOT NULL,
+    updated_at INTEGER NOT NULL
+);
+
+CREATE TABLE word_list (
+    id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL UNIQUE,
+    created_at INTEGER NOT NULL
+);
+
+CREATE TABLE word_list_item (
+    list_id INTEGER NOT NULL,
+    item_key TEXT NOT NULL,
+    added_at INTEGER NOT NULL,
+    PRIMARY KEY (list_id, item_key)
+);
+
+CREATE TABLE search_history (
+    query TEXT NOT NULL PRIMARY KEY,
+    at INTEGER NOT NULL
+);
+
+CREATE TABLE placement (
+    id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    at INTEGER NOT NULL,
+    estimated_level INTEGER NOT NULL
+);
+
+CREATE TABLE level_skip (
+    level INTEGER NOT NULL PRIMARY KEY,
+    status TEXT NOT NULL,               -- 'failed' | 'passed' | 'reopened'
+    attempts INTEGER NOT NULL,
+    last_attempt_at INTEGER NOT NULL,
+    next_attempt_at INTEGER NOT NULL,
+    kanji_score REAL NOT NULL,
+    word_score REAL NOT NULL
+);
+
+-- settings
+settingValue:
+SELECT value FROM setting WHERE key = ?;
+
+allSettings:
+SELECT * FROM setting;
+
+putSetting:
+INSERT OR REPLACE INTO setting VALUES (?, ?);
+
+deleteSettings:
+DELETE FROM setting;
+
+-- synonyms
+synonymsFor:
+SELECT text FROM user_synonym WHERE item_key = ? AND lang = ?;
+
+allSynonyms:
+SELECT * FROM user_synonym;
+
+addSynonym:
+INSERT OR IGNORE INTO user_synonym VALUES (?, ?, ?);
+
+removeSynonym:
+DELETE FROM user_synonym WHERE item_key = ? AND lang = ? AND text = ?;
+
+-- mnemonics
+userMnemonicsFor:
+SELECT * FROM user_mnemonic WHERE item_key = ? AND lang = ?;
+
+allUserMnemonics:
+SELECT * FROM user_mnemonic;
+
+putUserMnemonic:
+INSERT OR REPLACE INTO user_mnemonic VALUES (?, ?, ?, ?, ?);
+
+deleteUserMnemonic:
+DELETE FROM user_mnemonic WHERE item_key = ? AND lang = ? AND kind = ?;
+
+-- notes
+noteFor:
+SELECT * FROM user_note WHERE item_key = ?;
+
+allNotes:
+SELECT * FROM user_note;
+
+putNote:
+INSERT OR REPLACE INTO user_note VALUES (?, ?, ?);
+
+deleteNote:
+DELETE FROM user_note WHERE item_key = ?;
+
+-- lists
+allLists:
+SELECT word_list.*, (SELECT COUNT(*) FROM word_list_item WHERE list_id = word_list.id) AS item_count
+FROM word_list ORDER BY created_at DESC;
+
+listByName:
+SELECT * FROM word_list WHERE name = ?;
+
+createList:
+INSERT INTO word_list (name, created_at) VALUES (?, ?);
+
+renameList:
+UPDATE word_list SET name = ? WHERE id = ?;
+
+deleteList {
+    DELETE FROM word_list_item WHERE list_id = :id;
+    DELETE FROM word_list WHERE id = :id;
+}
+
+listItems:
+SELECT * FROM word_list_item WHERE list_id = ? ORDER BY added_at DESC;
+
+allListItems:
+SELECT word_list_item.*, word_list.name FROM word_list_item JOIN word_list ON word_list.id = word_list_item.list_id;
+
+listsContaining:
+SELECT list_id FROM word_list_item WHERE item_key = ?;
+
+addToList:
+INSERT OR IGNORE INTO word_list_item VALUES (?, ?, ?);
+
+removeFromList:
+DELETE FROM word_list_item WHERE list_id = ? AND item_key = ?;
+
+lastInsertId:
+SELECT last_insert_rowid();
+
+-- search history
+recentSearches:
+SELECT query FROM search_history ORDER BY at DESC LIMIT :limit;
+
+allSearches:
+SELECT * FROM search_history;
+
+addSearch:
+INSERT OR REPLACE INTO search_history VALUES (?, ?);
+
+clearSearches:
+DELETE FROM search_history;
+
+-- placement and level skipping
+addPlacement:
+INSERT INTO placement (at, estimated_level) VALUES (?, ?);
+
+latestPlacement:
+SELECT * FROM placement ORDER BY at DESC LIMIT 1;
+
+allPlacements:
+SELECT * FROM placement;
+
+levelSkip:
+SELECT * FROM level_skip WHERE level = ?;
+
+allLevelSkips:
+SELECT * FROM level_skip ORDER BY level;
+
+putLevelSkip:
+INSERT OR REPLACE INTO level_skip VALUES ?;
+
+-- full reset (restore)
+clearUserContent {
+    DELETE FROM user_synonym;
+    DELETE FROM user_mnemonic;
+    DELETE FROM user_note;
+    DELETE FROM word_list_item;
+    DELETE FROM word_list;
+    DELETE FROM search_history;
+    DELETE FROM placement;
+    DELETE FROM level_skip;
+}

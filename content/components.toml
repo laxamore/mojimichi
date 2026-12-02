@@ -1,0 +1,1293 @@
+# Names for the 253 kanji components (RADKFILE elements).
+#
+# key     : the RADKFILE element (never change it; progress refers to it)
+# glyph   : the shape shown to learners, when RADKFILE uses a stand-in character
+# name_en : English name, the answer expected in reviews
+# name_id : Indonesian name
+#
+# Names are our own. Each name is unique so a review answer always identifies one component.
+
+[[component]]
+key = "一"
+name_en = "one"
+name_id = "satu"
+
+[[component]]
+key = "｜"
+name_en = "stick"
+name_id = "tongkat"
+
+[[component]]
+key = "丶"
+name_en = "dot"
+name_id = "titik"
+
+[[component]]
+key = "ノ"
+name_en = "slash"
+name_id = "garis miring"
+
+[[component]]
+key = "乙"
+name_en = "second"
+name_id = "kedua"
+
+[[component]]
+key = "亅"
+name_en = "barb"
+name_id = "kait"
+
+[[component]]
+key = "二"
+name_en = "two"
+name_id = "dua"
+
+[[component]]
+key = "亠"
+name_en = "lid"
+name_id = "tutup"
+
+[[component]]
+key = "人"
+name_en = "person"
+name_id = "orang"
+
+[[component]]
+key = "化"
+glyph = "亻"
+name_en = "person (side)"
+name_id = "orang (samping)"
+
+[[component]]
+key = "个"
+name_en = "person (top)"
+name_id = "orang (atas)"
+
+[[component]]
+key = "儿"
+name_en = "legs"
+name_id = "tungkai"
+
+[[component]]
+key = "入"
+name_en = "enter"
+name_id = "masuk"
+
+[[component]]
+key = "ハ"
+name_en = "eight"
+name_id = "delapan"
+
+[[component]]
+key = "并"
+glyph = "丷"
+name_en = "horns"
+name_id = "tanduk"
+
+[[component]]
+key = "冂"
+name_en = "frame"
+name_id = "bingkai"
+
+[[component]]
+key = "冖"
+name_en = "cover"
+name_id = "tudung"
+
+[[component]]
+key = "冫"
+name_en = "ice"
+name_id = "es"
+
+[[component]]
+key = "几"
+name_en = "table"
+name_id = "meja"
+
+[[component]]
+key = "凵"
+name_en = "open box"
+name_id = "kotak terbuka"
+
+[[component]]
+key = "刀"
+name_en = "sword"
+name_id = "pedang"
+
+[[component]]
+key = "刈"
+glyph = "刂"
+name_en = "knife (side)"
+name_id = "pisau (samping)"
+
+[[component]]
+key = "力"
+name_en = "power"
+name_id = "kekuatan"
+
+[[component]]
+key = "勹"
+name_en = "wrap"
+name_id = "bungkus"
+
+[[component]]
+key = "匕"
+name_en = "spoon"
+name_id = "sendok"
+
+[[component]]
+key = "匚"
+name_en = "side box"
+name_id = "kotak samping"
+
+[[component]]
+key = "十"
+name_en = "ten"
+name_id = "sepuluh"
+
+[[component]]
+key = "卜"
+name_en = "divination"
+name_id = "ramalan"
+
+[[component]]
+key = "卩"
+name_en = "seal"
+name_id = "segel"
+
+[[component]]
+key = "厂"
+name_en = "cliff"
+name_id = "tebing"
+
+[[component]]
+key = "厶"
+name_en = "private"
+name_id = "pribadi"
+
+[[component]]
+key = "又"
+name_en = "right hand"
+name_id = "tangan kanan"
+
+[[component]]
+key = "マ"
+name_en = "ma"
+name_id = "ma"
+
+[[component]]
+key = "九"
+name_en = "nine"
+name_id = "sembilan"
+
+[[component]]
+key = "ユ"
+name_en = "yu"
+name_id = "yu"
+
+[[component]]
+key = "乃"
+name_en = "from"
+name_id = "dari"
+
+[[component]]
+key = "乞"
+name_en = "beg"
+name_id = "memohon"
+
+[[component]]
+key = "込"
+glyph = "辶"
+name_en = "road"
+name_id = "jalan"
+
+[[component]]
+key = "口"
+name_en = "mouth"
+name_id = "mulut"
+
+[[component]]
+key = "囗"
+name_en = "enclosure"
+name_id = "kurungan"
+
+[[component]]
+key = "土"
+name_en = "soil"
+name_id = "tanah"
+
+[[component]]
+key = "士"
+name_en = "scholar"
+name_id = "sarjana"
+
+[[component]]
+key = "夂"
+name_en = "winter"
+name_id = "musim dingin"
+
+[[component]]
+key = "夕"
+name_en = "evening"
+name_id = "sore"
+
+[[component]]
+key = "大"
+name_en = "big"
+name_id = "besar"
+
+[[component]]
+key = "女"
+name_en = "woman"
+name_id = "wanita"
+
+[[component]]
+key = "子"
+name_en = "child"
+name_id = "anak"
+
+[[component]]
+key = "宀"
+name_en = "roof"
+name_id = "atap"
+
+[[component]]
+key = "寸"
+name_en = "inch"
+name_id = "inci"
+
+[[component]]
+key = "小"
+name_en = "small"
+name_id = "kecil"
+
+[[component]]
+key = "尚"
+glyph = "⺌"
+name_en = "small (top)"
+name_id = "kecil (atas)"
+
+[[component]]
+key = "尢"
+name_en = "lame"
+name_id = "pincang"
+
+[[component]]
+key = "尸"
+name_en = "corpse"
+name_id = "mayat"
+
+[[component]]
+key = "屮"
+name_en = "sprout"
+name_id = "tunas"
+
+[[component]]
+key = "山"
+name_en = "mountain"
+name_id = "gunung"
+
+[[component]]
+key = "川"
+name_en = "river"
+name_id = "sungai"
+
+[[component]]
+key = "巛"
+name_en = "winding river"
+name_id = "sungai berkelok"
+
+[[component]]
+key = "工"
+name_en = "craft"
+name_id = "kerajinan"
+
+[[component]]
+key = "已"
+name_en = "snake"
+name_id = "ular"
+
+[[component]]
+key = "巾"
+name_en = "towel"
+name_id = "handuk"
+
+[[component]]
+key = "干"
+name_en = "dry"
+name_id = "kering"
+
+[[component]]
+key = "幺"
+name_en = "short thread"
+name_id = "benang pendek"
+
+[[component]]
+key = "广"
+name_en = "dotted cliff"
+name_id = "tebing bertitik"
+
+[[component]]
+key = "廴"
+name_en = "long stride"
+name_id = "langkah panjang"
+
+[[component]]
+key = "廾"
+name_en = "two hands"
+name_id = "dua tangan"
+
+[[component]]
+key = "弋"
+name_en = "ceremony"
+name_id = "upacara"
+
+[[component]]
+key = "弓"
+name_en = "bow"
+name_id = "busur"
+
+[[component]]
+key = "ヨ"
+name_en = "broom"
+name_id = "sapu"
+
+[[component]]
+key = "彑"
+name_en = "pig snout"
+name_id = "moncong babi"
+
+[[component]]
+key = "彡"
+name_en = "hair strands"
+name_id = "helai rambut"
+
+[[component]]
+key = "彳"
+name_en = "step"
+name_id = "langkah"
+
+[[component]]
+key = "忙"
+glyph = "忄"
+name_en = "heart (side)"
+name_id = "hati (samping)"
+
+[[component]]
+key = "扎"
+glyph = "扌"
+name_en = "hand (side)"
+name_id = "tangan (samping)"
+
+[[component]]
+key = "汁"
+glyph = "氵"
+name_en = "water (side)"
+name_id = "air (samping)"
+
+[[component]]
+key = "犯"
+glyph = "犭"
+name_en = "beast (side)"
+name_id = "binatang (samping)"
+
+[[component]]
+key = "艾"
+glyph = "艹"
+name_en = "grass"
+name_id = "rumput"
+
+[[component]]
+key = "邦"
+glyph = "阝"
+name_en = "village (right)"
+name_id = "desa (kanan)"
+
+[[component]]
+key = "阡"
+glyph = "阝"
+name_en = "hill (left)"
+name_id = "bukit (kiri)"
+
+[[component]]
+key = "也"
+name_en = "also"
+name_id = "juga"
+
+[[component]]
+key = "亡"
+name_en = "deceased"
+name_id = "wafat"
+
+[[component]]
+key = "及"
+name_en = "reach"
+name_id = "mencapai"
+
+[[component]]
+key = "久"
+name_en = "long time"
+name_id = "lama"
+
+[[component]]
+key = "老"
+glyph = "⺹"
+name_en = "old (top)"
+name_id = "tua (atas)"
+
+[[component]]
+key = "心"
+name_en = "heart"
+name_id = "hati"
+
+[[component]]
+key = "戈"
+name_en = "halberd"
+name_id = "tombak bercabang"
+
+[[component]]
+key = "戸"
+name_en = "door"
+name_id = "pintu"
+
+[[component]]
+key = "手"
+name_en = "hand"
+name_id = "tangan"
+
+[[component]]
+key = "支"
+name_en = "branch"
+name_id = "cabang"
+
+[[component]]
+key = "攵"
+name_en = "strike"
+name_id = "pukul"
+
+[[component]]
+key = "文"
+name_en = "writing"
+name_id = "tulisan"
+
+[[component]]
+key = "斗"
+name_en = "dipper"
+name_id = "gayung"
+
+[[component]]
+key = "斤"
+name_en = "axe"
+name_id = "kapak"
+
+[[component]]
+key = "方"
+name_en = "direction"
+name_id = "arah"
+
+[[component]]
+key = "无"
+name_en = "perish"
+name_id = "lenyap"
+
+[[component]]
+key = "日"
+name_en = "sun"
+name_id = "matahari"
+
+[[component]]
+key = "曰"
+name_en = "say"
+name_id = "berkata"
+
+[[component]]
+key = "月"
+name_en = "moon"
+name_id = "bulan"
+
+[[component]]
+key = "木"
+name_en = "tree"
+name_id = "pohon"
+
+[[component]]
+key = "欠"
+name_en = "lack"
+name_id = "kurang"
+
+[[component]]
+key = "止"
+name_en = "stop"
+name_id = "berhenti"
+
+[[component]]
+key = "歹"
+name_en = "death"
+name_id = "maut"
+
+[[component]]
+key = "殳"
+name_en = "weapon"
+name_id = "senjata"
+
+[[component]]
+key = "比"
+name_en = "compare"
+name_id = "banding"
+
+[[component]]
+key = "毛"
+name_en = "fur"
+name_id = "bulu"
+
+[[component]]
+key = "氏"
+name_en = "clan"
+name_id = "marga"
+
+[[component]]
+key = "气"
+name_en = "steam"
+name_id = "uap"
+
+[[component]]
+key = "水"
+name_en = "water"
+name_id = "air"
+
+[[component]]
+key = "火"
+name_en = "fire"
+name_id = "api"
+
+[[component]]
+key = "杰"
+glyph = "灬"
+name_en = "fire (bottom)"
+name_id = "api (bawah)"
+
+[[component]]
+key = "爪"
+name_en = "claw"
+name_id = "cakar"
+
+[[component]]
+key = "父"
+name_en = "father"
+name_id = "ayah"
+
+[[component]]
+key = "爻"
+name_en = "cross"
+name_id = "silang"
+
+[[component]]
+key = "爿"
+name_en = "split wood"
+name_id = "kayu belah"
+
+[[component]]
+key = "片"
+name_en = "slice"
+name_id = "irisan"
+
+[[component]]
+key = "牛"
+name_en = "cow"
+name_id = "sapi"
+
+[[component]]
+key = "犬"
+name_en = "dog"
+name_id = "anjing"
+
+[[component]]
+key = "礼"
+glyph = "礻"
+name_en = "altar (side)"
+name_id = "altar (samping)"
+
+[[component]]
+key = "王"
+name_en = "king"
+name_id = "raja"
+
+[[component]]
+key = "元"
+name_en = "origin"
+name_id = "asal"
+
+[[component]]
+key = "井"
+name_en = "well"
+name_id = "sumur"
+
+[[component]]
+key = "勿"
+name_en = "must not"
+name_id = "jangan"
+
+[[component]]
+key = "尤"
+name_en = "reasonable"
+name_id = "wajar"
+
+[[component]]
+key = "五"
+name_en = "five"
+name_id = "lima"
+
+[[component]]
+key = "屯"
+name_en = "barracks"
+name_id = "barak"
+
+[[component]]
+key = "巴"
+name_en = "whirl"
+name_id = "pusaran"
+
+[[component]]
+key = "毋"
+name_en = "mother (old)"
+name_id = "ibu (kuno)"
+
+[[component]]
+key = "玄"
+name_en = "mysterious"
+name_id = "misterius"
+
+[[component]]
+key = "瓦"
+name_en = "tile"
+name_id = "genteng"
+
+[[component]]
+key = "甘"
+name_en = "sweet"
+name_id = "manis"
+
+[[component]]
+key = "生"
+name_en = "life"
+name_id = "hidup"
+
+[[component]]
+key = "用"
+name_en = "use"
+name_id = "guna"
+
+[[component]]
+key = "田"
+name_en = "rice field"
+name_id = "sawah"
+
+[[component]]
+key = "疋"
+name_en = "bolt of cloth"
+name_id = "gulungan kain"
+
+[[component]]
+key = "疔"
+glyph = "疒"
+name_en = "sickness"
+name_id = "penyakit"
+
+[[component]]
+key = "癶"
+name_en = "footsteps"
+name_id = "jejak kaki"
+
+[[component]]
+key = "白"
+name_en = "white"
+name_id = "putih"
+
+[[component]]
+key = "皮"
+name_en = "skin"
+name_id = "kulit"
+
+[[component]]
+key = "皿"
+name_en = "dish"
+name_id = "piring"
+
+[[component]]
+key = "目"
+name_en = "eye"
+name_id = "mata"
+
+[[component]]
+key = "矛"
+name_en = "spear"
+name_id = "tombak"
+
+[[component]]
+key = "矢"
+name_en = "arrow"
+name_id = "anak panah"
+
+[[component]]
+key = "石"
+name_en = "stone"
+name_id = "batu"
+
+[[component]]
+key = "示"
+name_en = "show"
+name_id = "tunjuk"
+
+[[component]]
+key = "禹"
+glyph = "禸"
+name_en = "track"
+name_id = "jejak"
+
+[[component]]
+key = "禾"
+name_en = "grain"
+name_id = "padi"
+
+[[component]]
+key = "穴"
+name_en = "hole"
+name_id = "lubang"
+
+[[component]]
+key = "立"
+name_en = "stand"
+name_id = "berdiri"
+
+[[component]]
+key = "初"
+glyph = "衤"
+name_en = "clothes (side)"
+name_id = "pakaian (samping)"
+
+[[component]]
+key = "世"
+name_en = "world"
+name_id = "dunia"
+
+[[component]]
+key = "巨"
+name_en = "giant"
+name_id = "raksasa"
+
+[[component]]
+key = "冊"
+name_en = "book"
+name_id = "buku"
+
+[[component]]
+key = "母"
+name_en = "mother"
+name_id = "ibu"
+
+[[component]]
+key = "買"
+glyph = "罒"
+name_en = "net"
+name_id = "jaring"
+
+[[component]]
+key = "牙"
+name_en = "fang"
+name_id = "taring"
+
+[[component]]
+key = "瓜"
+name_en = "melon"
+name_id = "melon"
+
+[[component]]
+key = "竹"
+name_en = "bamboo"
+name_id = "bambu"
+
+[[component]]
+key = "米"
+name_en = "rice"
+name_id = "beras"
+
+[[component]]
+key = "糸"
+name_en = "thread"
+name_id = "benang"
+
+[[component]]
+key = "缶"
+name_en = "can"
+name_id = "kaleng"
+
+[[component]]
+key = "羊"
+name_en = "sheep"
+name_id = "domba"
+
+[[component]]
+key = "羽"
+name_en = "feather"
+name_id = "bulu sayap"
+
+[[component]]
+key = "而"
+name_en = "beard"
+name_id = "janggut"
+
+[[component]]
+key = "耒"
+name_en = "plow"
+name_id = "bajak"
+
+[[component]]
+key = "耳"
+name_en = "ear"
+name_id = "telinga"
+
+[[component]]
+key = "聿"
+name_en = "brush"
+name_id = "kuas"
+
+[[component]]
+key = "肉"
+name_en = "meat"
+name_id = "daging"
+
+[[component]]
+key = "自"
+name_en = "self"
+name_id = "diri"
+
+[[component]]
+key = "至"
+name_en = "arrive"
+name_id = "tiba"
+
+[[component]]
+key = "臼"
+name_en = "mortar"
+name_id = "lumpang"
+
+[[component]]
+key = "舌"
+name_en = "tongue"
+name_id = "lidah"
+
+[[component]]
+key = "舟"
+name_en = "boat"
+name_id = "perahu"
+
+[[component]]
+key = "艮"
+name_en = "northeast"
+name_id = "timur laut"
+
+[[component]]
+key = "色"
+name_en = "colour"
+name_id = "warna"
+
+[[component]]
+key = "虍"
+name_en = "tiger"
+name_id = "harimau"
+
+[[component]]
+key = "虫"
+name_en = "insect"
+name_id = "serangga"
+
+[[component]]
+key = "血"
+name_en = "blood"
+name_id = "darah"
+
+[[component]]
+key = "行"
+name_en = "go"
+name_id = "pergi"
+
+[[component]]
+key = "衣"
+name_en = "clothes"
+name_id = "pakaian"
+
+[[component]]
+key = "西"
+name_en = "west"
+name_id = "barat"
+
+[[component]]
+key = "臣"
+name_en = "retainer"
+name_id = "abdi"
+
+[[component]]
+key = "見"
+name_en = "see"
+name_id = "lihat"
+
+[[component]]
+key = "角"
+name_en = "corner"
+name_id = "sudut"
+
+[[component]]
+key = "言"
+name_en = "speech"
+name_id = "ucapan"
+
+[[component]]
+key = "谷"
+name_en = "valley"
+name_id = "lembah"
+
+[[component]]
+key = "豆"
+name_en = "bean"
+name_id = "kacang"
+
+[[component]]
+key = "豕"
+name_en = "pig"
+name_id = "babi"
+
+[[component]]
+key = "豸"
+name_en = "badger"
+name_id = "musang"
+
+[[component]]
+key = "貝"
+name_en = "shell"
+name_id = "kerang"
+
+[[component]]
+key = "赤"
+name_en = "red"
+name_id = "merah"
+
+[[component]]
+key = "走"
+name_en = "run"
+name_id = "lari"
+
+[[component]]
+key = "足"
+name_en = "foot"
+name_id = "kaki"
+
+[[component]]
+key = "身"
+name_en = "body"
+name_id = "tubuh"
+
+[[component]]
+key = "車"
+name_en = "car"
+name_id = "kereta"
+
+[[component]]
+key = "辛"
+name_en = "spicy"
+name_id = "pedas"
+
+[[component]]
+key = "辰"
+name_en = "zodiac dragon"
+name_id = "naga (zodiak)"
+
+[[component]]
+key = "酉"
+name_en = "sake jar"
+name_id = "guci sake"
+
+[[component]]
+key = "釆"
+name_en = "distinguish"
+name_id = "bedakan"
+
+[[component]]
+key = "里"
+name_en = "village"
+name_id = "desa"
+
+[[component]]
+key = "舛"
+name_en = "dance"
+name_id = "tari"
+
+[[component]]
+key = "麦"
+name_en = "wheat"
+name_id = "gandum"
+
+[[component]]
+key = "金"
+name_en = "gold"
+name_id = "emas"
+
+[[component]]
+key = "長"
+name_en = "long"
+name_id = "panjang"
+
+[[component]]
+key = "門"
+name_en = "gate"
+name_id = "gerbang"
+
+[[component]]
+key = "隶"
+name_en = "capture"
+name_id = "tangkap"
+
+[[component]]
+key = "隹"
+name_en = "small bird"
+name_id = "burung kecil"
+
+[[component]]
+key = "雨"
+name_en = "rain"
+name_id = "hujan"
+
+[[component]]
+key = "青"
+name_en = "blue"
+name_id = "biru"
+
+[[component]]
+key = "非"
+name_en = "wrong"
+name_id = "salah"
+
+[[component]]
+key = "奄"
+name_en = "suffocate"
+name_id = "sesak"
+
+[[component]]
+key = "岡"
+name_en = "hill"
+name_id = "bukit"
+
+[[component]]
+key = "免"
+name_en = "exempt"
+name_id = "bebas"
+
+[[component]]
+key = "斉"
+name_en = "equal"
+name_id = "setara"
+
+[[component]]
+key = "面"
+name_en = "face"
+name_id = "wajah"
+
+[[component]]
+key = "革"
+name_en = "leather"
+name_id = "kulit samak"
+
+[[component]]
+key = "韭"
+name_en = "leek"
+name_id = "bawang perai"
+
+[[component]]
+key = "音"
+name_en = "sound"
+name_id = "bunyi"
+
+[[component]]
+key = "頁"
+name_en = "page"
+name_id = "halaman"
+
+[[component]]
+key = "風"
+name_en = "wind"
+name_id = "angin"
+
+[[component]]
+key = "飛"
+name_en = "fly"
+name_id = "terbang"
+
+[[component]]
+key = "食"
+name_en = "eat"
+name_id = "makan"
+
+[[component]]
+key = "首"
+name_en = "neck"
+name_id = "leher"
+
+[[component]]
+key = "香"
+name_en = "fragrance"
+name_id = "harum"
+
+[[component]]
+key = "品"
+name_en = "goods"
+name_id = "barang"
+
+[[component]]
+key = "馬"
+name_en = "horse"
+name_id = "kuda"
+
+[[component]]
+key = "骨"
+name_en = "bone"
+name_id = "tulang"
+
+[[component]]
+key = "高"
+name_en = "tall"
+name_id = "tinggi"
+
+[[component]]
+key = "髟"
+name_en = "long hair"
+name_id = "rambut panjang"
+
+[[component]]
+key = "鬥"
+name_en = "fight"
+name_id = "bertarung"
+
+[[component]]
+key = "鬯"
+name_en = "herbs"
+name_id = "rempah"
+
+[[component]]
+key = "鬲"
+name_en = "cauldron"
+name_id = "kuali"
+
+[[component]]
+key = "鬼"
+name_en = "demon"
+name_id = "iblis"
+
+[[component]]
+key = "竜"
+name_en = "dragon"
+name_id = "naga"
+
+[[component]]
+key = "韋"
+name_en = "tanned leather"
+name_id = "kulit olahan"
+
+[[component]]
+key = "魚"
+name_en = "fish"
+name_id = "ikan"
+
+[[component]]
+key = "鳥"
+name_en = "bird"
+name_id = "burung"
+
+[[component]]
+key = "鹵"
+name_en = "salt"
+name_id = "garam"
+
+[[component]]
+key = "鹿"
+name_en = "deer"
+name_id = "rusa"
+
+[[component]]
+key = "麻"
+name_en = "hemp"
+name_id = "rami"
+
+[[component]]
+key = "亀"
+name_en = "turtle"
+name_id = "kura-kura"
+
+[[component]]
+key = "滴"
+glyph = "啇"
+name_en = "root"
+name_id = "akar"
+
+[[component]]
+key = "黄"
+name_en = "yellow"
+name_id = "kuning"
+
+[[component]]
+key = "黒"
+name_en = "black"
+name_id = "hitam"
+
+[[component]]
+key = "黍"
+name_en = "millet"
+name_id = "jawawut"
+
+[[component]]
+key = "黹"
+name_en = "embroidery"
+name_id = "sulaman"
+
+[[component]]
+key = "無"
+name_en = "nothing"
+name_id = "tiada"
+
+[[component]]
+key = "歯"
+name_en = "tooth"
+name_id = "gigi"
+
+[[component]]
+key = "黽"
+name_en = "frog"
+name_id = "katak"
+
+[[component]]
+key = "鼎"
+name_en = "tripod"
+name_id = "tungku"
+
+[[component]]
+key = "鼓"
+name_en = "drum"
+name_id = "gendang"
+
+[[component]]
+key = "鼠"
+name_en = "rat"
+name_id = "tikus"
+
+[[component]]
+key = "鼻"
+name_en = "nose"
+name_id = "hidung"
+
+[[component]]
+key = "齊"
+name_en = "equal (old)"
+name_id = "setara (kuno)"
+
+[[component]]
+key = "龠"
+name_en = "flute"
+name_id = "seruling"

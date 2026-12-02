@@ -1,0 +1,55 @@
+-- Kanji components from RADKFILE, with curated names (content/components.toml).
+CREATE TABLE component (
+    id TEXT NOT NULL PRIMARY KEY,       -- RADKFILE element
+    glyph TEXT NOT NULL,                -- shape shown to the learner (e.g. 亻 for RADKFILE's 化)
+    name TEXT NOT NULL,                 -- English
+    name_id TEXT,                       -- Indonesian
+    strokes INTEGER NOT NULL
+);
+
+CREATE TABLE kanji_component (
+    kanji TEXT NOT NULL,
+    component_id TEXT NOT NULL,
+    PRIMARY KEY (kanji, component_id)
+) WITHOUT ROWID;
+
+CREATE INDEX kanji_component_by_component ON kanji_component(component_id);
+
+all:
+SELECT * FROM component ORDER BY strokes, id;
+
+byId:
+SELECT * FROM component WHERE id = ?;
+
+forKanji:
+SELECT component.* FROM component
+JOIN kanji_component ON kanji_component.component_id = component.id
+WHERE kanji_component.kanji = ?
+ORDER BY component.strokes;
+
+kanjiWithAll:
+SELECT kanji.* FROM kanji
+JOIN (
+    SELECT kanji AS k FROM kanji_component
+    WHERE component_id IN :ids
+    GROUP BY kanji
+    HAVING COUNT(*) = :count
+) matched ON matched.k = kanji.literal
+ORDER BY kanji.strokes, CASE WHEN kanji.freq_rank IS NULL THEN 1 ELSE 0 END, kanji.freq_rank
+LIMIT 500;
+
+componentsCooccurringWith:
+SELECT DISTINCT kc2.component_id FROM kanji_component kc2
+WHERE kc2.kanji IN (
+    SELECT kanji FROM kanji_component
+    WHERE component_id IN :ids
+    GROUP BY kanji
+    HAVING COUNT(*) = :count
+);
+
+kanjiUsing:
+SELECT kanji.* FROM kanji
+JOIN kanji_component ON kanji_component.kanji = kanji.literal
+WHERE kanji_component.component_id = ?
+ORDER BY CASE WHEN kanji.freq_rank IS NULL THEN 1 ELSE 0 END, kanji.freq_rank, kanji.strokes
+LIMIT 60;
