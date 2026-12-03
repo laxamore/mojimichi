@@ -77,7 +77,7 @@ composeApp/                 Kotlin Multiplatform app (Android target)
 tools/dictbuilder/          Python pipeline that builds dict.db from pinned open data
 tools/icon/                 generates the launcher icon from KanjiVG strokes
 content/                    curated content: component names (en/id), mnemonics, translations
-docs/                       screenshots
+docs/                       screenshots, translation coverage report (COVERAGE.md)
 ```
 
 ## Building
