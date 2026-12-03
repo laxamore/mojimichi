@@ -27,13 +27,14 @@ import dev.laxa.mojimichi.core.model.ItemKey
 import dev.laxa.mojimichi.core.model.ItemType
 import dev.laxa.mojimichi.study.Mnemonic
 import dev.laxa.mojimichi.study.StudyItem
-import dev.laxa.mojimichi.ui.components.ReadingTypeBadge
 import dev.laxa.mojimichi.ui.components.ItemTile
 import dev.laxa.mojimichi.ui.components.JText
 import dev.laxa.mojimichi.ui.components.Panel
 import dev.laxa.mojimichi.ui.components.PitchAccent
+import dev.laxa.mojimichi.ui.components.ReadingTypeBadge
 import dev.laxa.mojimichi.ui.components.SectionTitle
 import dev.laxa.mojimichi.ui.components.Tag
+import dev.laxa.mojimichi.ui.components.TranslatedTag
 import dev.laxa.mojimichi.ui.i18n.LocalStrings
 
 /** The full explanation of an item, shown in lessons and after answering a review. */
@@ -50,11 +51,12 @@ fun ItemDetails(
     Column(Modifier.fillMaxWidth()) {
         if (DetailSection.Meaning in sections) {
             SectionTitle(if (item.type == ItemType.Component) s.meaningQuestion(ItemType.Component) else s.meaning)
+            var showEnglish by remember(item.key) { mutableStateOf(false) }
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(item.meanings.joinToString(", "), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
-                if (item.meaningsDraft) Tag(s.translatedMarker)
+                if (item.meaningsDraft) TranslatedTag(showEnglish) { showEnglish = !showEnglish }
             }
-            if (item.meaningsDraft) {
+            if (item.meaningsDraft && showEnglish) {
                 Text(item.englishMeanings.joinToString(", "), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             if (item.synonyms.isNotEmpty()) Text("${s.synonyms}: ${item.synonyms.joinToString(", ")}", style = MaterialTheme.typography.bodyMedium)

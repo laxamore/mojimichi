@@ -1,6 +1,7 @@
 """Unit tests for the pipeline helpers (no downloads needed): python3 -m unittest discover tests"""
 
 import unittest
+from pathlib import Path
 
 from dictbuilder.build import _kanji_candidates, _match_reading, schema_statements
 from dictbuilder.kana import kanji_in, kata_to_hira, reading_variants
@@ -112,6 +113,36 @@ class PathTest(unittest.TestCase):
         keys = [i.item_key for i in items]
         self.assertIn("w:7:見る", keys)
         self.assertEqual(next(i.track for i in items if i.item_key == "w:7:見る"), "main")
+
+
+class CoverageTest(unittest.TestCase):
+    def test_counts_every_language_folder(self):
+        import json
+        import sqlite3
+        import tempfile
+
+        from dictbuilder.coverage import compute
+
+        db = sqlite3.connect(":memory:")
+        db.executescript("""
+            CREATE TABLE path_item (seq, level, item_type, item_key, track);
+            CREATE TABLE word (ent_seq, common);
+            CREATE TABLE mnemonic (item_key, lang, kind, text, draft);
+            INSERT INTO path_item VALUES (1, 1, 'kanji', 'k:空', 'main'), (2, 1, 'word', 'w:10:空', 'main');
+            INSERT INTO word VALUES (10, 1), (11, 1), (12, 0);
+            INSERT INTO mnemonic VALUES ('k:空', 'en', 'meaning', 'm', 0), ('k:空', 'en', 'reading', 'r', 1);
+        """)
+        with tempfile.TemporaryDirectory() as tmp:
+            for lang, verified in (("id", True), ("xx", False)):
+                d = Path(tmp) / "translations" / lang
+                d.mkdir(parents=True)
+                d.joinpath("kanji.json").write_text(json.dumps({"空": {"meanings": ["langit"], "verified": verified}}))
+                d.joinpath("words.json").write_text(json.dumps({"11": {"senses": {"0": {"glosses": ["kosong"], "verified": verified}}}}))
+            cov = compute(db, Path(tmp))
+        self.assertEqual(cov["totals"]["common_words"], 2)
+        self.assertEqual(cov["languages"]["id"]["meanings"]["course_kanji"], [1, 1])
+        self.assertEqual(cov["languages"]["xx"]["meanings"]["common_words"], [1, 0])
+        self.assertEqual(cov["languages"]["en"]["mnemonics"], [1, 0])
 
 
 class SchemaTest(unittest.TestCase):

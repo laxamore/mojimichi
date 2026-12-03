@@ -48,14 +48,17 @@ def main(argv: list[str] | None = None) -> int:
     p_gen.add_argument("--redo-readings", action="store_true", help="only rewrite reading mnemonics that teach an outdated reading")
 
     p_tr = sub.add_parser("translate-meanings", help="translate learning-path meanings to Indonesian (uses API credits)")
-    p_tr.add_argument("what", choices=["kanji", "words"])
+    p_tr.add_argument("what", choices=["kanji", "words", "common-words"], help="common-words: every word JMdict marks common")
     p_tr.add_argument("--model", default="claude-opus-5-5", choices=["claude-opus-5-5", "claude-sonnet-5-5"])
     p_tr.add_argument("--effort", default="medium", choices=["low", "medium", "high"])
     p_tr.add_argument("--chunk-size", type=int, default=0, help="items per request (default: 100 kanji or 40 words)")
     p_tr.add_argument("--limit", type=int, help="translate at most this many items (for a pilot)")
     p_tr.add_argument("--direct", action="store_true", help="regular calls instead of the Batch API (twice the price, no queue)")
 
-    for p in (p_brief, p_check, p_gen, p_tr):
+    p_cov = sub.add_parser("coverage", help="report translation and mnemonic coverage per language")
+    p_cov.add_argument("--write", action="store_true", help="write docs/COVERAGE.md instead of printing")
+
+    for p in (p_brief, p_check, p_gen, p_tr, p_cov):
         p.add_argument("--db", type=Path, default=DEFAULT_OUT)
 
     for p in (p_fetch, p_build):
@@ -75,6 +78,18 @@ def main(argv: list[str] | None = None) -> int:
         from .mnemonics import brief
 
         print(brief(args.db, DEFAULT_CONTENT, args.first, args.last))
+        return 0
+
+    if args.command == "coverage":
+        import sqlite3
+
+        from .coverage import compute, markdown
+
+        text = markdown(compute(sqlite3.connect(args.db), DEFAULT_CONTENT))
+        if args.write:
+            (REPO_ROOT / "docs" / "COVERAGE.md").write_text(text, encoding="utf-8")
+        else:
+            print(text)
         return 0
 
     if args.command == "check-mnemonics":

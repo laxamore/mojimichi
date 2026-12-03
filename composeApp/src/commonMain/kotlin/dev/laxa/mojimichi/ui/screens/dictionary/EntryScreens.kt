@@ -78,6 +78,7 @@ import dev.laxa.mojimichi.ui.components.StageTag
 import dev.laxa.mojimichi.ui.components.StrokeOrderAnimation
 import dev.laxa.mojimichi.ui.components.Tag
 import dev.laxa.mojimichi.ui.components.TagRow
+import dev.laxa.mojimichi.ui.components.TranslatedTag
 import dev.laxa.mojimichi.ui.components.relativeTime
 import dev.laxa.mojimichi.ui.i18n.LocalStrings
 import dev.laxa.mojimichi.ui.screens.study.currentLang
@@ -433,10 +434,11 @@ fun WordScreen(
                             Text("${i + 1}. ", style = MaterialTheme.typography.bodyLarge)
                             Text(sense.glossesIn(lang).joinToString("; "), style = MaterialTheme.typography.bodyLarge)
                         }
-                        if (lang == Lang.Indonesian && !sense.translated.isNullOrEmpty()) {
+                        if (lang == Lang.Indonesian && !sense.translated.isNullOrEmpty() && !sense.translationVerified) {
+                            var showEnglish by remember(i) { mutableStateOf(false) }
                             Row(verticalAlignment = Alignment.CenterVertically) {
-                                if (!sense.translationVerified) Tag(s.translatedMarker)
-                                Text("  " + sense.glosses.joinToString("; "), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                TranslatedTag(showEnglish) { showEnglish = !showEnglish }
+                                if (showEnglish) Text("  " + sense.glosses.joinToString("; "), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                         }
                         val notes = sense.misc + sense.field + sense.dialect + sense.info

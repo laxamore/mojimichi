@@ -36,6 +36,7 @@ it is the quickest way to check a content change. Before sending a pull request,
 ```bash
 python3 -m dictbuilder check-mnemonics 1 98      # if you touched mnemonics
 python3 -m unittest discover tests               # pipeline tests
+python3 -m dictbuilder coverage --write          # refresh docs/COVERAGE.md if you changed content
 cd ../.. && ./gradlew :composeApp:testDebugUnitTest   # app tests (needs the built dictionary)
 ```
 
@@ -43,7 +44,8 @@ cd ../.. && ./gradlew :composeApp:testDebugUnitTest   # app tests (needs the bui
 
 The Indonesian meanings were machine-translated from the English ones and are shown with a
 "Terjemahan" (translated) tag until a person has reviewed them. Reviewing them is one of the most
-useful things you can do.
+useful things you can do. [docs/COVERAGE.md](docs/COVERAGE.md) shows how much is translated and
+reviewed so far, per language.
 
 **Kanji** (`content/translations/id/kanji.json`), keyed by the kanji:
 
@@ -145,6 +147,23 @@ data update (`python3 -m dictbuilder fetch --update`) brings it in.
 Which reading a kanji's lesson teaches is chosen by the pipeline from how the kanji is used in
 common words (an on'yomi is preferred when it is common enough). If a choice looks wrong, open an
 issue.
+
+## Adding a language
+
+Translation coverage is tracked per language folder, so a new language appears in
+`docs/COVERAGE.md` and in the app (Settings → Data sources) as soon as it has content. Making it a
+full language of the app is a bigger job; please open an issue first. It needs:
+
+1. Content: `content/translations/<code>/` (kanji and word meanings, same format as `id/`) and
+   `content/mnemonics/<code>/`.
+2. A name for every component and a sound keyword per reading. These are columns in
+   `content/components.toml` and `content/sound_keywords.toml` (`name_id`, `id`) and in the
+   dictionary schema (`component.name_id`, `kanji.meanings_id`), which today exist for
+   Indonesian only, so they need a per-language form first.
+3. The app: a `Lang` entry (`core/model/Items.kt`) and a `Strings` implementation for the
+   interface (`ui/i18n/`).
+4. The AI drafting prompts in `tools/dictbuilder` (`translate.py`, `generate.py`) are written for
+   Indonesian and need a version for the new language.
 
 ## Kanji and levels
 

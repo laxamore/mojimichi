@@ -76,6 +76,7 @@ def kanji_items(db: sqlite3.Connection) -> list[dict]:
 
 
 def word_items(db: sqlite3.Connection) -> list[dict]:
+    """Words in the learning path, in path order."""
     rows = db.execute("SELECT item_key FROM path_item WHERE item_type = 'word' ORDER BY seq").fetchall()
     out, seen = [], set()
     for (key,) in rows:
@@ -83,15 +84,24 @@ def word_items(db: sqlite3.Connection) -> list[dict]:
         if ent_seq in seen:
             continue
         seen.add(ent_seq)
-        form = key.split(":", 2)[2]
         reading = db.execute("SELECT primary_reading FROM word WHERE ent_seq = ?", (ent_seq,)).fetchone()[0]
-        senses = db.execute("SELECT pos, glosses FROM sense WHERE ent_seq = ? ORDER BY idx", (ent_seq,)).fetchall()
-        lines = [f"{i + 1}. [{', '.join(json.loads(pos))}] {'; '.join(json.loads(g))}" for i, (pos, g) in enumerate(senses)]
-        out.append({
-            "key": str(ent_seq), "kind": "word", "brief": f"word {form} ({reading}); senses: " + " | ".join(lines),
-            "senses": len(senses), "english": [json.loads(g) for _, g in senses],
-        })
+        out.append(_word_item(db, ent_seq, key.split(":", 2)[2], reading))
     return out
+
+
+def common_word_items(db: sqlite3.Connection) -> list[dict]:
+    """Every word JMdict marks as common, most frequent first: what learners look up most."""
+    rows = db.execute("SELECT ent_seq, primary_form, primary_reading FROM word WHERE common = 1 ORDER BY priority, ent_seq").fetchall()
+    return [_word_item(db, ent_seq, form or reading, reading) for ent_seq, form, reading in rows]
+
+
+def _word_item(db: sqlite3.Connection, ent_seq: int, form: str, reading: str) -> dict:
+    senses = db.execute("SELECT pos, glosses FROM sense WHERE ent_seq = ? ORDER BY idx", (ent_seq,)).fetchall()
+    lines = [f"{i + 1}. [{', '.join(json.loads(pos))}] {'; '.join(json.loads(g))}" for i, (pos, g) in enumerate(senses)]
+    return {
+        "key": str(ent_seq), "kind": "word", "brief": f"word {form} ({reading}); senses: " + " | ".join(lines),
+        "senses": len(senses), "english": [json.loads(g) for _, g in senses],
+    }
 
 
 def validate(item: dict, senses: list[list[str]]) -> list[str]:
@@ -138,9 +148,11 @@ def translate(
 
     client = anthropic.Anthropic(max_retries=4)
     db = sqlite3.connect(db_path)
-    out_path = content_dir / "translations" / "id" / f"{what}.json"
+    # "common-words" adds to words.json: same format, wider selection.
+    out_path = content_dir / "translations" / "id" / ("kanji.json" if what == "kanji" else "words.json")
     existing = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {}
-    items = [it for it in (kanji_items(db) if what == "kanji" else word_items(db)) if it["key"] not in existing]
+    source = {"kanji": kanji_items, "words": word_items, "common-words": common_word_items}[what]
+    items = [it for it in source(db) if it["key"] not in existing]
     if limit:
         items = items[:limit]
     # Requests use numeric ids: the model can echo a kanji as its CJK compatibility twin.

@@ -12,6 +12,11 @@ import dev.laxa.mojimichi.core.path.PathItem
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.int
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
 
 /** Read-only access to the bundled dictionary (dict.db). */
 class DictionaryRepository(
@@ -298,6 +303,22 @@ class DictionaryRepository(
         val raw = db.pathQueries.metaValue("attribution").executeAsOneOrNull() ?: return@withContext emptyList()
         json.decodeFromString<List<Map<String, String>>>(raw).map {
             Attribution(it["name"].orEmpty(), it["license"].orEmpty(), it["url"].orEmpty(), it["text"].orEmpty())
+        }
+    }
+
+    /** Translation and mnemonic coverage per language; see tools/dictbuilder/dictbuilder/coverage.py. */
+    suspend fun coverage(): List<LanguageCoverage> = withContext(io) {
+        val raw = db.pathQueries.metaValue("coverage").executeAsOneOrNull() ?: return@withContext emptyList()
+        val root = json.parseToJsonElement(raw).jsonObject
+        val totals = root.getValue("totals").jsonObject.mapValues { it.value.jsonPrimitive.int }
+        fun share(pair: JsonElement, total: Int?) = pair.jsonArray.let { CoverageShare(it[0].jsonPrimitive.int, it[1].jsonPrimitive.int, total ?: 0) }
+        root.getValue("languages").jsonObject.map { (lang, data) ->
+            val o = data.jsonObject
+            LanguageCoverage(
+                lang = lang,
+                meanings = o["meanings"]?.jsonObject?.mapValues { (scope, v) -> share(v, totals[scope]) }.orEmpty(),
+                mnemonics = o["mnemonics"]?.let { share(it, totals["course_items"]) },
+            )
         }
     }
 

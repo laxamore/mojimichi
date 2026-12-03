@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import loaders, strokes
+from . import coverage, loaders, strokes
 from .fetch import source_file
 from .kana import has_kanji, is_kana, kanji_in, kata_to_hira, kun_stem, reading_variants
 from .learning_path import WordCandidate, build_path
@@ -325,6 +325,7 @@ def build(cfg: BuildConfig) -> bool:
         ),
         "levels": str(max(it.level for it in items)),
     }
+    meta["coverage"] = _j(coverage.compute(db, cfg.content_dir))
     data_version = lock["sources"]["jmdict"]["version"].split("+")[-1][:8] + "-" + meta["build_date"][:10]
     meta["data_version"] = data_version
     db.executemany("INSERT INTO meta VALUES (?,?)", meta.items())

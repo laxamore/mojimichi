@@ -47,6 +47,7 @@ import dev.laxa.mojimichi.data.backup.BackupProblem
 import dev.laxa.mojimichi.data.backup.RestoreMode
 import dev.laxa.mojimichi.data.dict.Attribution
 import dev.laxa.mojimichi.data.dict.DictionaryRepository
+import dev.laxa.mojimichi.data.dict.LanguageCoverage
 import dev.laxa.mojimichi.data.user.AppSettings
 import dev.laxa.mojimichi.data.user.ReviewOrder
 import dev.laxa.mojimichi.data.user.SettingsRepository
@@ -335,11 +336,13 @@ fun BackupScreen(onBack: () -> Unit, vm: BackupViewModel = koinViewModel()) {
 class AboutViewModel(dict: DictionaryRepository) : ViewModel() {
     val attributions = MutableStateFlow<List<Attribution>>(emptyList())
     val dataVersion = MutableStateFlow<String?>(null)
+    val coverage = MutableStateFlow<List<LanguageCoverage>>(emptyList())
 
     init {
         viewModelScope.launch {
             attributions.value = dict.attributions()
             dataVersion.value = dict.meta("data_version")
+            coverage.value = dict.coverage()
         }
     }
 }
@@ -351,11 +354,27 @@ fun AboutScreen(onBack: () -> Unit, vm: AboutViewModel = koinViewModel()) {
     val storage = koinInject<BackupStorage>()
     val attributions by vm.attributions.collectAsState()
     val dataVersion by vm.dataVersion.collectAsState()
+    val coverage by vm.coverage.collectAsState()
     Scaffold(topBar = { BackTopBar(s.about, onBack) }) { pad ->
         Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(s.appName, style = MaterialTheme.typography.headlineMedium)
             Text(s.version(storage.appVersion) + (dataVersion?.let { " · data $it" } ?: ""), style = MaterialTheme.typography.bodyMedium)
             Text(s.aboutBody, style = MaterialTheme.typography.bodyLarge)
+            if (coverage.isNotEmpty()) {
+                SectionTitle(s.coverageTitle)
+                coverage.forEach { c ->
+                    Column {
+                        Text(Lang.entries.firstOrNull { it.code == c.lang }?.let(s::language) ?: c.lang, style = MaterialTheme.typography.titleSmall)
+                        val course = c.course
+                        Text(
+                            if (course == null) s.coverageSource
+                            else s.coverageMeanings(course.donePercent, c.meanings.getValue("common_words").donePercent, c.meanings.getValue("all_words").donePercent, course.reviewedPercent),
+                            style = MaterialTheme.typography.bodySmall,
+                        )
+                        c.mnemonics?.let { Text(s.coverageMnemonics(it.donePercent, it.reviewedPercent), style = MaterialTheme.typography.bodySmall) }
+                    }
+                }
+            }
             SectionTitle(s.dataSources)
             attributions.forEach { a ->
                 Panel(onClick = { links.open(a.url) }) {

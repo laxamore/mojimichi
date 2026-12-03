@@ -102,3 +102,23 @@ data class SearchResults(
 }
 
 data class Attribution(val name: String, val license: String, val url: String, val text: String)
+
+/** Part of a scope that is translated (or written), and the part a person has reviewed. */
+data class CoverageShare(val done: Int, val reviewed: Int, val total: Int) {
+    val donePercent get() = if (total == 0) 0 else done * 100 / total
+    val reviewedPercent get() = if (total == 0) 0 else reviewed * 100 / total
+}
+
+/**
+ * How far one language goes, as computed when the dictionary was built. [meanings] is keyed by
+ * scope (course_kanji, course_words, common_words, all_words) and empty for the source language.
+ */
+data class LanguageCoverage(val lang: String, val meanings: Map<String, CoverageShare>, val mnemonics: CoverageShare?) {
+    /** Kanji and words of the course together. */
+    val course: CoverageShare?
+        get() {
+            val k = meanings["course_kanji"] ?: return null
+            val w = meanings["course_words"] ?: return null
+            return CoverageShare(k.done + w.done, k.reviewed + w.reviewed, k.total + w.total)
+        }
+}

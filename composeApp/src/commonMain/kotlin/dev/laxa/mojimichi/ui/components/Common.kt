@@ -168,6 +168,17 @@ fun ReadingTypeBadge(type: String, modifier: Modifier = Modifier) {
     }
 }
 
+/**
+ * The "translated" tag on machine-translated meanings. The English they came from stays hidden
+ * until the tag is tapped ([open], [onToggle]), so Indonesian mode reads as Indonesian.
+ */
+@Composable
+fun TranslatedTag(open: Boolean, onToggle: () -> Unit) {
+    Box(Modifier.clip(RoundedCornerShape(8.dp)).clickable(onClick = onToggle)) {
+        Tag(LocalStrings.current.translatedMarker + if (open) " ▴" else " ▾")
+    }
+}
+
 @Composable
 fun StageTag(stage: Stage) {
     val c = Studio.colors.stages.getValue(stage)

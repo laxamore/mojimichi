@@ -377,6 +377,10 @@ interface Strings {
     val joyoGrid: String
     val aboutBody: String
     val licenseNote: String
+    val coverageTitle: String
+    fun coverageMeanings(course: Int, common: Int, all: Int, reviewed: Int): String
+    fun coverageMnemonics(written: Int, reviewed: Int): String
+    val coverageSource: String
 }
 
 val LocalStrings = staticCompositionLocalOf<Strings> { EnStrings }
