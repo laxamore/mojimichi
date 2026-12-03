@@ -161,6 +161,12 @@ object IdStrings : Strings {
     override val correct = "Benar"
     override val incorrect = "Salah"
     override val typoForgiven = "Benar (salah ketik kecil dimaafkan)"
+    override fun shakeOtherWord(display: String, twinReading: String, twinMeaning: String) =
+        "Itu $display ($twinReading, $twinMeaning). Yang diminta $display yang lain."
+    override fun twinCueMeaning(meaning: String) = "Yang berarti “$meaning”"
+    override fun twinCueReading(reading: String) = "Yang dibaca $reading"
+    override fun twinNote(display: String, twinReading: String, twinMeaning: String) =
+        "Jangan tertukar dengan $display ($twinReading, $twinMeaning), kata lain dengan tulisan yang sama."
     override fun shakeOtherReading(type: String?) = when (type) {
         "on" -> "Itu memang bacaan kanji ini, tapi yang diminta on'yomi."
         "kun" -> "Itu memang bacaan kanji ini, tapi yang diminta kun'yomi."

@@ -47,6 +47,12 @@ SELECT * FROM prerequisite;
 prerequisitesOf:
 SELECT requires_key FROM prerequisite WHERE item_key = ?;
 
+-- Other words in the path written exactly like the word with this key (空 そら and 空 から).
+twinsOf:
+SELECT item_key FROM path_item
+WHERE item_type = 'word' AND item_key != :key
+  AND substr(item_key, instr(substr(item_key, 3), ':') + 3) = substr(:key, instr(substr(:key, 3), ':') + 3);
+
 mnemonicsFor:
 SELECT * FROM mnemonic WHERE item_key = ? AND lang = ?;
 

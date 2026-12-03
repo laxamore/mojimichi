@@ -31,6 +31,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -40,6 +41,7 @@ import androidx.lifecycle.viewModelScope
 import dev.laxa.mojimichi.core.answer.ShakeReason
 import dev.laxa.mojimichi.core.answer.Verdict
 import dev.laxa.mojimichi.core.model.ItemKey
+import dev.laxa.mojimichi.core.kana.Romaji
 import dev.laxa.mojimichi.core.model.QuestionKind
 import dev.laxa.mojimichi.core.session.Feedback
 import dev.laxa.mojimichi.core.session.ItemTally
@@ -121,6 +123,11 @@ abstract class QuizViewModel(protected val clock: AppClock) : ViewModel() {
         }
         val q = s.current ?: return
         itemStartedAt.getOrPut(q.key) { clock.now() }
+        if (q.kind == QuestionKind.Reading) {
+            // A final "n" stays Latin while typing (it may start な); on submit it is ん.
+            val done = Romaji.convert(input.text, final = true)
+            if (done != input.text) input = TextFieldValue(done, TextRange(done.length))
+        }
         val fb = s.answer(input.text)
         if (fb.verdict is Verdict.Shake && !fb.itemFinished && s.current == q) {
             publish(shake = (fb.verdict as Verdict.Shake).reason)
@@ -268,6 +275,20 @@ fun QuizPane(
                 if (isReading && item.readingType != null) ReadingTypeBadge(item.readingType, Modifier.padding(start = 10.dp))
             }
         }
+        // Another course word is written the same way: say which one is meant, using the half
+        // of the answer that is not being asked.
+        if (item.twin != null) {
+            val cue = if (isReading) s.twinCueMeaning(item.twin.cue) else item.readingLabel?.let(s::twinCueReading)
+            if (cue != null) {
+                JText(
+                    cue,
+                    Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surfaceVariant).padding(vertical = 6.dp),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                )
+            }
+        }
         Column(Modifier.fillMaxWidth().weight(1.6f).verticalScroll(rememberScrollState()).padding(16.dp)) {
             AnswerField(
                 value = input,
@@ -289,6 +310,7 @@ fun QuizPane(
                         ShakeReason.OtherReading -> s.shakeOtherReading(item.readingType)
                         ShakeReason.KanaInMeaning -> s.shakeKanaInMeaning
                         ShakeReason.LatinInReading -> s.shakeLatin
+                        ShakeReason.OtherWord -> item.twin?.let { s.shakeOtherWord(item.display, it.reading, it.meaning) }.orEmpty()
                         ShakeReason.Empty -> s.shakeEmpty
                     },
                     color = colors.shake,

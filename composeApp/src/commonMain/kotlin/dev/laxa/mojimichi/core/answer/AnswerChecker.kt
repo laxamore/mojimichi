@@ -23,6 +23,9 @@ enum class ShakeReason {
     /** Latin letters left in the reading field. */
     LatinInReading,
 
+    /** The answer to another word written the same way (空 から when 空 そら is asked). */
+    OtherWord,
+
     /** Nothing typed. */
     Empty,
 }
@@ -32,6 +35,8 @@ data class MeaningAnswers(
     val accepted: List<String>,
     /** Meanings of other items that a near-miss must not be confused with. */
     val blocked: List<String> = emptyList(),
+    /** Meanings of another word written the same way: they shake instead of failing. */
+    val twin: List<String> = emptyList(),
 )
 
 data class ReadingAnswers(
@@ -39,6 +44,8 @@ data class ReadingAnswers(
     val accepted: List<String>,
     /** Other valid readings that shake instead of failing (kanji only). */
     val alternatives: List<String> = emptyList(),
+    /** Readings of another word written the same way: they shake instead of failing. */
+    val twin: List<String> = emptyList(),
 )
 
 object AnswerChecker {
@@ -63,6 +70,7 @@ object AnswerChecker {
 
         val accepted = answers.accepted.map { it to normalizeMeaning(it) }.filter { it.second.isNotEmpty() }
         accepted.firstOrNull { it.second == given }?.let { return Verdict.Correct(true, it.first) }
+        if (answers.twin.any { normalizeMeaning(it) == given }) return Verdict.Shake(ShakeReason.OtherWord)
         if (!allowTypos) return Verdict.Wrong
 
         val best = accepted.minByOrNull { distance(given, it.second) } ?: return Verdict.Wrong
@@ -81,6 +89,7 @@ object AnswerChecker {
         val accepted = answers.accepted.map(::normalizeReading)
         accepted.firstOrNull { it == given }?.let { return Verdict.Correct(true, it) }
         if (answers.alternatives.map(::normalizeReading).any { it == given }) return Verdict.Shake(ShakeReason.OtherReading)
+        if (answers.twin.map(::normalizeReading).any { it == given }) return Verdict.Shake(ShakeReason.OtherWord)
         return Verdict.Wrong
     }
 

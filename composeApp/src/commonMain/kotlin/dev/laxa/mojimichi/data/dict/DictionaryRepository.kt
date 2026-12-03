@@ -263,6 +263,10 @@ class DictionaryRepository(
         LearningPath(items, prereqs)
     }
 
+    suspend fun twinsOf(key: ItemKey): List<ItemKey> = withContext(io) {
+        db.pathQueries.twinsOf(key.raw).executeAsList().map(::ItemKey)
+    }
+
     suspend fun mnemonics(key: ItemKey, lang: Lang): Map<String, Pair<String, Boolean>> = withContext(io) {
         db.pathQueries.mnemonicsFor(key.raw, lang.code).executeAsList().associate { it.kind to (it.text to (it.draft == 1L)) }
     }

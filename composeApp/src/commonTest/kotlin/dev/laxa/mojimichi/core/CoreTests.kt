@@ -81,6 +81,16 @@ class AnswerCheckerTest {
         assertEquals(Verdict.Shake(ShakeReason.OtherReading), v)
     }
 
+    @Test fun sameSpellingWordShakes() {
+        // 空 そら "sky" is asked; から "empty" is the other 空 in the course.
+        val r = ReadingAnswers(listOf("そら"), twin = listOf("から"))
+        assertEquals(Verdict.Shake(ShakeReason.OtherWord), AnswerChecker.checkReading("から", r))
+        assertIs<Verdict.Correct>(AnswerChecker.checkReading("そら", r))
+        val m = MeaningAnswers(listOf("sky"), twin = listOf("emptiness", "empty"))
+        assertEquals(Verdict.Shake(ShakeReason.OtherWord), AnswerChecker.checkMeaning("empty", m))
+        assertEquals(Verdict.Wrong, AnswerChecker.checkMeaning("water", m))
+    }
+
     @Test fun wrongReading() { assertEquals(Verdict.Wrong, AnswerChecker.checkReading("がく", ReadingAnswers(listOf("せい")))) }
     @Test fun latinInReadingShakes() { assertEquals(Verdict.Shake(ShakeReason.LatinInReading), AnswerChecker.checkReading("sei", ReadingAnswers(listOf("せい")))) }
     @Test fun kunReadingNormalised() { assertEquals("いきる", AnswerChecker.normalizeReading("い.きる")) }

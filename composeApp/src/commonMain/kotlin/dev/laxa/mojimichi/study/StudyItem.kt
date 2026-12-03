@@ -44,11 +44,19 @@ data class StudyItem(
     val mnemonicReading: Mnemonic?,
     val synonyms: List<String>,
     val note: String?,
+    /** Another word in the course written the same way, if any: the quiz then gives a cue. */
+    val twin: Twin? = null,
 ) {
     val type: ItemType get() = key.type
 }
 
 data class Mnemonic(val text: String, val mine: Boolean, val draft: Boolean)
+
+/**
+ * A different word with the same spelling (空 から next to 空 そら), shown by its reading and
+ * meaning. [cue] is this item's own meaning that the other word does not share, for the prompt.
+ */
+data class Twin(val reading: String, val meaning: String, val cue: String)
 
 /** Builds [StudyItem]s from the dictionary and the learner's own content. */
 class StudyItemFactory(private val dict: DictionaryRepository, private val study: StudyRepository) {
@@ -107,7 +115,7 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
         )
     }
 
-    private suspend fun word(key: ItemKey, lang: Lang, acceptEnglish: Boolean, details: Boolean): StudyItem? {
+    private suspend fun word(key: ItemKey, lang: Lang, acceptEnglish: Boolean, details: Boolean, withTwin: Boolean = true): StudyItem? {
         val entSeq = key.entSeq ?: return null
         val w = dict.word(entSeq) ?: return null
         val form = key.text
@@ -127,13 +135,20 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
         val accepted = meanings + synonyms + if (lang == Lang.Indonesian && (!translated || acceptEnglish)) english else emptyList()
         val reading = readings.first()
         val (mm, mr) = mnemonics(key, lang)
+        // A word spelled like another course word: that word's answers shake instead of failing.
+        val twin = if (withTwin) dict.twinsOf(key).firstNotNullOfOrNull { word(it, lang, acceptEnglish, details = false, withTwin = false) } else null
+        val readingAnswers = readings.map { Kana.toHiragana(it.text) }.distinct()
+        val twinMeanings = twin?.prompt?.meanings?.accepted.orEmpty().filter { m ->
+            accepted.none { AnswerChecker.normalizeMeaning(it) == AnswerChecker.normalizeMeaning(m) }
+        }
+        val twinReadings = twin?.prompt?.readings?.accepted.orEmpty().filter { it !in readingAnswers }
         val kanjiParts = if (details) dict.kanjiMany(Kana.kanjiIn(form)) else emptyList()
         return StudyItem(
             key = key, display = form, meanings = meanings, meaningsDraft = translated && !verified, englishMeanings = english,
             prompt = Prompt(
                 key,
-                MeaningAnswers(accepted),
-                if (Kana.hasKanji(form)) ReadingAnswers(readings.map { Kana.toHiragana(it.text) }.distinct()) else null,
+                MeaningAnswers(accepted, twin = twinMeanings),
+                if (Kana.hasKanji(form)) ReadingAnswers(readingAnswers, twin = twinReadings) else null,
             ),
             speechText = Kana.toHiragana(reading.text), readingLabel = reading.text, readingType = null,
             otherReadings = readings.drop(1).map { it.text },
@@ -143,6 +158,14 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
             pitch = reading.pitch,
             sentences = if (details) dict.sentences(entSeq, 3) else emptyList(),
             mnemonicMeaning = mm, mnemonicReading = mr, synonyms = synonyms, note = study.note(key),
+            twin = twin?.let { t ->
+                // Each side is named by a meaning the other does not share (人: "seseorang" vs "warga").
+                val theirs = t.prompt.meanings.accepted.map(AnswerChecker::normalizeMeaning).toSet()
+                val ours = accepted.map(AnswerChecker::normalizeMeaning).toSet()
+                val cue = meanings.firstOrNull { AnswerChecker.normalizeMeaning(it) !in theirs } ?: meanings.first()
+                val theirMeaning = t.meanings.firstOrNull { AnswerChecker.normalizeMeaning(it) !in ours } ?: t.meanings.first()
+                Twin(t.readingLabel ?: t.display, theirMeaning, cue)
+            },
         )
     }
 }
