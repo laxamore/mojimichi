@@ -500,6 +500,6 @@ object IdStrings : Strings {
     override fun writingPausedBody(limit: Int) = "Pelajaran menulis dijeda: lebih dari $limit item tulis di tahap Benih. Selesaikan ulasan menulis dan pelajarannya akan kembali."
     override val writingDailyLimitReached = "Batas tulisan baru hari ini tercapai. Pelajaran menulis lagi besok."
     override val writingFreehand = "Pertahankan goresanku"
-    override val writingFreehandBody = "Goresanmu tetap seperti yang kamu gambar, tidak diganti bentuk contoh. Tetap diperiksa."
+    override val writingFreehandBody = "Saat menulis dari ingatan, goresanmu tetap seperti yang kamu gambar, tidak diganti bentuk contoh. Tetap diperiksa. Mode menjiplak dan terpandu tetap menampilkan contoh."
     override val coverageSource = "Arti: bahasa asli kamus"
 }

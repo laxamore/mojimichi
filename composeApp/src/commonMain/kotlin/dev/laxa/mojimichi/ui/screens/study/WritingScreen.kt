@@ -207,7 +207,9 @@ fun WritingScreen(args: WritingArgs, onBack: () -> Unit, vm: WritingViewModel = 
                         flashWrong = st.flashWrong,
                         onStroke = vm::onStroke,
                         revealIndex = st.revealIndex,
-                        drawn = st.drawn.takeIf { st.freehand },
+                        // Freehand only applies when writing from memory; tracing and guided writing
+                        // keep redrawing accepted strokes as the model, which is the point of them.
+                        drawn = st.drawn.takeIf { st.freehand && task.guide == WritingGuide.Memory },
                         modifier = Modifier.widthIn(max = 420.dp),
                     )
                     Text(

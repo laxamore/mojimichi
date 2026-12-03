@@ -503,6 +503,6 @@ object EnStrings : Strings {
     override fun writingPausedBody(limit: Int) = "Writing lessons are paused: more than $limit writing items are at the Seed stage. Catch up on writing reviews and they will come back."
     override val writingDailyLimitReached = "Today's new writing limit is reached. More writing lessons tomorrow."
     override val writingFreehand = "Keep my own strokes"
-    override val writingFreehandBody = "Your strokes stay as you draw them instead of snapping to the model shape. They are still checked."
+    override val writingFreehandBody = "When writing from memory, your strokes stay as you draw them instead of snapping to the model shape. They are still checked. Tracing and guided writing still show the model."
     override val coverageSource = "Meanings: the dictionaries' own language"
 }
