@@ -104,8 +104,8 @@ fun SettingsScreen(onBackup: () -> Unit, onAbout: () -> Unit, vm: SettingsViewMo
         SectionTitle(s.sectionStudy)
         Choice(s.dailyNewLimit, listOf(5, 10, 15, 20, 30, 50), settings.dailyNewLimit, { "$it" }, s.dailyNewLimitBody) { v -> vm.update { it.copy(dailyNewLimit = v) } }
         Choice(s.lessonBatch, listOf(3, 5, 7, 10), settings.lessonBatchSize, { "$it" }) { v -> vm.update { it.copy(lessonBatchSize = v) } }
-        Choice(s.apprenticeLimit, listOf(50, 75, 100, 150, 200, 9999), settings.apprenticeLimit, { if (it >= 9999) s.off else "$it" }, s.apprenticeLimitBody) { v ->
-            vm.update { it.copy(apprenticeLimit = v) }
+        Choice(s.seedLimit, listOf(50, 75, 100, 150, 200, 9999), settings.seedLimit, { if (it >= 9999) s.off else "$it" }, s.seedLimitBody) { v ->
+            vm.update { it.copy(seedLimit = v) }
         }
         Choice(s.retention, listOf(0.85, 0.88, 0.9, 0.92, 0.95), settings.desiredRetention, { "${(it * 100).toInt()}%" }, s.retentionBody) { v ->
             vm.update { it.copy(desiredRetention = v) }

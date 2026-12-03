@@ -11,11 +11,11 @@ Learn kanji and vocabulary with lessons, typed reviews and spaced repetition (FS
 ## Features
 
 **Study**
-- Learning path of ~3,000 kanji (Jōyō, then Jinmeiyō) in 99 levels, with 98 components and ~5,300 words on the main track plus ~3,500 optional extra words.
-- Components unlock kanji, kanji unlock words, 90% of a level's kanji at Guru levels you up.
+- Learning path of ~3,000 kanji (Jōyō, then Jinmeiyō) in 98 levels, with 98 components and ~5,500 words on the main track plus ~3,500 optional extra words.
+- Components unlock kanji, kanji unlock words, 90% of a level's kanji at Sprout (a week or more) levels you up.
 - Lessons in batches, then typed reviews: meaning and reading are separate questions; romaji turns into kana as you type, so no Japanese keyboard is needed.
 - Typo tolerance, your own synonyms, a "shake" for a valid but different kanji reading, and "I made a typo" undo.
-- FSRS-5 scheduling with learning steps (4 h → 8 h), leech detection and a workload guard (daily new-item limit, lessons paused when Apprentice items pile up).
+- FSRS-5 scheduling with learning steps (4 h → 8 h), leech detection and a workload guard (daily new-item limit, lessons paused when Seed-stage items pile up).
 
 **Strict level skipping**
 - Placement test (adaptive, ~15 minutes) suggests a level; nothing is unlocked by it.
@@ -110,11 +110,23 @@ The shared code (logic, data, UI) is Kotlin Multiplatform and has no Android dep
 ## Content
 
 - **Component names** (`content/components.toml`): all 253 RADKFILE components, named in English and Indonesian. Names are unique so an answer always identifies one component.
-- **Mnemonics** (`content/mnemonics/<lang>/*.json`, optional): `{"k:生": {"meaning": "…", "reading": "…", "draft": true}}`. The pipeline rejects a reading mnemonic that quotes kana which isn't a reading of that kanji. None are shipped yet; learners can write their own in the app.
-- **Indonesian meanings** (`content/translations/id/kanji.json`, `words.json`, optional): `{"生": {"meanings": ["hidup", …]}}` and `{"1206900": {"senses": {"0": {"glosses": ["murid"], "verified": false}}}}`. Translations marked unverified are shown with a "Translated" tag and English is still accepted in reviews.
+- **Mnemonics** (`content/mnemonics/<lang>/*.json`): `{"k:生": {"meaning": "…", "reading": "…", "draft": true}}`, for every component and kanji in English and Indonesian. `handwritten.json` holds the reviewed ones; the `levelNN.json` files were drafted with Claude (`dictbuilder generate-mnemonics`) and show as drafts. The pipeline rejects a reading mnemonic that quotes kana which isn't the taught reading. Learners can also write their own in the app.
+- **Indonesian meanings** (`content/translations/id/kanji.json`, `words.json`), for every kanji and word in the course, made with `dictbuilder translate-meanings`: `{"生": {"meanings": ["hidup", …]}}` and `{"1206900": {"senses": {"0": {"glosses": ["murid"], "verified": false}}}}`. Translations marked unverified are shown with a "Translated" tag and English is still accepted in reviews.
 
 ## Data sources and licenses
 
-App code: Apache License 2.0 (`LICENSE`). The generated dictionary database is CC BY-SA 4.0, built from JMdict, KANJIDIC2 and KRADFILE/RADKFILE (EDRDG), JmdictFurigana, KanjiVG, Kanjium (including Tanos JLPT data) and Tatoeba example sentences. See [ATTRIBUTION.md](ATTRIBUTION.md); the same credits are shown in the app under Settings → Data sources.
+The generated dictionary database is CC BY-SA 4.0, built from JMdict, KANJIDIC2 and KRADFILE/RADKFILE (EDRDG), JmdictFurigana, KanjiVG, Kanjium (including Tanos JLPT data) and Tatoeba example sentences. See [ATTRIBUTION.md](ATTRIBUTION.md); the same credits are shown in the app under Settings → Data sources.
 
 The study flow is inspired by spaced-repetition kanji courses in general; no content from any commercial course is used.
+
+## License
+
+Mojimichi mixes three licenses:
+
+- **Code** (the app and `tools/`): [Apache License 2.0](LICENSE).
+- **Content** in [`content/`](content/LICENSE.md) (Indonesian translations, mnemonics, component names,
+  sound keywords): CC BY-SA 4.0. The translations adapt JMdict and KANJIDIC2.
+- **App icon**: derived from KanjiVG, CC BY-SA 3.0.
+
+The dictionary database built by `tools/dictbuilder` (`dict.db`, not stored in this repository) is
+CC BY-SA 4.0. See [ATTRIBUTION.md](ATTRIBUTION.md) for every data source and its notice.

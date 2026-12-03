@@ -110,7 +110,7 @@ class SchedulerTest {
             c = scheduler.answer(c, Grade.Good, now).card
         }
         assertTrue(c.passed)
-        assertTrue(c.stage >= Stage.Guru)
+        assertTrue(c.stage >= Stage.Sprout)
     }
 
     @Test fun lapseGoesToRelearningAndCountsLapses() {

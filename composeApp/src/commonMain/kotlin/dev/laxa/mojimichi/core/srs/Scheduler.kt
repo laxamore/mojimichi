@@ -50,23 +50,26 @@ data class Card(
     val stage: Stage
         get() = when (state) {
             CardState.Lesson -> Stage.Lesson
-            CardState.Verify -> Stage.Apprentice
-            CardState.Learning, CardState.Relearning -> Stage.Apprentice
+            CardState.Verify -> Stage.Seed
+            CardState.Learning, CardState.Relearning -> Stage.Seed
             CardState.Suspended, CardState.Review -> Stage.forInterval(intervalDays ?: 0.0)
         }
 }
 
-/** Display stages, derived from the interval so the familiar labels keep their meaning. */
+/**
+ * Display stages, derived from the interval: a card grows from a seed into a forest. Sprout (a week
+ * or more) is the "passed" mark that unlocks later items.
+ */
 enum class Stage {
-    Lesson, Apprentice, Guru, Master, Enlightened, Burned;
+    Lesson, Seed, Sprout, Bloom, Tree, Forest;
 
     companion object {
         fun forInterval(days: Double): Stage = when {
-            days < 7 -> Apprentice
-            days < 30 -> Guru
-            days < 120 -> Master
-            days < 365 -> Enlightened
-            else -> Burned
+            days < 7 -> Seed
+            days < 30 -> Sprout
+            days < 120 -> Bloom
+            days < 365 -> Tree
+            else -> Forest
         }
     }
 }

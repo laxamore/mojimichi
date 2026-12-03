@@ -141,7 +141,7 @@ fun HomeScreen(
                 footer = if (d.reviewsDue == 0) d.nextReviewAt?.let { s.nextReview(relativeTime(it, st.now, s)) } ?: s.noReviews else null,
             )
         }
-        if (d.pausedForWorkload) Notice(s.lessonsPausedBody(st.settings.apprenticeLimit))
+        if (d.pausedForWorkload) Notice(s.lessonsPausedBody(st.settings.seedLimit))
 
         if (st.settings.writingEnabled && (d.writingLessons > 0)) {
             Panel(Modifier.padding(top = 12.dp), onClick = onWritingLessons) {

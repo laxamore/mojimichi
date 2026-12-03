@@ -68,11 +68,11 @@ private val lightStudy = StudyColors(
     onReadingType = Ink,
     stages = mapOf(
         Stage.Lesson to Color(0xFF9E9A93),
-        Stage.Apprentice to Color(0xFFD9795F),
-        Stage.Guru to Color(0xFF7B6FC4),
-        Stage.Master to Color(0xFF3C7DC4),
-        Stage.Enlightened to Color(0xFF2F9E8F),
-        Stage.Burned to Color(0xFF55524D),
+        Stage.Seed to Color(0xFFD9795F),
+        Stage.Sprout to Color(0xFF7B6FC4),
+        Stage.Bloom to Color(0xFF3C7DC4),
+        Stage.Tree to Color(0xFF2F9E8F),
+        Stage.Forest to Color(0xFF55524D),
     ),
     locked = Color(0xFFE2DDD5),
 )
@@ -87,7 +87,7 @@ private val darkStudy = lightStudy.copy(
     wrong = Color(0xFFF2766B),
     shake = Color(0xFFE0A84A),
     locked = Color(0xFF34302A),
-    stages = lightStudy.stages + (Stage.Burned to Color(0xFF8F8A82)),
+    stages = lightStudy.stages + (Stage.Forest to Color(0xFF8F8A82)),
 )
 
 private val lightScheme: ColorScheme = lightColorScheme(

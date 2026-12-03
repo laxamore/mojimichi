@@ -305,8 +305,8 @@ interface Strings {
     val dailyNewLimit: String
     val dailyNewLimitBody: String
     val lessonBatch: String
-    val apprenticeLimit: String
-    val apprenticeLimitBody: String
+    val seedLimit: String
+    val seedLimitBody: String
     val retention: String
     val retentionBody: String
     val reviewOrder: String

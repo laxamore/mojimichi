@@ -163,8 +163,8 @@ class StudyService(
             forecastHours = hours.toList(),
             forecastDays = days.toList(),
             stageCounts = cards.filter { it.skill == Skill.Recognition }.groupingBy { it.stage }.eachCount(),
-            pausedForWorkload = apprenticeCount(cards) >= s.apprenticeLimit,
-            dailyLimitReached = waiting.isNotEmpty() && allowance <= 0 && apprenticeCount(cards) < s.apprenticeLimit,
+            pausedForWorkload = seedCount(cards) >= s.seedLimit,
+            dailyLimitReached = waiting.isNotEmpty() && allowance <= 0 && seedCount(cards) < s.seedLimit,
             writingLessons = cards.count { it.skill == Skill.Writing && it.state == CardState.Lesson },
             leeches = cards.count { it.leech && it.state != CardState.Suspended },
             skippedLevels = skips.count { it.status == "passed" },
@@ -172,12 +172,12 @@ class StudyService(
         )
     }
 
-    private fun apprenticeCount(cards: List<Card>) =
-        cards.count { it.skill == Skill.Recognition && it.state != CardState.Lesson && it.state != CardState.Verify && it.stage == Stage.Apprentice }
+    private fun seedCount(cards: List<Card>) =
+        cards.count { it.skill == Skill.Recognition && it.state != CardState.Lesson && it.state != CardState.Verify && it.stage == Stage.Seed }
 
     /** New items still allowed today, in kanji-equivalents (components and words count half). */
     private suspend fun lessonAllowance(s: AppSettings, cards: List<Card>): Int {
-        if (apprenticeCount(cards) >= s.apprenticeLimit) return 0
+        if (seedCount(cards) >= s.seedLimit) return 0
         val startedToday = study.logsSince(clock.dayStart())
             .filter { it.kind == "lesson" && it.skill == Skill.Recognition }
             .sumOf { if (it.key.type == ItemType.Kanji) 2 else 1 }

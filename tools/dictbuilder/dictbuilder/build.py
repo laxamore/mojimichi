@@ -460,9 +460,17 @@ def write_attribution(path: Path, lock: dict) -> None:
             lines += [f"- **{s.name}**: {s.attribution}"]
     lines += [
         "",
-        "Fonts: Noto Sans JP and Klee One, SIL Open Font License 1.1.",
+        "## This project's own files",
         "",
-        "Component names (`content/components.toml`) and app content are original to this project.",
+        "- Code (the app and `tools/`): Apache License 2.0, see `LICENSE`.",
+        "- `content/` (Indonesian translations, mnemonics, component names, sound keywords): CC BY-SA 4.0,",
+        "  see `content/LICENSE.md`. The Indonesian translations adapt JMdict and KANJIDIC2 meanings and",
+        "  keep their English source text. Most mnemonics were drafted with Claude (Anthropic) and are",
+        "  marked as drafts in the app.",
+        "- App icon (`ic_launcher_*.xml` and `ic_notification.xml` in `composeApp/src/androidMain/res/drawable/`,",
+        "  made by `tools/icon/generate.py`): built from KanjiVG's strokes for 道, CC BY-SA 3.0.",
+        "",
+        "The app uses the device's fonts; none are bundled.",
         "",
     ]
     path.write_text("\n".join(lines), encoding="utf-8")

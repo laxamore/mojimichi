@@ -4,6 +4,9 @@ The icon is a hanko-style seal: cream brush strokes of 道 on vermilion, inside 
 cream border. Run after `dictbuilder fetch`:
 
     python3 tools/icon/generate.py
+
+The icons are derived from KanjiVG (https://kanjivg.tagaini.net), (C) Ulrich Apel, and are
+licensed under CC BY-SA 3.0 like it.
 """
 
 from __future__ import annotations

@@ -29,7 +29,7 @@ data class ProgressSnapshot(
     val currentLevel: Int,
     /** Items that already have a card (unlocked at some point). */
     val unlocked: Set<ItemKey>,
-    /** Items that count as passed (Guru reached, or proven in an exam). */
+    /** Items that count as passed (Sprout reached, or proven in an exam). */
     val passed: Set<ItemKey>,
     val extraVocabulary: Boolean,
 )
