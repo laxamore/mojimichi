@@ -101,11 +101,18 @@ class ExternalLookup {
     }
 }
 
-/** Camera text capture for dictionary lookups (on-device OCR). */
+/** Live camera text reading for dictionary lookups (on-device OCR). */
 interface CameraTextCapture {
     val supported: Boolean
 
-    /** Shows the camera; [onLines] receives recognised Japanese lines. */
+    /**
+     * The live camera, filling [modifier]. While [paused] is false, [onText] receives the Japanese
+     * lines that overlap [aim] (the aiming box, as fractions of the preview) a few times a second.
+     * Asks for the camera permission itself.
+     */
     @androidx.compose.runtime.Composable
-    fun Content(onLines: (List<String>) -> Unit, onClose: () -> Unit)
+    fun Preview(aim: AimBox, paused: Boolean, onText: (List<String>) -> Unit, modifier: androidx.compose.ui.Modifier)
 }
+
+/** A rectangle as fractions (0..1) of the camera preview. */
+data class AimBox(val left: Float, val top: Float, val right: Float, val bottom: Float)

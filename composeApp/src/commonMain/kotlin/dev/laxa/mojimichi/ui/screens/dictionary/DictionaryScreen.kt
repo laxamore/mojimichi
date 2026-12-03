@@ -106,7 +106,6 @@ class DictionaryViewModel(
     val inkStrokes = MutableStateFlow<List<List<Pair<Offset, Long>>>>(emptyList())
     val candidates = MutableStateFlow<List<String>>(emptyList())
     val inkReady = ink.modelReady
-    val cameraLines = MutableStateFlow<List<String>>(emptyList())
     private var inkJob: Job? = null
 
     init {
@@ -146,6 +145,8 @@ class DictionaryViewModel(
         study.clearSearches()
         recent.value = emptyList()
     }
+
+    suspend fun wordAt(text: String, start: Int): String = dict.wordAt(text, start)
 
     fun setMode(m: SearchMode) {
         mode.value = m
@@ -199,7 +200,12 @@ fun DictionaryScreen(onOpen: (ItemKey) -> Unit, vm: DictionaryViewModel = koinVi
     val camera = koinInject<CameraTextCapture>()
 
     if (mode == SearchMode.Camera) {
-        camera.Content(onLines = { vm.cameraLines.value = it; vm.setMode(SearchMode.Text) }, onClose = { vm.setMode(SearchMode.Text) })
+        CameraSearch(
+            camera,
+            wordAt = vm::wordAt,
+            onSearch = { vm.query.value = it; vm.setMode(SearchMode.Text) },
+            onClose = { vm.setMode(SearchMode.Text) },
+        )
         return
     }
 
@@ -242,16 +248,8 @@ private fun Results(vm: DictionaryViewModel, onOpen: (ItemKey) -> Unit) {
     val s = LocalStrings.current
     val results by vm.results.collectAsState()
     val recent by vm.recent.collectAsState()
-    val cameraLines by vm.cameraLines.collectAsState()
     val r = results
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp)) {
-        if (cameraLines.isNotEmpty() && r == null) {
-            item { SectionTitle(s.tapToSearch) }
-            items(cameraLines) { line ->
-                JText(line, Modifier.fillMaxWidth().clickable { vm.query.value = line }.padding(vertical = 10.dp), style = MaterialTheme.typography.titleMedium)
-                HorizontalDivider()
-            }
-        }
         if (r == null) {
             if (recent.isNotEmpty()) {
                 item {

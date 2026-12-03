@@ -190,6 +190,27 @@ class DictionaryRepository(
         return ordered.values.take(limit)
     }
 
+    /**
+     * The word that starts at [start] in [text], for tapping into camera text: the longest stretch
+     * (up to 12 characters) that is a dictionary form or reading, or an inflection of one
+     * (乗った). Falls back to the single character.
+     */
+    suspend fun wordAt(text: String, start: Int): String = withContext(io) {
+        val rest = text.substring(start)
+        (minOf(rest.length, 12) downTo 2).map { rest.substring(0, it) }.firstOrNull(::isWord) ?: rest.take(1)
+    }
+
+    private fun isWord(text: String): Boolean {
+        fun exists(t: String) = db.wordQueries.idsByFormExact(t, 1).executeAsList().isNotEmpty() ||
+            (Kana.isAllKana(t) && db.wordQueries.idsByReadingExact(Kana.toHiragana(t), 1).executeAsList().isNotEmpty())
+        if (exists(text)) return true
+        return Deinflector.deinflect(text).drop(1).any { candidate ->
+            val ids = db.wordQueries.idsByFormExact(candidate.text, 10).executeAsList().map { it.ent_seq } +
+                if (Kana.isAllKana(candidate.text)) db.wordQueries.idsByReadingExact(Kana.toHiragana(candidate.text), 10).executeAsList().map { it.ent_seq } else emptyList()
+            ids.any { id -> candidate.matches(db.wordQueries.sensesFor(id).executeAsList().flatMap { list(it.pos) }) }
+        }
+    }
+
     private fun ftsQuery(text: String): String {
         val words = text.lowercase().split(Regex("[^\\p{L}\\p{N}']+")).filter { it.isNotBlank() }
         return if (words.size == 1) words[0] + "*" else "\"" + words.joinToString(" ") + "\""

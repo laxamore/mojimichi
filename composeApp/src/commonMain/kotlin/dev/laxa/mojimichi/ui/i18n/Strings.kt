@@ -238,8 +238,10 @@ interface Strings {
     fun resultCount(n: Int): String
     val cameraHint: String
     val cameraPermission: String
-    val capture: String
+    val cameraPause: String
+    val cameraResume: String
     val tapToSearch: String
+    val searchLine: String
     val commonWord: String
     fun jlpt(n: Int): String
 

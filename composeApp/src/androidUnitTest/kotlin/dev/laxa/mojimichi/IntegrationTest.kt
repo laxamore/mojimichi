@@ -81,6 +81,14 @@ class IntegrationTest {
         assertTrue(dict.search("eat", Lang.English).kanji.none { it.literal == "\uFA19" })
     }
 
+    @Test fun wordAtFindsTheTappedWord() = runBlocking {
+        if (!ready) return@runBlocking
+        val line = "電車に乗った"
+        assertEquals("電車", dict.wordAt(line, 0))
+        assertEquals("乗った", dict.wordAt(line, 3))
+        assertTrue(dict.search(dict.wordAt(line, 3), Lang.English).words.any { it.summary.form == "乗る" })
+    }
+
     @Test fun kanjiDataIsComplete() = runBlocking {
         if (!ready) return@runBlocking
         val k = assertNotNull(dict.kanji("生"))

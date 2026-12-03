@@ -279,10 +279,12 @@ object EnStrings : Strings {
     override val inkModelBody = "Handwriting recognition needs a one-time download (about 20 MB). After that it works offline."
     override val selectComponents = "Select components"
     override fun resultCount(n: Int) = count(n, "result", "results")
-    override val cameraHint = "Point at Japanese text and capture"
+    override val cameraHint = "Point the box at Japanese text"
     override val cameraPermission = "Camera permission is needed to read text."
-    override val capture = "Capture"
-    override val tapToSearch = "Tap a line to search it"
+    override val cameraPause = "Pause"
+    override val cameraResume = "Resume"
+    override val tapToSearch = "Tap a character to look up the word that starts there"
+    override val searchLine = "Search the whole line"
     override val commonWord = "Common"
     override fun jlpt(n: Int) = "N$n"
 
