@@ -32,6 +32,10 @@ data class StudyColors(
     val readingQuestion: Color,
     val meaningQuestion: Color,
     val onQuestion: Color,
+    /** Badges for the kind of kanji reading asked or shown (音 on'yomi, 訓 kun'yomi). */
+    val onyomi: Color,
+    val kunyomi: Color,
+    val onReadingType: Color,
     val stages: Map<Stage, Color>,
     val locked: Color,
 ) {
@@ -59,6 +63,9 @@ private val lightStudy = StudyColors(
     readingQuestion = Ink,
     meaningQuestion = Color(0xFFEDE7DD),
     onQuestion = Color.White,
+    onyomi = Color(0xFFF2B544),
+    kunyomi = Color(0xFF7CC4F0),
+    onReadingType = Ink,
     stages = mapOf(
         Stage.Lesson to Color(0xFF9E9A93),
         Stage.Apprentice to Color(0xFFD9795F),

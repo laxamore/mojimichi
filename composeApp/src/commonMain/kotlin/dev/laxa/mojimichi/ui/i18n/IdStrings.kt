@@ -156,6 +156,7 @@ object IdStrings : Strings {
 
     override val answerHint = "Jawabanmu"
     override val readingHint = "答え (ketik romaji atau kana)"
+    override fun readingHintFor(type: String) = if (type == "on") "音 on'yomi (ketik romaji atau kana)" else "訓 kun'yomi (ketik romaji atau kana)"
     override val submit = "Kirim"
     override val correct = "Benar"
     override val incorrect = "Salah"

@@ -148,6 +148,7 @@ interface Strings {
     // reviews and answers
     val answerHint: String
     val readingHint: String
+    fun readingHintFor(type: String): String
     val submit: String
     val correct: String
     val incorrect: String

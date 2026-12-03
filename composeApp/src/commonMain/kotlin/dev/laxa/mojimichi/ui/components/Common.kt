@@ -151,6 +151,23 @@ fun Tag(text: String, color: Color = MaterialTheme.colorScheme.secondaryContaine
     }
 }
 
+/** 音 On'yomi or 訓 Kun'yomi: which kind of kanji reading is asked for or shown. */
+@Composable
+fun ReadingTypeBadge(type: String, modifier: Modifier = Modifier) {
+    val s = LocalStrings.current
+    val on = type == "on"
+    val fg = Studio.colors.onReadingType
+    Row(
+        modifier.clip(RoundedCornerShape(8.dp)).background(if (on) Studio.colors.onyomi else Studio.colors.kunyomi)
+            .padding(horizontal = 8.dp, vertical = 3.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        JText(if (on) "音" else "訓", style = MaterialTheme.typography.labelLarge, color = fg)
+        Spacer(Modifier.width(4.dp))
+        Text(if (on) s.onyomi else s.kunyomi, style = MaterialTheme.typography.labelLarge, color = fg)
+    }
+}
+
 @Composable
 fun StageTag(stage: Stage) {
     val c = Studio.colors.stages.getValue(stage)

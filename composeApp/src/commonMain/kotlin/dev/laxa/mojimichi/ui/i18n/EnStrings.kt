@@ -159,6 +159,7 @@ object EnStrings : Strings {
 
     override val answerHint = "Your answer"
     override val readingHint = "答え (type romaji or kana)"
+    override fun readingHintFor(type: String) = if (type == "on") "音 on'yomi (type romaji or kana)" else "訓 kun'yomi (type romaji or kana)"
     override val submit = "Submit"
     override val correct = "Correct"
     override val incorrect = "Incorrect"

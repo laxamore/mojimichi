@@ -27,6 +27,7 @@ import dev.laxa.mojimichi.core.model.ItemKey
 import dev.laxa.mojimichi.core.model.ItemType
 import dev.laxa.mojimichi.study.Mnemonic
 import dev.laxa.mojimichi.study.StudyItem
+import dev.laxa.mojimichi.ui.components.ReadingTypeBadge
 import dev.laxa.mojimichi.ui.components.ItemTile
 import dev.laxa.mojimichi.ui.components.JText
 import dev.laxa.mojimichi.ui.components.Panel
@@ -68,7 +69,7 @@ fun ItemDetails(
             SectionTitle(s.reading)
             Row(verticalAlignment = Alignment.CenterVertically) {
                 JText(item.readingLabel, style = MaterialTheme.typography.headlineSmall)
-                item.readingType?.let { Text("  ${if (it == "on") s.onyomi else s.kunyomi}", color = MaterialTheme.colorScheme.onSurfaceVariant) }
+                item.readingType?.let { ReadingTypeBadge(it, Modifier.padding(start = 12.dp)) }
                 if (onSpeak != null && item.speechText != null) {
                     IconButton(onClick = { onSpeak(item.speechText) }) { Icon(Icons.AutoMirrored.Outlined.VolumeUp, contentDescription = s.speak) }
                 }

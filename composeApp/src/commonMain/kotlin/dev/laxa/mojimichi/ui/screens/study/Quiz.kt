@@ -48,6 +48,7 @@ import dev.laxa.mojimichi.core.session.ReviewSession
 import dev.laxa.mojimichi.core.session.SessionMode
 import dev.laxa.mojimichi.study.AppClock
 import dev.laxa.mojimichi.study.StudyItem
+import dev.laxa.mojimichi.ui.components.ReadingTypeBadge
 import dev.laxa.mojimichi.ui.components.AnswerField
 import dev.laxa.mojimichi.ui.components.JText
 import dev.laxa.mojimichi.ui.i18n.LocalStrings
@@ -257,18 +258,26 @@ fun QuizPane(
             Modifier.fillMaxWidth().background(if (isReading) colors.readingQuestion else colors.meaningQuestion).padding(vertical = 10.dp),
             contentAlignment = Alignment.Center,
         ) {
-            Text(
-                if (isReading) s.readingQuestion(item.type) else s.meaningQuestion(item.type),
-                color = if (isReading) colors.onQuestion else MaterialTheme.colorScheme.onSurface,
-                style = MaterialTheme.typography.titleMedium,
-            )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    if (isReading) s.readingQuestion(item.type) else s.meaningQuestion(item.type),
+                    color = if (isReading) colors.onQuestion else MaterialTheme.colorScheme.onSurface,
+                    style = MaterialTheme.typography.titleMedium,
+                )
+                // Kanji have several readings: say which one is wanted before the learner answers.
+                if (isReading && item.readingType != null) ReadingTypeBadge(item.readingType, Modifier.padding(start = 10.dp))
+            }
         }
         Column(Modifier.fillMaxWidth().weight(1.6f).verticalScroll(rememberScrollState()).padding(16.dp)) {
             AnswerField(
                 value = input,
                 onValueChange = { if (ui.feedback == null) onInput(it) },
                 reading = isReading,
-                placeholder = if (isReading) s.readingHint else s.answerHint,
+                placeholder = when {
+                    !isReading -> s.answerHint
+                    item.readingType != null -> s.readingHintFor(item.readingType)
+                    else -> s.readingHint
+                },
                 onSubmit = onSubmit,
                 containerColor = fieldColor,
                 focusRequester = focus,
