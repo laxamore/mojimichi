@@ -61,7 +61,7 @@ fun ItemDetails(
             item.twin?.let { JText(s.twinNote(item.display), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             item.word?.let { w ->
                 val pos = w.senses.flatMap { it.pos }.distinct()
-                if (pos.isNotEmpty()) Text(pos.joinToString(" · ") { posLabel(it) }, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (pos.isNotEmpty()) Text(pos.joinToString(" · ") { s.pos(it) }, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             MnemonicBlock(s.mnemonic, item.mnemonicMeaning, onSaveMnemonic?.let { save -> { t: String -> save("meaning", t) } })
         }
@@ -168,30 +168,4 @@ private fun MnemonicBlock(title: String, mnemonic: Mnemonic?, onSave: ((String) 
             if (onSave != null) TextButton(onClick = { editing = true }) { Text(s.writeOwnMnemonic) }
         }
     }
-}
-
-/** Short readable labels for the most common JMdict part-of-speech tags. */
-fun posLabel(tag: String): String = when {
-    tag == "n" -> "noun"
-    tag == "vs" -> "suru verb"
-    tag == "adj-i" || tag == "adj-ix" -> "i-adjective"
-    tag == "adj-na" -> "na-adjective"
-    tag == "adj-no" -> "no-adjective"
-    tag == "adv" -> "adverb"
-    tag == "v1" -> "ichidan verb"
-    tag.startsWith("v5") -> "godan verb"
-    tag == "vk" -> "kuru verb"
-    tag == "vt" -> "transitive"
-    tag == "vi" -> "intransitive"
-    tag == "exp" -> "expression"
-    tag == "pn" -> "pronoun"
-    tag == "ctr" -> "counter"
-    tag == "suf" -> "suffix"
-    tag == "n-suf" -> "noun suffix"
-    tag == "pref" -> "prefix"
-    tag == "int" -> "interjection"
-    tag == "conj" -> "conjunction"
-    tag == "prt" -> "particle"
-    tag == "num" -> "numeric"
-    else -> tag
 }

@@ -79,7 +79,6 @@ import dev.laxa.mojimichi.ui.components.TagRow
 import dev.laxa.mojimichi.ui.components.relativeTime
 import dev.laxa.mojimichi.ui.i18n.LocalStrings
 import dev.laxa.mojimichi.ui.screens.study.currentLang
-import dev.laxa.mojimichi.ui.screens.study.posLabel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -427,7 +426,7 @@ fun WordScreen(
             d.senses.filter { sense -> "*" in sense.appliesToForms || page.form in sense.appliesToForms || d.forms.none { it.text == page.form } }
                 .forEachIndexed { i, sense ->
                     Column(Modifier.padding(vertical = 6.dp)) {
-                        if (sense.pos.isNotEmpty()) Text(sense.pos.joinToString(" · ") { posLabel(it) }, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
+                        if (sense.pos.isNotEmpty()) Text(sense.pos.joinToString(" · ") { s.pos(it) }, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
                         Row {
                             Text("${i + 1}. ", style = MaterialTheme.typography.bodyLarge)
                             Text(sense.glossesIn(lang).joinToString("; "), style = MaterialTheme.typography.bodyLarge)

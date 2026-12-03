@@ -252,6 +252,9 @@ interface Strings {
     val otherKanji: String
     val primaryReading: String
     val otherReadings: String
+
+    /** A short label for a JMdict part-of-speech tag ("n" -> "noun"). */
+    fun pos(tag: String): String
     val wordsByReading: String
     val lookalikes: String
     val studyStatus: String

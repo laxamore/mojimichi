@@ -279,7 +279,7 @@ fun QuizPane(
         // never by a reading or meaning (both words are quizzed).
         item.twin?.pos?.let { pos ->
             JText(
-                s.twinCuePos(posLabel(pos)),
+                s.twinCuePos(s.pos(pos)),
                 Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surfaceVariant).padding(vertical = 6.dp),
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
