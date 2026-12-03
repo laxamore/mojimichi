@@ -173,5 +173,11 @@ sqldelight {
     }
 }
 
+// The library list is quick to build but can be wrongly considered up to date after the
+// dependencies change, leaving libraries out of the licenses screen; always rebuild it.
+tasks.matching { it.name.startsWith("prepareLibraryDefinitions") }.configureEach {
+    outputs.upToDateWhen { false }
+}
+
 // Another edition of the app (see di/EditionModules.kt) can add its own build setup here.
 if (file("edition.gradle.kts").exists()) apply(from = "edition.gradle.kts")
