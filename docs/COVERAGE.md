@@ -21,5 +21,5 @@ For the 3,039 components and kanji of the course.
 
 | Language | Written | Reviewed |
 |---|---|---|
-| English | 100% (3,039) | 3% (86) |
-| Bahasa Indonesia | 100% (3,039) | 3% (86) |
+| English | 100% (3,039) | 0% (0) |
+| Bahasa Indonesia | 100% (3,039) | 0% (0) |

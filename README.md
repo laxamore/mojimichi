@@ -4,6 +4,26 @@
 
 Learn kanji and vocabulary with lessons, typed reviews and spaced repetition (FSRS). Skip levels you already know by passing strict exams. Practise writing stroke by stroke. Look up anything in a full offline dictionary, from inside the app or from any other app's text-selection menu.
 
+## How Mojimichi was made
+
+Mojimichi is vibe-coded: I built it with an AI coding assistant. The AI wrote nearly all of it while
+I directed it: I decided what to build and how it should work, made the design choices, and tested
+the app. In detail:
+
+- **Code**: the Android app, the data pipeline, the tests and the tooling were written by AI.
+- **Mnemonics**: all of them were written by AI. None has been reviewed by a person yet; the app
+  marks them as drafts.
+- **Indonesian meanings**: machine-translated by AI from the English dictionary data, not yet
+  reviewed; the app marks them "Terjemahan" (translated).
+- **Component names, sound keywords, the icon and the documentation**: also made with AI.
+- **Dictionary facts** (meanings, readings, stroke order, pitch accent, example sentences) were not
+  made by AI: they come from open dictionaries built by people, credited in
+  [ATTRIBUTION.md](ATTRIBUTION.md).
+
+So expect mistakes, especially in the mnemonics and translations. Corrections are very welcome; see
+[CONTRIBUTING.md](CONTRIBUTING.md). Translation and review progress is in
+[docs/COVERAGE.md](docs/COVERAGE.md).
+
 | Home | Lesson | Review | Search | Word | Kanji |
 |---|---|---|---|---|---|
 | ![](docs/screenshots/home.png) | ![](docs/screenshots/lesson.png) | ![](docs/screenshots/quiz.png) | ![](docs/screenshots/search.png) | ![](docs/screenshots/word.png) | ![](docs/screenshots/kanji.png) |
@@ -113,7 +133,7 @@ The shared code (logic, data, UI) is Kotlin Multiplatform and has no Android dep
 ## Content
 
 - **Component names** (`content/components.toml`): all 253 RADKFILE components, named in English and Indonesian. Names are unique so an answer always identifies one component.
-- **Mnemonics** (`content/mnemonics/<lang>/*.json`): `{"k:生": {"meaning": "…", "reading": "…", "draft": true}}`, for every component and kanji in English and Indonesian. `handwritten.json` holds the reviewed ones; the `levelNN.json` files were drafted with Claude (`dictbuilder generate-mnemonics`) and show as drafts. The pipeline rejects a reading mnemonic that quotes kana which isn't the taught reading. Learners can also write their own in the app.
+- **Mnemonics** (`content/mnemonics/<lang>/*.json`): `{"k:生": {"meaning": "…", "reading": "…", "draft": true}}`, for every component and kanji in English and Indonesian. All were written by AI: `examples.json` interactively, the `levelNN.json` files with `dictbuilder generate-mnemonics`. None has been reviewed by a person yet, so all show as drafts. The pipeline rejects a reading mnemonic that quotes kana which isn't the taught reading. Learners can also write their own in the app.
 - **Indonesian meanings** (`content/translations/id/kanji.json`, `words.json`), for every kanji and word in the course, made with `dictbuilder translate-meanings`: `{"生": {"meanings": ["hidup", …]}}` and `{"1206900": {"senses": {"0": {"glosses": ["murid"], "verified": false}}}}`. Translations marked unverified are shown with a "Translated" tag and English is still accepted in reviews; a reviewer sets `"verified": true` (for a kanji, or per word sense).
 
 ## Contributing

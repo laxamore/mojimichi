@@ -484,7 +484,7 @@ object IdStrings : Strings {
     override val reviewsPerDay = "Ulasan, 12 minggu terakhir"
     override val totalReviews = "Total ulasan"
     override val joyoGrid = "Kanji Jōyō"
-    override val aboutBody = "Mojimichi adalah kursus kanji dan kamus bahasa Jepang tanpa internet. Semua data kamus berasal dari proyek terbuka yang tercantum di bawah."
+    override val aboutBody = "Mojimichi adalah kursus kanji dan kamus bahasa Jepang tanpa internet. Semua data kamus berasal dari proyek terbuka yang tercantum di bawah. Aplikasi ini beserta jembatan keledai dan terjemahannya dibuat dengan AI dan masih ditinjau, jadi silakan laporkan kesalahan."
     override val licenseNote = "Basis data kamus didistribusikan dengan lisensi CC BY-SA 4.0."
     override val coverageTitle = "Cakupan terjemahan"
     override fun coverageMeanings(course: Int, common: Int, all: Int, reviewed: Int) =

@@ -487,7 +487,7 @@ object EnStrings : Strings {
     override val reviewsPerDay = "Reviews, last 12 weeks"
     override val totalReviews = "Total reviews"
     override val joyoGrid = "Jōyō kanji"
-    override val aboutBody = "Mojimichi is an offline kanji course and Japanese dictionary. All dictionary data comes from open projects, credited below."
+    override val aboutBody = "Mojimichi is an offline kanji course and Japanese dictionary. All dictionary data comes from open projects, credited below. The app itself, its mnemonics and its translations were made with AI and are still being reviewed, so please report mistakes."
     override val licenseNote = "The dictionary database is distributed under CC BY-SA 4.0."
     override val coverageTitle = "Translation coverage"
     override fun coverageMeanings(course: Int, common: Int, all: Int, reviewed: Int) =

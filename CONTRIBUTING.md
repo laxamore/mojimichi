@@ -98,10 +98,11 @@ Every component and kanji has a meaning mnemonic, and every kanji a reading mnem
 }
 ```
 
-Keys are `c:<component>` for components (meaning only) and `k:<kanji>` for kanji. The
-`handwritten.json` files hold mnemonics written and reviewed by people; the `levelNN.json` files
-hold drafts written with Claude, grouped by the level the item is taught in. Drafts show a "draft"
-label in the app.
+Keys are `c:<component>` for components (meaning only) and `k:<kanji>` for kanji. All of them were
+written by AI: `examples.json` holds the first ones, written interactively to set the
+style and used as examples when generating the rest; the `levelNN.json` files hold the generated
+ones, grouped by the level the item is taught in. None has been reviewed by a person yet, so all are
+marked as drafts and show a "draft" label in the app.
 
 To **review** a draft, check it against the rules below, fix what's needed, and set
 `"draft": false`. To **write** one from scratch, look up the facts first:

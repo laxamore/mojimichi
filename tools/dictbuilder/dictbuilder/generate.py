@@ -211,8 +211,8 @@ def validate_item(item: Item, out: dict) -> list[str]:
 
 
 def examples(content_dir: Path) -> str:
-    en = json.loads((content_dir / "mnemonics" / "en" / "handwritten.json").read_text(encoding="utf-8"))
-    idn = json.loads((content_dir / "mnemonics" / "id" / "handwritten.json").read_text(encoding="utf-8"))
+    en = json.loads((content_dir / "mnemonics" / "en" / "examples.json").read_text(encoding="utf-8"))
+    idn = json.loads((content_dir / "mnemonics" / "id" / "examples.json").read_text(encoding="utf-8"))
     sample = [k for k in en if k in ("c:卜", "c:冖", "k:生", "k:学", "k:見", "k:会", "k:行", "k:前", "k:語", "k:安", "k:手", "k:先")]
     rows = []
     for k in sample:
@@ -229,7 +229,7 @@ def examples(content_dir: Path) -> str:
 
 
 def system_prompt(content_dir: Path) -> str:
-    return f"{INSTRUCTIONS}\nExamples (reviewed, from levels 1-2):\n{examples(content_dir)}\n"
+    return f"{INSTRUCTIONS}\nExamples (from levels 1-2):\n{examples(content_dir)}\n"
 
 
 def user_message(items: list[Item], level: int, feedback: dict[str, list[str]] | None = None) -> str:

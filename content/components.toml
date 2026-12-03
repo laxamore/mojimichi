@@ -5,7 +5,7 @@
 # name_en : English name, the answer expected in reviews
 # name_id : Indonesian name
 #
-# Names are our own. Each name is unique so a review answer always identifies one component.
+# Names were written for Mojimichi (with AI), not taken from other courses. Each name is unique so a review answer always identifies one component.
 
 [[component]]
 key = "一"

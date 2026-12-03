@@ -2,7 +2,7 @@
 #
 # Each reading gets one keyword per language: a word that sounds like it. Once learned,
 # "COAT" always means こう and "KOPI" always means こう, so a reading story only needs to
-# put the keyword next to the kanji's meaning. Keywords are our own.
+# put the keyword next to the kanji's meaning. Keywords were written for Mojimichi (with AI).
 #
 # reading = hiragana, en = English keyword, id = Indonesian keyword
 
