@@ -37,6 +37,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import dev.laxa.mojimichi.core.model.ItemKey
 import dev.laxa.mojimichi.core.model.ItemType
+import dev.laxa.mojimichi.core.model.Lang
 import dev.laxa.mojimichi.data.user.AppSettings
 import dev.laxa.mojimichi.data.user.SettingsRepository
 import dev.laxa.mojimichi.platform.DictionaryInstaller
@@ -67,7 +68,7 @@ fun App() {
     LaunchedEffect(Unit) { installer.ensureInstalled() }
 
     val s = settings
-    MojimichiTheme(s?.theme ?: dev.laxa.mojimichi.data.user.ThemeMode.System) {
+    MojimichiTheme(s?.theme ?: dev.laxa.mojimichi.data.user.ThemeMode.System, japaneseInterface = s?.appLang == Lang.Japanese) {
         CompositionLocalProvider(
             LocalStrings provides stringsFor(s?.appLang ?: AppSettings().appLang),
             dev.laxa.mojimichi.ui.i18n.LocalMeaningLang provides (s?.meaningLang ?: AppSettings().meaningLang),

@@ -98,7 +98,7 @@ fun SettingsScreen(onBackup: () -> Unit, onAbout: () -> Unit, vm: SettingsViewMo
 
         SectionTitle(s.sectionLanguage)
         Choice(s.appLanguage, Lang.entries, settings.appLang, s::language) { v -> vm.update { it.copy(appLang = v) } }
-        Choice(s.meaningLanguage, Lang.entries, settings.meaningLang, s::language) { v -> vm.update { it.copy(meaningLang = v) } }
+        Choice(s.meaningLanguage, Lang.meaningLanguages, settings.meaningLang, s::language) { v -> vm.update { it.copy(meaningLang = v) } }
         if (settings.meaningLang == Lang.Indonesian) {
             Toggle(s.acceptEnglish, s.acceptEnglishBody, settings.acceptEnglishWhileDraft) { v -> vm.update { it.copy(acceptEnglishWhileDraft = v) } }
         }

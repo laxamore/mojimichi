@@ -39,8 +39,12 @@ val androidModule = module {
     single<SqlDriver>(DICT_DRIVER) { get<AndroidDictionaryInstaller>().openDriver() }
     single<SqlDriver>(USER_DRIVER) { AndroidSqliteDriver(UserDatabase.Schema, androidContext(), "user.db") }
     single(DEFAULT_SETTINGS) {
-        val lang = if (Locale.getDefault().language in setOf("in", "id")) Lang.Indonesian else Lang.English
-        AppSettings(appLang = lang, meaningLang = lang)
+        // A phone in Japanese gets the Japanese interface with English meanings.
+        when (Locale.getDefault().language) {
+            "in", "id" -> AppSettings(appLang = Lang.Indonesian, meaningLang = Lang.Indonesian)
+            "ja" -> AppSettings(appLang = Lang.Japanese, meaningLang = Lang.English)
+            else -> AppSettings(appLang = Lang.English, meaningLang = Lang.English)
+        }
     }
     single<SpeechService> { AndroidSpeech(androidContext()) }
     single<HandwritingRecognizer> { MlKitHandwriting() }

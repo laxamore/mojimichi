@@ -21,13 +21,20 @@ enum class Skill(val id: String) {
     }
 }
 
-/** Languages for meanings and for the interface. */
-enum class Lang(val code: String) {
+/**
+ * Languages for the interface and for meanings. Japanese is an interface language only: there is
+ * no open Japanese-Japanese dictionary to take meanings from ([hasMeanings]).
+ */
+enum class Lang(val code: String, val hasMeanings: Boolean = true) {
     English("en"),
-    Indonesian("id");
+    Indonesian("id"),
+    Japanese("ja", hasMeanings = false);
 
     companion object {
         fun of(code: String): Lang = entries.firstOrNull { it.code == code } ?: English
+
+        /** Languages a learner can study meanings in. */
+        val meaningLanguages: List<Lang> get() = entries.filter { it.hasMeanings }
     }
 }
 

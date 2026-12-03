@@ -64,6 +64,7 @@ object EnStrings : Strings {
     override fun language(lang: Lang) = when (lang) {
         Lang.English -> "English"
         Lang.Indonesian -> "Bahasa Indonesia"
+        Lang.Japanese -> "日本語"
     }
 
     override val welcomeTitle = "Welcome to Mojimichi"

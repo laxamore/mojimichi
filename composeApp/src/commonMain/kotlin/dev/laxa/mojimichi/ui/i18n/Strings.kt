@@ -393,4 +393,5 @@ val LocalMeaningLang = staticCompositionLocalOf { Lang.English }
 fun stringsFor(lang: Lang): Strings = when (lang) {
     Lang.English -> EnStrings
     Lang.Indonesian -> IdStrings
+    Lang.Japanese -> JaStrings
 }

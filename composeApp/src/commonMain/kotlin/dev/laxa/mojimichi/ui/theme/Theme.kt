@@ -163,15 +163,27 @@ private val typography = Typography().run {
     )
 }
 
+/** Every style with the Japanese locale, for a Japanese interface. */
+private val japaneseTypography = typography.run {
+    copy(
+        displayLarge = displayLarge.japanese(), displayMedium = displayMedium.japanese(), displaySmall = displaySmall.japanese(),
+        headlineLarge = headlineLarge.japanese(), headlineMedium = headlineMedium.japanese(), headlineSmall = headlineSmall.japanese(),
+        titleLarge = titleLarge.japanese(), titleMedium = titleMedium.japanese(), titleSmall = titleSmall.japanese(),
+        bodyLarge = bodyLarge.japanese(), bodyMedium = bodyMedium.japanese(), bodySmall = bodySmall.japanese(),
+        labelLarge = labelLarge.japanese(), labelMedium = labelMedium.japanese(), labelSmall = labelSmall.japanese(),
+    )
+}
+
+/** [japaneseInterface]: draw all text with Japanese glyph shapes, not only Japanese content. */
 @Composable
-fun MojimichiTheme(mode: ThemeMode, content: @Composable () -> Unit) {
+fun MojimichiTheme(mode: ThemeMode, japaneseInterface: Boolean = false, content: @Composable () -> Unit) {
     val dark = when (mode) {
         ThemeMode.System -> isSystemInDarkTheme()
         ThemeMode.Light -> false
         ThemeMode.Dark -> true
     }
     CompositionLocalProvider(LocalStudyColors provides if (dark) darkStudy else lightStudy) {
-        MaterialTheme(colorScheme = if (dark) darkScheme else lightScheme, typography = typography, content = content)
+        MaterialTheme(colorScheme = if (dark) darkScheme else lightScheme, typography = if (japaneseInterface) japaneseTypography else typography, content = content)
     }
 }
 

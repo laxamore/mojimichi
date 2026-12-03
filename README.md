@@ -1,6 +1,6 @@
 # Mojimichi 文字道
 
-**The path of characters**: an offline kanji course and Japanese dictionary for Android, in English and Indonesian.
+**The path of characters**: an offline kanji course and Japanese dictionary for Android, with meanings in English and Indonesian and an interface in English, Indonesian or Japanese.
 
 Learn kanji and vocabulary with lessons, typed reviews and spaced repetition (FSRS). Skip levels you already know by passing strict exams. Practise writing stroke by stroke. Look up anything in a full offline dictionary, from inside the app or from any other app's text-selection menu.
 

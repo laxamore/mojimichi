@@ -152,6 +152,15 @@ class IntegrationTest {
         assertEquals("suf", jin.twin?.pos)
     }
 
+    @Test fun japaneseIsAnInterfaceLanguageOnly() = runBlocking {
+        assertEquals(listOf(Lang.English, Lang.Indonesian), Lang.meaningLanguages)
+        settings.update { it.copy(appLang = Lang.Japanese, meaningLang = Lang.Japanese) }
+        val s = settings.current()
+        assertEquals(Lang.Japanese, s.appLang)
+        // A saved (or restored) Japanese meaning language falls back instead of showing no meanings.
+        assertEquals(Lang.English, s.meaningLang)
+    }
+
     @Test fun passingAnExamSkipsTheLevel() = runBlocking {
         if (!ready) return@runBlocking
         service.sync()

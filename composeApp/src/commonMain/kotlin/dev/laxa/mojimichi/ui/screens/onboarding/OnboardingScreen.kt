@@ -1,6 +1,8 @@
 package dev.laxa.mojimichi.ui.screens.onboarding
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -70,9 +72,9 @@ fun OnboardingScreen() {
         Text(s.welcomeBody, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
         SectionTitle(s.appLanguage)
-        LangChips(current?.appLang) { lang -> scope.launch { settings.update { it.copy(appLang = lang) } } }
+        LangChips(Lang.entries, current?.appLang) { lang -> scope.launch { settings.update { it.copy(appLang = lang) } } }
         SectionTitle(s.meaningLanguage)
-        LangChips(current?.meaningLang) { lang -> scope.launch { settings.update { it.copy(meaningLang = lang) } } }
+        LangChips(Lang.meaningLanguages, current?.meaningLang) { lang -> scope.launch { settings.update { it.copy(meaningLang = lang) } } }
         if (current?.meaningLang == Lang.Indonesian) {
             Text(s.indonesianNote, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
@@ -98,11 +100,12 @@ fun OnboardingScreen() {
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun LangChips(selected: Lang?, onSelect: (Lang) -> Unit) {
+private fun LangChips(languages: List<Lang>, selected: Lang?, onSelect: (Lang) -> Unit) {
     val s = LocalStrings.current
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Lang.entries.forEach { lang ->
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        languages.forEach { lang ->
             FilterChip(selected = selected == lang, onClick = { onSelect(lang) }, label = { Text(s.language(lang)) })
         }
     }

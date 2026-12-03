@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">文字道</string>
+    <string name="look_up">文字道で調べる</string>
+    <string name="widget_description">今できる復習</string>
+</resources>

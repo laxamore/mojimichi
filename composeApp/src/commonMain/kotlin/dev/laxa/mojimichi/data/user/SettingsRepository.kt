@@ -80,7 +80,7 @@ class SettingsRepository(
                 onboarded = bool("onboarded", d.onboarded),
                 pendingPlacement = bool("pending_placement", d.pendingPlacement),
                 appLang = m["app_lang"]?.let(Lang::of) ?: d.appLang,
-                meaningLang = m["meaning_lang"]?.let(Lang::of) ?: d.meaningLang,
+                meaningLang = m["meaning_lang"]?.let(Lang::of)?.takeIf { it.hasMeanings } ?: d.meaningLang,
                 acceptEnglishWhileDraft = bool("accept_english_while_draft", d.acceptEnglishWhileDraft),
                 currentLevel = int("current_level", d.currentLevel),
                 dailyNewLimit = int("daily_new_limit", d.dailyNewLimit),
