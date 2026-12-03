@@ -217,10 +217,10 @@ def build(cfg: BuildConfig) -> bool:
         tr = translations_kanji.get(lit)
         pr, pt = primary[lit]
         db.execute(
-            "INSERT INTO kanji VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            "INSERT INTO kanji VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (
                 lit, k.strokes, k.grade, k.kanji_set, k.jlpt, k.freq_rank,
-                _j(k.meanings), _j(tr["meanings"]) if tr else None,
+                _j(k.meanings), _j(tr["meanings"]) if tr else None, int(bool(tr and tr.get("verified"))),
                 _j(k.on), _j(k.kun), _j(k.nanori), pr, pt,
                 _j([x for x in k.lookalikes if x in kanji]), len(vg.get(lit, [])),
             ),

@@ -1,0 +1,43 @@
+name: Correction
+description: A wrong or unclear meaning, reading, Indonesian translation or mnemonic.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! The flag icon in the app fills this in for you. English meanings, readings and
+        example sentences come from JMdict/KANJIDIC2; see CONTRIBUTING.md for reporting those upstream too.
+  - type: input
+    id: item
+    attributes:
+      label: Item
+      description: The kanji, word or component, as shown in the app.
+      placeholder: 空 (そら)
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - Meaning (English)
+        - Reading
+        - Indonesian translation
+        - Mnemonic (English)
+        - Mnemonic (Indonesian)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What it says now, and what it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source (optional)
+      description: A dictionary, KBBI entry or other reference that supports the change.

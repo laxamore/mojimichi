@@ -104,7 +104,7 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
         val alternatives = (allReadings + kunStems).distinct().filter { it != primary }
         val (mm, mr) = mnemonics(key, lang)
         return StudyItem(
-            key = key, display = k.literal, meanings = meanings, meaningsDraft = translated, englishMeanings = k.meanings,
+            key = key, display = k.literal, meanings = meanings, meaningsDraft = translated && !k.meaningsIdVerified, englishMeanings = k.meanings,
             prompt = Prompt(key, MeaningAnswers(accepted), primary?.let { ReadingAnswers(listOf(it), alternatives) }),
             speechText = primary, readingLabel = primary, readingType = k.primaryReadingType,
             otherReadings = (k.onReadings + k.kunReadings).filter { AnswerChecker.normalizeReading(it) != primary },

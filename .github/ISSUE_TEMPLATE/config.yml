@@ -1,0 +1,6 @@
+# Blank issues stay enabled: the app's "Report a problem" flag opens a pre-filled blank issue.
+blank_issues_enabled: true
+contact_links:
+  - name: Error in JMdict (English meanings, word readings)
+    url: https://www.edrdg.org/jmdict/j_jmdict.html
+    about: English glosses and word readings come from JMdict; corrections there help every app that uses it.

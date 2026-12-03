@@ -13,6 +13,8 @@ data class KanjiInfo(
     val freqRank: Int?,
     val meanings: List<String>,
     val meaningsId: List<String>?,
+    /** True once a person has reviewed [meaningsId]; until then they show as translated drafts. */
+    val meaningsIdVerified: Boolean = false,
     val onReadings: List<String>,
     val kunReadings: List<String>,
     val nanori: List<String>,

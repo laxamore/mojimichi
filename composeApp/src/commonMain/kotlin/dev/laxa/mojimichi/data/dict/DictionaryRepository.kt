@@ -306,6 +306,7 @@ class DictionaryRepository(
     private fun Kanji.toInfo() = KanjiInfo(
         literal = literal, strokes = strokes.toInt(), grade = grade?.toInt(), kanjiSet = kanji_set, jlpt = jlpt?.toInt(),
         freqRank = freq_rank?.toInt(), meanings = list(meanings), meaningsId = meanings_id?.let(::list),
+        meaningsIdVerified = meanings_id_verified == 1L,
         onReadings = list(on_readings), kunReadings = list(kun_readings), nanori = list(nanori),
         primaryReading = primary_reading, primaryReadingType = primary_reading_type, lookalikes = list(lookalikes),
         hasStrokes = stroke_count_vg > 0,

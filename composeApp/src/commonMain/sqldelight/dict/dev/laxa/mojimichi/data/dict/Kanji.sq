@@ -9,6 +9,7 @@ CREATE TABLE kanji (
     freq_rank INTEGER,                  -- newspaper frequency rank (1..2500), NULL if outside
     meanings TEXT NOT NULL,             -- JSON, English
     meanings_id TEXT,                   -- JSON, Indonesian, NULL if none
+    meanings_id_verified INTEGER NOT NULL DEFAULT 0, -- 1 once a person has reviewed meanings_id
     on_readings TEXT NOT NULL,          -- JSON, katakana
     kun_readings TEXT NOT NULL,         -- JSON, hiragana with '.' before okurigana
     nanori TEXT NOT NULL,               -- JSON

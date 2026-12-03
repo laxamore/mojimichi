@@ -114,7 +114,13 @@ The shared code (logic, data, UI) is Kotlin Multiplatform and has no Android dep
 
 - **Component names** (`content/components.toml`): all 253 RADKFILE components, named in English and Indonesian. Names are unique so an answer always identifies one component.
 - **Mnemonics** (`content/mnemonics/<lang>/*.json`): `{"k:生": {"meaning": "…", "reading": "…", "draft": true}}`, for every component and kanji in English and Indonesian. `handwritten.json` holds the reviewed ones; the `levelNN.json` files were drafted with Claude (`dictbuilder generate-mnemonics`) and show as drafts. The pipeline rejects a reading mnemonic that quotes kana which isn't the taught reading. Learners can also write their own in the app.
-- **Indonesian meanings** (`content/translations/id/kanji.json`, `words.json`), for every kanji and word in the course, made with `dictbuilder translate-meanings`: `{"生": {"meanings": ["hidup", …]}}` and `{"1206900": {"senses": {"0": {"glosses": ["murid"], "verified": false}}}}`. Translations marked unverified are shown with a "Translated" tag and English is still accepted in reviews.
+- **Indonesian meanings** (`content/translations/id/kanji.json`, `words.json`), for every kanji and word in the course, made with `dictbuilder translate-meanings`: `{"生": {"meanings": ["hidup", …]}}` and `{"1206900": {"senses": {"0": {"glosses": ["murid"], "verified": false}}}}`. Translations marked unverified are shown with a "Translated" tag and English is still accepted in reviews; a reviewer sets `"verified": true` (for a kanji, or per word sense).
+
+## Contributing
+
+Corrections to Indonesian meanings and mnemonics are especially welcome, no programming needed.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to fix translations, review mnemonics, report
+dictionary errors upstream and build the app.
 
 ## Data sources and licenses
 
