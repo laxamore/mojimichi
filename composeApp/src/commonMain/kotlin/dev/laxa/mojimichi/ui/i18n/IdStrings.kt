@@ -8,6 +8,7 @@ import dev.laxa.mojimichi.core.srs.Stage
 import dev.laxa.mojimichi.core.stroke.Strictness
 import dev.laxa.mojimichi.data.user.ReviewOrder
 import dev.laxa.mojimichi.data.user.ThemeMode
+import dev.laxa.mojimichi.ui.components.ReportTopic
 
 object IdStrings : Strings {
     override val tagline = "Jalan menuju huruf"
@@ -282,6 +283,18 @@ object IdStrings : Strings {
     override val cameraResume = "Lanjutkan"
     override val tapToSearch = "Ketuk satu huruf untuk mencari kata yang dimulai di situ"
     override val searchLine = "Cari seluruh baris"
+    override val reportProblem = "Laporkan masalah"
+    override fun reportTitle(label: String) = "Laporkan masalah pada $label"
+    override fun reportTopic(topic: ReportTopic) = when (topic) {
+        ReportTopic.Meaning -> "Arti"
+        ReportTopic.Reading -> "Bacaan"
+        ReportTopic.Translation -> "Terjemahan"
+        ReportTopic.Mnemonic -> "Jembatan keledai"
+        ReportTopic.Other -> "Lainnya"
+    }
+    override val reportNote = "Apa yang salah? (opsional)"
+    override val reportGithubNote = "Membuka laporan GitHub yang sudah terisi di browser. Perlu akun GitHub gratis untuk mengirimnya."
+    override val reportOpen = "Buka GitHub"
     override val commonWord = "Umum"
     override fun jlpt(n: Int) = "N$n"
 

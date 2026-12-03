@@ -71,6 +71,8 @@ import dev.laxa.mojimichi.ui.components.Loading
 import dev.laxa.mojimichi.ui.components.Panel
 import dev.laxa.mojimichi.ui.components.PitchAccent
 import dev.laxa.mojimichi.ui.components.ReadingLine
+import dev.laxa.mojimichi.ui.components.ReportButton
+import dev.laxa.mojimichi.ui.components.ReportSubject
 import dev.laxa.mojimichi.ui.components.SectionTitle
 import dev.laxa.mojimichi.ui.components.StageTag
 import dev.laxa.mojimichi.ui.components.StrokeOrderAnimation
@@ -262,7 +264,7 @@ fun KanjiScreen(
     val s = LocalStrings.current
     val lang = currentLang()
     val speech = koinInject<SpeechService>()
-    Scaffold(topBar = { BackTopBar(literal, onBack) }) { pad ->
+    Scaffold(topBar = { BackTopBar(literal, onBack) { ReportButton(ReportSubject(literal, "k:$literal")) } }) { pad ->
         val page = pg ?: return@Scaffold Loading(Modifier.padding(pad))
         val k = page.info
         Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp)) {
@@ -404,7 +406,7 @@ fun WordScreen(
     val lang = currentLang()
     val speech = koinInject<SpeechService>()
     var showConjugation by remember { mutableStateOf(false) }
-    Scaffold(topBar = { BackTopBar(form, onBack) }) { pad ->
+    Scaffold(topBar = { BackTopBar(form, onBack) { ReportButton(ReportSubject(form, "w:$entSeq:$form")) } }) { pad ->
         val page = pg ?: return@Scaffold Loading(Modifier.padding(pad))
         val d = page.detail
         Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp)) {
@@ -520,7 +522,9 @@ fun ComponentScreen(id: String, onBack: () -> Unit, onOpen: (ItemKey) -> Unit, o
     val data by vm.info.collectAsState()
     val s = LocalStrings.current
     val lang = currentLang()
-    Scaffold(topBar = { BackTopBar(s.itemType(ItemType.Component), onBack) }) { pad ->
+    Scaffold(topBar = {
+        BackTopBar(s.itemType(ItemType.Component), onBack) { data?.let { (c, _) -> ReportButton(ReportSubject(c.glyph, "c:$id")) } }
+    }) { pad ->
         val (c, kanji) = data ?: return@Scaffold Loading(Modifier.padding(pad))
         Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {

@@ -2,6 +2,7 @@ package dev.laxa.mojimichi.di
 
 import app.cash.sqldelight.db.SqlDriver
 import app.cash.sqldelight.driver.android.AndroidSqliteDriver
+import dev.laxa.mojimichi.BuildConfig
 import dev.laxa.mojimichi.core.model.Lang
 import dev.laxa.mojimichi.data.user.AppSettings
 import dev.laxa.mojimichi.data.user.UserDatabase
@@ -12,14 +13,17 @@ import dev.laxa.mojimichi.platform.AndroidCameraCapture
 import dev.laxa.mojimichi.platform.AndroidDictionaryInstaller
 import dev.laxa.mojimichi.platform.AndroidLinks
 import dev.laxa.mojimichi.platform.AndroidSpeech
+import dev.laxa.mojimichi.platform.AppInfo
 import dev.laxa.mojimichi.platform.BackupStorage
 import dev.laxa.mojimichi.platform.CameraTextCapture
 import dev.laxa.mojimichi.platform.DictionaryInstaller
 import dev.laxa.mojimichi.platform.DocumentPicker
+import dev.laxa.mojimichi.platform.Edition
 import dev.laxa.mojimichi.platform.HandwritingRecognizer
 import dev.laxa.mojimichi.platform.Links
 import dev.laxa.mojimichi.platform.MlKitHandwriting
 import dev.laxa.mojimichi.platform.Permissions
+import dev.laxa.mojimichi.platform.PlainEdition
 import dev.laxa.mojimichi.platform.ReminderScheduler
 import dev.laxa.mojimichi.platform.SpeechService
 import dev.laxa.mojimichi.platform.WorkReminders
@@ -44,4 +48,6 @@ val androidModule = module {
     single<Links> { AndroidLinks(androidContext()) }
     single { ActivityPermissions() } bind Permissions::class
     single<CameraTextCapture> { AndroidCameraCapture() }
+    single { AppInfo(BuildConfig.VERSION_NAME, BuildConfig.ISSUES_REPO.ifBlank { null }) }
+    single<Edition> { PlainEdition }
 }

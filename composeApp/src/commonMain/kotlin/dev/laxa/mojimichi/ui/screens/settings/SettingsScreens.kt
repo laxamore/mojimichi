@@ -53,6 +53,7 @@ import dev.laxa.mojimichi.data.user.SettingsRepository
 import dev.laxa.mojimichi.data.user.ThemeMode
 import dev.laxa.mojimichi.platform.BackupStorage
 import dev.laxa.mojimichi.platform.DocumentPicker
+import dev.laxa.mojimichi.platform.Edition
 import dev.laxa.mojimichi.platform.Links
 import dev.laxa.mojimichi.platform.SpeechService
 import dev.laxa.mojimichi.study.AppClock
@@ -139,6 +140,7 @@ fun SettingsScreen(onBackup: () -> Unit, onAbout: () -> Unit, vm: SettingsViewMo
         SectionTitle(s.sectionData)
         Link(s.backupAndRestore, onBackup)
         Link(s.dataSources, onAbout)
+        koinInject<Edition>().SettingsExtras()
         Box(Modifier.height(32.dp))
     }
 }

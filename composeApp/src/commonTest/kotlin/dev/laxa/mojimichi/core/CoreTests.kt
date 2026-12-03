@@ -13,6 +13,9 @@ import dev.laxa.mojimichi.core.kana.Kana
 import dev.laxa.mojimichi.core.kana.Romaji
 import dev.laxa.mojimichi.core.model.ItemKey
 import dev.laxa.mojimichi.core.model.ItemType
+import dev.laxa.mojimichi.ui.components.ReportSubject
+import dev.laxa.mojimichi.ui.components.ReportTopic
+import dev.laxa.mojimichi.ui.components.issueUrl
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
@@ -79,6 +82,15 @@ class AnswerCheckerTest {
     @Test fun otherValidReadingShakes() {
         val v = AnswerChecker.checkReading("しょう", ReadingAnswers(listOf("せい"), alternatives = listOf("しょう", "いきる")))
         assertEquals(Verdict.Shake(ShakeReason.OtherReading), v)
+    }
+
+    @Test fun reportLinkIsPrefilledAndEncoded() {
+        val url = issueUrl("owner/mojimichi", ReportSubject("空", "w:1245280:空"), ReportTopic.Translation, "should be 'langit' & not 'udara'", "app id, meanings id", "1.0.0")
+        assertTrue(url.startsWith("https://github.com/owner/mojimichi/issues/new?title=Translation%3A%20%E7%A9%BA&body="))
+        val body = url.substringAfter("&body=")
+        assertTrue("%60w%3A1245280%3A%E7%A9%BA%60" in body)
+        assertTrue("%26%20not" in body)
+        assertTrue(' ' !in url && '&' !in body)
     }
 
     @Test fun sameSpellingWordShakes() {

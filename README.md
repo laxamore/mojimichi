@@ -72,6 +72,9 @@ Requirements: JDK 17+, Android SDK (platform 36), Python 3.11+.
    ```
    This writes `composeApp/src/androidMain/assets/dict.db` (~127 MB, ~55 MB compressed in the APK) and `ATTRIBUTION.md`. The build fails if validation checks fail (2,136 Jōyō kanji, readings, stroke data, prerequisite order…). The Gradle build refuses to run without it.
 
+   To show the in-app "Report a problem" flag, set the GitHub repository it opens issues in, in
+   `gradle.properties` or with `-P`: `mojimichi.issuesRepo=owner/name`. Without it the flag is hidden.
+
 2. Build and install the app:
    ```bash
    ./gradlew :composeApp:installDebug

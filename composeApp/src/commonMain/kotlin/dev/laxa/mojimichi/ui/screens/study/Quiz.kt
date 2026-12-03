@@ -40,8 +40,8 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dev.laxa.mojimichi.core.answer.ShakeReason
 import dev.laxa.mojimichi.core.answer.Verdict
-import dev.laxa.mojimichi.core.model.ItemKey
 import dev.laxa.mojimichi.core.kana.Romaji
+import dev.laxa.mojimichi.core.model.ItemKey
 import dev.laxa.mojimichi.core.model.QuestionKind
 import dev.laxa.mojimichi.core.session.Feedback
 import dev.laxa.mojimichi.core.session.ItemTally
@@ -50,9 +50,11 @@ import dev.laxa.mojimichi.core.session.ReviewSession
 import dev.laxa.mojimichi.core.session.SessionMode
 import dev.laxa.mojimichi.study.AppClock
 import dev.laxa.mojimichi.study.StudyItem
-import dev.laxa.mojimichi.ui.components.ReadingTypeBadge
 import dev.laxa.mojimichi.ui.components.AnswerField
 import dev.laxa.mojimichi.ui.components.JText
+import dev.laxa.mojimichi.ui.components.ReadingTypeBadge
+import dev.laxa.mojimichi.ui.components.ReportButton
+import dev.laxa.mojimichi.ui.components.ReportSubject
 import dev.laxa.mojimichi.ui.i18n.LocalStrings
 import dev.laxa.mojimichi.ui.theme.Studio
 import kotlinx.coroutines.Job
@@ -332,6 +334,8 @@ fun QuizPane(
                     if (ui.canUndo) OutlinedButton(onClick = onUndo) { Text(s.iMadeATypo) }
                     if (!exam) TextButton(onClick = { showDetails = !showDetails }) { Text(if (showDetails) s.hideDetails else s.showDetails) }
                     Box(Modifier.weight(1f))
+                    // Only once answered, and never in exams: reporting must not become a way to peek.
+                    if (!exam) ReportButton(ReportSubject(item.display, item.key.raw))
                     Button(onClick = onSubmit) { Text(s.next) }
                 }
                 if (showDetails) detailsContent(item)

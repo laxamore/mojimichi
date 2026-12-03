@@ -18,6 +18,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -42,6 +43,7 @@ import dev.laxa.mojimichi.core.srs.DAY_MS
 import dev.laxa.mojimichi.data.user.AppSettings
 import dev.laxa.mojimichi.data.user.SettingsRepository
 import dev.laxa.mojimichi.data.user.StudyRepository
+import dev.laxa.mojimichi.platform.Edition
 import dev.laxa.mojimichi.platform.SpeechService
 import dev.laxa.mojimichi.study.AppClock
 import dev.laxa.mojimichi.study.ExamAvailability
@@ -53,6 +55,8 @@ import dev.laxa.mojimichi.ui.components.EmptyState
 import dev.laxa.mojimichi.ui.components.ItemTile
 import dev.laxa.mojimichi.ui.components.JText
 import dev.laxa.mojimichi.ui.components.Loading
+import dev.laxa.mojimichi.ui.components.ReportButton
+import dev.laxa.mojimichi.ui.components.ReportSubject
 import dev.laxa.mojimichi.ui.components.percent
 import dev.laxa.mojimichi.ui.components.relativeTime
 import dev.laxa.mojimichi.ui.i18n.LocalStrings
@@ -150,9 +154,14 @@ fun LessonScreen(onBack: () -> Unit, onOpen: (ItemKey) -> Unit, vm: LessonViewMo
     val phase by vm.phase.collectAsState()
     val s = LocalStrings.current
     val speech = koinInject<SpeechService>()
+    val edition = koinInject<Edition>()
     var quit by remember { mutableStateOf(false) }
     QuitDialog(quit, { quit = false }, onBack)
-    Scaffold(topBar = { BackTopBar(s.lessons, onBack = { if (phase is LessonPhase.Quiz) quit = true else onBack() }) }) { pad ->
+    Scaffold(topBar = {
+        BackTopBar(s.lessons, onBack = { if (phase is LessonPhase.Quiz) quit = true else onBack() }) {
+            (phase as? LessonPhase.Pages)?.let { p -> vm.lessonItems[p.index].let { ReportButton(ReportSubject(it.display, it.key.raw)) } }
+        }
+    }) { pad ->
         Box(Modifier.padding(pad)) {
             when (val p = phase) {
                 LessonPhase.Loading -> Loading()
@@ -189,6 +198,7 @@ fun LessonScreen(onBack: () -> Unit, onOpen: (ItemKey) -> Unit, vm: LessonViewMo
                 is LessonPhase.Done -> if (p.count == 0) {
                     EmptyState(s.noLessons) { Button(onClick = onBack) { Text(s.done) } }
                 } else {
+                    LaunchedEffect(Unit) { edition.onStudyBreak() }
                     SummaryPane(s.done, listOf(s.lessonsDone(p.count)), emptyList(), onOpen, onBack)
                 }
             }
@@ -256,6 +266,7 @@ fun ReviewScreen(args: ReviewArgs, onBack: () -> Unit, onOpen: (ItemKey) -> Unit
     val summary by vm.summary.collectAsState()
     val ui by vm.quiz.collectAsState()
     val s = LocalStrings.current
+    val edition = koinInject<Edition>()
     var quit by remember { mutableStateOf(false) }
     QuitDialog(quit, { quit = false }) { quit = false; vm.finishEarly() }
     Scaffold(topBar = { BackTopBar(if (args.practice == null) s.reviews else s.extraStudy, onBack = { if (summary == null && ui.total > 0) quit = true else onBack() }) }) { pad ->
@@ -263,13 +274,16 @@ fun ReviewScreen(args: ReviewArgs, onBack: () -> Unit, onOpen: (ItemKey) -> Unit
             val sum = summary
             when {
                 !loaded -> Loading()
-                sum != null -> SummaryPane(
-                    s.sessionSummary,
-                    listOf(s.itemsReviewed(ui.finished), s.accuracy(sum.first)),
-                    sum.second,
-                    onOpen,
-                    onBack,
-                )
+                sum != null -> {
+                    LaunchedEffect(Unit) { edition.onStudyBreak() }
+                    SummaryPane(
+                        s.sessionSummary,
+                        listOf(s.itemsReviewed(ui.finished), s.accuracy(sum.first)),
+                        sum.second,
+                        onOpen,
+                        onBack,
+                    )
+                }
                 ui.total == 0 -> EmptyState(s.noReviews) { Button(onClick = onBack) { Text(s.done) } }
                 else -> QuizPane(ui, vm.input, { vm.input = it }, vm::submit, vm::undo, { LazyDetails(it, onOpen) })
             }

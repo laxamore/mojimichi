@@ -101,6 +101,29 @@ class ExternalLookup {
     }
 }
 
+/**
+ * Extension points for other editions of the app (such as a store build). This repository's
+ * build uses [PlainEdition], which does nothing.
+ */
+interface Edition {
+    /** A lesson or review session has just ended: a natural break in studying. */
+    fun onStudyBreak()
+
+    /** Extra rows at the end of Settings. */
+    @androidx.compose.runtime.Composable
+    fun SettingsExtras()
+}
+
+object PlainEdition : Edition {
+    override fun onStudyBreak() = Unit
+
+    @androidx.compose.runtime.Composable
+    override fun SettingsExtras() = Unit
+}
+
+/** Build facts the shared code needs. [issuesRepo] is the GitHub "owner/name" for reports, if any. */
+data class AppInfo(val version: String, val issuesRepo: String?)
+
 /** Live camera text reading for dictionary lookups (on-device OCR). */
 interface CameraTextCapture {
     val supported: Boolean

@@ -8,6 +8,7 @@ import dev.laxa.mojimichi.core.srs.Stage
 import dev.laxa.mojimichi.core.stroke.Strictness
 import dev.laxa.mojimichi.data.user.ReviewOrder
 import dev.laxa.mojimichi.data.user.ThemeMode
+import dev.laxa.mojimichi.ui.components.ReportTopic
 
 object EnStrings : Strings {
     override val tagline = "The path of characters"
@@ -285,6 +286,18 @@ object EnStrings : Strings {
     override val cameraResume = "Resume"
     override val tapToSearch = "Tap a character to look up the word that starts there"
     override val searchLine = "Search the whole line"
+    override val reportProblem = "Report a problem"
+    override fun reportTitle(label: String) = "Report a problem with $label"
+    override fun reportTopic(topic: ReportTopic) = when (topic) {
+        ReportTopic.Meaning -> "Meaning"
+        ReportTopic.Reading -> "Reading"
+        ReportTopic.Translation -> "Translation"
+        ReportTopic.Mnemonic -> "Mnemonic"
+        ReportTopic.Other -> "Other"
+    }
+    override val reportNote = "What's wrong? (optional)"
+    override val reportGithubNote = "Opens a pre-filled GitHub issue in your browser. A free GitHub account is needed to send it."
+    override val reportOpen = "Open GitHub"
     override val commonWord = "Common"
     override fun jlpt(n: Int) = "N$n"
 

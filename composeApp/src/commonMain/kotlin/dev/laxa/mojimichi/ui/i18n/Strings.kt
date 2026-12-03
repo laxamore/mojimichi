@@ -9,6 +9,7 @@ import dev.laxa.mojimichi.core.srs.Stage
 import dev.laxa.mojimichi.core.stroke.Strictness
 import dev.laxa.mojimichi.data.user.ReviewOrder
 import dev.laxa.mojimichi.data.user.ThemeMode
+import dev.laxa.mojimichi.ui.components.ReportTopic
 
 /**
  * Every piece of interface text. Kotlin objects rather than resource files: both languages are
@@ -242,6 +243,13 @@ interface Strings {
     val cameraResume: String
     val tapToSearch: String
     val searchLine: String
+
+    val reportProblem: String
+    fun reportTitle(label: String): String
+    fun reportTopic(topic: ReportTopic): String
+    val reportNote: String
+    val reportGithubNote: String
+    val reportOpen: String
     val commonWord: String
     fun jlpt(n: Int): String
 
