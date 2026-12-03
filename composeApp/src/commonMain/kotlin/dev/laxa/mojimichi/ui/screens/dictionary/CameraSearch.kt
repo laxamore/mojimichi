@@ -6,11 +6,17 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
+import androidx.compose.foundation.layout.only
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -39,6 +45,7 @@ import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.unit.dp
 import dev.laxa.mojimichi.platform.AimBox
@@ -54,7 +61,6 @@ private val Aim = AimBox(left = 0.08f, top = 0.28f, right = 0.92f, bottom = 0.44
  * Live camera lookup: the Japanese inside the aiming box is read continuously and shown as
  * tappable characters; tapping one searches the word that starts there.
  */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun CameraSearch(
     camera: CameraTextCapture,
@@ -65,11 +71,12 @@ fun CameraSearch(
     val s = LocalStrings.current
     val scope = rememberCoroutineScope()
     var paused by remember { mutableStateOf(false) }
-    // The last text read is kept when the camera moves off it, so it can still be tapped.
-    var lines by remember { mutableStateOf(emptyList<String>()) }
+    // The line nearest the box's centre. The last one read is kept when the camera moves off it,
+    // so it can still be tapped.
+    var line by remember { mutableStateOf<String?>(null) }
 
     Box(Modifier.fillMaxSize().background(Color.Black)) {
-        camera.Preview(Aim, paused, onText = { if (it.isNotEmpty()) lines = it }, modifier = Modifier.fillMaxSize())
+        camera.Preview(Aim, paused, onText = { it.firstOrNull()?.let { l -> line = l } }, modifier = Modifier.fillMaxSize())
         // Dim everything but the aiming box, so it shows on light and dark backgrounds alike.
         Canvas(Modifier.fillMaxSize().graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }) {
             val topLeft = Offset(Aim.left * size.width, Aim.top * size.height)
@@ -87,26 +94,36 @@ fun CameraSearch(
             shape = RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp),
             color = MaterialTheme.colorScheme.surface,
         ) {
-            Column(Modifier.safeDrawingPadding().padding(16.dp)) {
+            // A fixed-height strip however long the text is: one line, scrolled sideways, so the
+            // camera and the aiming box stay in view.
+            Column(
+                Modifier.windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
+                    .padding(horizontal = 16.dp, vertical = 12.dp),
+            ) {
                 Text(
-                    if (lines.isEmpty()) s.cameraHint else s.tapToSearch,
-                    style = MaterialTheme.typography.bodyMedium,
+                    if (line == null) s.cameraHint else s.tapToSearch,
+                    style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                 )
-                lines.take(3).forEach { line ->
-                    FlowRow(Modifier.padding(top = 10.dp), horizontalArrangement = Arrangement.spacedBy(2.dp)) {
-                        line.forEachIndexed { i, ch ->
+                val current = line
+                LazyRow(Modifier.fillMaxWidth().height(52.dp).padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(2.dp)) {
+                    if (current != null) {
+                        itemsIndexed(current.toList()) { i, ch ->
                             JText(
                                 ch.toString(),
-                                Modifier.clip(RoundedCornerShape(6.dp)).clickable { scope.launch { onSearch(wordAt(line, i)) } }
+                                Modifier.clip(RoundedCornerShape(6.dp)).clickable { scope.launch { onSearch(wordAt(current, i)) } }
                                     .background(MaterialTheme.colorScheme.surfaceVariant).padding(horizontal = 6.dp, vertical = 4.dp),
                                 style = MaterialTheme.typography.headlineSmall,
                             )
                         }
                     }
-                    TextButton(onClick = { onSearch(line) }) { Text(s.searchLine) }
                 }
-                Row(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalArrangement = Arrangement.End) {
+                Row(Modifier.fillMaxWidth().padding(top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    TextButton(onClick = { current?.let(onSearch) }, enabled = current != null, modifier = Modifier.weight(1f)) {
+                        Text(s.searchLine, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    }
                     OutlinedButton(onClick = { paused = !paused }) { Text(if (paused) s.cameraResume else s.cameraPause) }
                 }
             }
