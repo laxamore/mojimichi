@@ -6,6 +6,7 @@ import dev.laxa.mojimichi.core.model.ItemType
 import dev.laxa.mojimichi.core.model.Lang
 import dev.laxa.mojimichi.core.model.Skill
 import dev.laxa.mojimichi.core.skip.ExamAnswer
+import dev.laxa.mojimichi.core.srs.Card
 import dev.laxa.mojimichi.core.srs.CardState
 import dev.laxa.mojimichi.core.srs.DAY_MS
 import dev.laxa.mojimichi.core.srs.HOUR_MS
@@ -159,6 +160,33 @@ class IntegrationTest {
         assertEquals(Lang.Japanese, s.appLang)
         // A saved (or restored) Japanese meaning language falls back instead of showing no meanings.
         assertEquals(Lang.English, s.meaningLang)
+    }
+
+    @Test fun writingHasItsOwnDailyLimitAndPause() = runBlocking {
+        if (!ready) return@runBlocking
+        settings.update { it.copy(writingEnabled = true, writingDailyLimit = 2, writingSeedLimit = 3, lessonBatchSize = 5) }
+        val now = clock.now()
+        fun writing(lit: String, state: CardState) =
+            Card(ItemKey.kanji(lit), Skill.Writing, 1, state, unlockedAt = now, cachedText = lit)
+        study.saveAll("一二三四五六".map { writing(it.toString(), CardState.Lesson) })
+
+        // Only today's allowance is offered, however many writing lessons are waiting.
+        val batch = service.nextWritingLessonBatch()
+        assertEquals(2, batch.size)
+        assertEquals(2, service.dashboard().writingLessons)
+        assertEquals(6, service.dashboard().writingLessonsWaiting)
+        service.completeLessons(batch.map { it.key }, Skill.Writing)
+        assertTrue(service.nextWritingLessonBatch().isEmpty())
+        assertTrue(service.dashboard().writingDailyLimitReached)
+
+        // Next day: allowed again, unless too many writing items sit at Seed.
+        clock.t += DAY_MS
+        assertEquals(2, service.nextWritingLessonBatch().size)
+        study.saveAll(listOf(writing("七", CardState.Learning)))
+        assertTrue(service.nextWritingLessonBatch().isEmpty())
+        assertTrue(service.dashboard().writingPaused)
+        // Reading lessons are unaffected by writing.
+        assertTrue(service.dashboard().lessonsAvailable > 0 || service.dashboard().lessonsWaiting == 0)
     }
 
     @Test fun passingAnExamSkipsTheLevel() = runBlocking {

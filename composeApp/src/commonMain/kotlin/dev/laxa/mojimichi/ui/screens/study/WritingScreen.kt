@@ -63,6 +63,9 @@ data class WritingUi(
     val message: StrokeResult? = null,
     val finishedTask: Boolean = false,
     val done: Boolean = false,
+    /** Freehand: the learner's own points for each accepted stroke, shown instead of the model. */
+    val freehand: Boolean = false,
+    val drawn: List<List<Pt>> = emptyList(),
 ) {
     val task get() = tasks.getOrNull(index)
 }
@@ -90,7 +93,7 @@ class WritingViewModel(
             val s = settings.current()
             matcher = StrokeMatcher(s.writingStrictness)
             val literals = when (args.mode) {
-                "lessons" -> study.writingLessonQueue().take(s.lessonBatchSize).map { it.key.text }
+                "lessons" -> service.nextWritingLessonBatch().map { it.key.text }
                 "reviews" -> service.dueCards(Skill.Writing).take(50).map { it.key.text }
                 else -> listOf(args.literal)
             }
@@ -107,7 +110,7 @@ class WritingViewModel(
                 guides.map { WritingTask(lit, it, prompt, k.primaryReading, strokes) }
             }
             started = clock.now()
-            ui.value = WritingUi(loading = false, tasks = tasks, done = tasks.isEmpty())
+            ui.value = WritingUi(loading = false, tasks = tasks, done = tasks.isEmpty(), freehand = s.writingFreehand)
         }
     }
 
@@ -119,7 +122,10 @@ class WritingViewModel(
         when (val r = matcher.check(points, expected, task.strokes.drop(st.accepted + 1))) {
             StrokeResult.Correct -> {
                 val accepted = st.accepted + 1
-                ui.value = st.copy(accepted = accepted, missesOnStroke = 0, flashWrong = null, message = null, revealIndex = null, finishedTask = accepted == task.strokes.size)
+                ui.value = st.copy(
+                    accepted = accepted, missesOnStroke = 0, flashWrong = null, message = null, revealIndex = null,
+                    finishedTask = accepted == task.strokes.size, drawn = st.drawn + listOf(points),
+                )
                 if (accepted == task.strokes.size) onTaskFinished()
             }
             StrokeResult.TooShort -> ui.value = st.copy(message = r)
@@ -158,12 +164,12 @@ class WritingViewModel(
             if (nextIndex >= st.tasks.size) st.copy(done = true)
             else WritingUi(
                 loading = false, tasks = st.tasks, index = nextIndex,
-                misses = if (sameLiteral) st.misses else 0, revealed = if (sameLiteral) st.revealed else false,
+                misses = if (sameLiteral) st.misses else 0, revealed = if (sameLiteral) st.revealed else false, freehand = st.freehand,
             )
         }
     }
 
-    fun restart() = ui.update { WritingUi(loading = false, tasks = it.tasks, index = it.index, misses = it.misses, revealed = it.revealed) }
+    fun restart() = ui.update { WritingUi(loading = false, tasks = it.tasks, index = it.index, misses = it.misses, revealed = it.revealed, freehand = it.freehand) }
 }
 
 @Composable
@@ -201,6 +207,7 @@ fun WritingScreen(args: WritingArgs, onBack: () -> Unit, vm: WritingViewModel = 
                         flashWrong = st.flashWrong,
                         onStroke = vm::onStroke,
                         revealIndex = st.revealIndex,
+                        drawn = st.drawn.takeIf { st.freehand },
                         modifier = Modifier.widthIn(max = 420.dp),
                     )
                     Text(

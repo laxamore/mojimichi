@@ -493,5 +493,13 @@ object JaStrings : Strings {
     override fun coverageMnemonics(written: Int, reviewed: Int) = "覚え方：$written% · 確認済み $reviewed%"
     override val englishOnly = "英語"
     override val openSourceLibraries = "オープンソースライブラリ"
+    override val writingDailyLimit = "1日の新しい書き取り"
+    override val writingDailyLimitBody = "読みのレッスンとは別です。"
+    override val writingSeedLimit = "書き取りレッスンを止める上限"
+    override val writingSeedLimitBody = "「種」の段階の書き取り項目数。書き取りの復習を抑えます。"
+    override fun writingPausedBody(limit: Int) = "書き取りレッスンを一時停止中：「種」の段階の書き取り項目が${limit}件を超えています。書き取りの復習を進めると再開します。"
+    override val writingDailyLimitReached = "今日の新しい書き取りの上限に達しました。続きは明日です。"
+    override val writingFreehand = "自分の筆跡を残す"
+    override val writingFreehandBody = "書いた線を手本の形に置き換えず、そのまま残します。判定は通常どおり行います。"
     override val coverageSource = "意味：辞書の元の言語"
 }

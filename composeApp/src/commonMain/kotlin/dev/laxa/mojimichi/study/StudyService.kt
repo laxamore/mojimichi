@@ -47,7 +47,11 @@ data class Dashboard(
     val stageCounts: Map<Stage, Int>,
     val pausedForWorkload: Boolean,
     val dailyLimitReached: Boolean,
+    /** Writing lessons that can be started today (after the writing limits). */
     val writingLessons: Int,
+    val writingLessonsWaiting: Int,
+    val writingPaused: Boolean,
+    val writingDailyLimitReached: Boolean,
     val leeches: Int,
     val skippedLevels: Int,
     val awaitingVerification: Int,
@@ -151,6 +155,9 @@ class StudyService(
         }
         val waiting = cards.filter { it.state == CardState.Lesson && it.skill == Skill.Recognition }
         val allowance = lessonAllowance(s, cards)
+        val writingWaiting = cards.count { it.skill == Skill.Writing && it.state == CardState.Lesson }
+        val writingAllowance = writingAllowance(s, cards)
+        val writingPaused = writingSeedCount(cards) >= s.writingSeedLimit
         val skips = study.levelSkips()
         return Dashboard(
             level = s.currentLevel,
@@ -165,7 +172,10 @@ class StudyService(
             stageCounts = cards.filter { it.skill == Skill.Recognition }.groupingBy { it.stage }.eachCount(),
             pausedForWorkload = seedCount(cards) >= s.seedLimit,
             dailyLimitReached = waiting.isNotEmpty() && allowance <= 0 && seedCount(cards) < s.seedLimit,
-            writingLessons = cards.count { it.skill == Skill.Writing && it.state == CardState.Lesson },
+            writingLessons = minOf(writingWaiting, writingAllowance),
+            writingLessonsWaiting = writingWaiting,
+            writingPaused = writingWaiting > 0 && writingPaused,
+            writingDailyLimitReached = writingWaiting > 0 && writingAllowance == 0 && !writingPaused,
             leeches = cards.count { it.leech && it.state != CardState.Suspended },
             skippedLevels = skips.count { it.status == "passed" },
             awaitingVerification = cards.count { it.state == CardState.Verify },
@@ -174,6 +184,19 @@ class StudyService(
 
     private fun seedCount(cards: List<Card>) =
         cards.count { it.skill == Skill.Recognition && it.state != CardState.Lesson && it.state != CardState.Verify && it.stage == Stage.Seed }
+
+    private fun writingSeedCount(cards: List<Card>) =
+        cards.count { it.skill == Skill.Writing && it.state != CardState.Lesson && it.stage == Stage.Seed }
+
+    /**
+     * Writing lessons still allowed today. Writing has its own daily limit and its own pause, so a
+     * reading course that races ahead can unlock many writing cards without them flooding reviews.
+     */
+    private suspend fun writingAllowance(s: AppSettings, cards: List<Card>): Int {
+        if (writingSeedCount(cards) >= s.writingSeedLimit) return 0
+        val startedToday = study.logsSince(clock.dayStart()).count { it.kind == "lesson" && it.skill == Skill.Writing }
+        return (s.writingDailyLimit - startedToday).coerceAtLeast(0)
+    }
 
     /** New items still allowed today, in kanji-equivalents (components and words count half). */
     private suspend fun lessonAllowance(s: AppSettings, cards: List<Card>): Int {
@@ -201,6 +224,12 @@ class StudyService(
         val cards = study.allCards()
         val allowance = lessonAllowance(s, cards)
         return study.lessonQueue().take(minOf(s.lessonBatchSize, allowance))
+    }
+
+    suspend fun nextWritingLessonBatch(): List<Card> {
+        val s = settingsRepo.current()
+        val allowance = writingAllowance(s, study.allCards())
+        return study.writingLessonQueue().take(minOf(s.lessonBatchSize, allowance))
     }
 
     /** Items the learner picks themselves (lesson picker), ignoring order but not the limits. */

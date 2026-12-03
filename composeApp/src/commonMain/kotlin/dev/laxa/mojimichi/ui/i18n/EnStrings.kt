@@ -496,5 +496,13 @@ object EnStrings : Strings {
     override fun coverageMnemonics(written: Int, reviewed: Int) = "Mnemonics: $written% · reviewed $reviewed%"
     override val englishOnly = "English"
     override val openSourceLibraries = "Open-source libraries"
+    override val writingDailyLimit = "New writing kanji per day"
+    override val writingDailyLimitBody = "Separate from reading lessons."
+    override val writingSeedLimit = "Pause writing lessons above"
+    override val writingSeedLimitBody = "Writing items at the Seed stage. Keeps writing reviews in check."
+    override fun writingPausedBody(limit: Int) = "Writing lessons are paused: more than $limit writing items are at the Seed stage. Catch up on writing reviews and they will come back."
+    override val writingDailyLimitReached = "Today's new writing limit is reached. More writing lessons tomorrow."
+    override val writingFreehand = "Keep my own strokes"
+    override val writingFreehandBody = "Your strokes stay as you draw them instead of snapping to the model shape. They are still checked."
     override val coverageSource = "Meanings: the dictionaries' own language"
 }

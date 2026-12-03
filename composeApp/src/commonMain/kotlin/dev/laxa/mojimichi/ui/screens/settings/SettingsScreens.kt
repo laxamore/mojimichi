@@ -119,6 +119,15 @@ fun SettingsScreen(onBackup: () -> Unit, onAbout: () -> Unit, vm: SettingsViewMo
         SectionTitle(s.sectionWriting)
         Toggle(s.writingEnabled, s.writingEnabledBody, settings.writingEnabled) { v -> vm.update { it.copy(writingEnabled = v) } }
         Choice(s.strictnessTitle, Strictness.entries, settings.writingStrictness, s::strictness) { v -> vm.update { it.copy(writingStrictness = v) } }
+        Toggle(s.writingFreehand, s.writingFreehandBody, settings.writingFreehand) { v -> vm.update { it.copy(writingFreehand = v) } }
+        if (settings.writingEnabled) {
+            Choice(s.writingDailyLimit, listOf(3, 5, 10, 15, 20), settings.writingDailyLimit, { "$it" }, s.writingDailyLimitBody) { v ->
+                vm.update { it.copy(writingDailyLimit = v) }
+            }
+            Choice(s.writingSeedLimit, listOf(15, 30, 50, 100, 9999), settings.writingSeedLimit, { if (it >= 9999) s.off else "$it" }, s.writingSeedLimitBody) { v ->
+                vm.update { it.copy(writingSeedLimit = v) }
+            }
+        }
 
         SectionTitle(s.sectionExams)
         Choice(s.examSeconds, listOf(20, 30, 60, 0), settings.examSeconds, { if (it == 0) s.off else "$it s" }) { v -> vm.update { it.copy(examSeconds = v) } }

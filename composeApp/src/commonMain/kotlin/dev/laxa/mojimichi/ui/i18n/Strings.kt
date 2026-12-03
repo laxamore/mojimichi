@@ -383,6 +383,14 @@ interface Strings {
     val coverageSource: String
     val englishOnly: String
     val openSourceLibraries: String
+    val writingDailyLimit: String
+    val writingDailyLimitBody: String
+    val writingSeedLimit: String
+    val writingSeedLimitBody: String
+    fun writingPausedBody(limit: Int): String
+    val writingDailyLimitReached: String
+    val writingFreehand: String
+    val writingFreehandBody: String
 }
 
 val LocalStrings = staticCompositionLocalOf<Strings> { EnStrings }

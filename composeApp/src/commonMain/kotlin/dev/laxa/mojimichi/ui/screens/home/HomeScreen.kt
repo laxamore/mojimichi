@@ -148,6 +148,10 @@ fun HomeScreen(
                 Text("${s.writingLessons}: ${d.writingLessons}", style = MaterialTheme.typography.titleMedium)
             }
         }
+        if (st.settings.writingEnabled && d.writingPaused) Notice(s.writingPausedBody(st.settings.writingSeedLimit))
+        if (st.settings.writingEnabled && d.writingDailyLimitReached) {
+            Text(s.writingDailyLimitReached, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
+        }
         if (st.settings.writingEnabled) {
             TextButton(onClick = onWritingReviews) { Text(s.writingReviews) }
         }

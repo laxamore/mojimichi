@@ -493,5 +493,13 @@ object IdStrings : Strings {
     override fun coverageMnemonics(written: Int, reviewed: Int) = "Jembatan keledai: $written% · diperiksa $reviewed%"
     override val englishOnly = "Inggris"
     override val openSourceLibraries = "Pustaka sumber terbuka"
+    override val writingDailyLimit = "Kanji tulis baru per hari"
+    override val writingDailyLimitBody = "Terpisah dari pelajaran membaca."
+    override val writingSeedLimit = "Jeda pelajaran menulis di atas"
+    override val writingSeedLimitBody = "Item tulis di tahap Benih. Menjaga ulasan menulis tetap terkendali."
+    override fun writingPausedBody(limit: Int) = "Pelajaran menulis dijeda: lebih dari $limit item tulis di tahap Benih. Selesaikan ulasan menulis dan pelajarannya akan kembali."
+    override val writingDailyLimitReached = "Batas tulisan baru hari ini tercapai. Pelajaran menulis lagi besok."
+    override val writingFreehand = "Pertahankan goresanku"
+    override val writingFreehandBody = "Goresanmu tetap seperti yang kamu gambar, tidak diganti bentuk contoh. Tetap diperiksa."
     override val coverageSource = "Arti: bahasa asli kamus"
 }

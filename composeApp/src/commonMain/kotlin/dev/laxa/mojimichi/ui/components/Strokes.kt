@@ -86,7 +86,9 @@ enum class WritingGuide { Trace, Guided, Memory }
 
 /**
  * A square to write in. Finished strokes are reported in KanjiVG's 109x109 coordinates; the
- * caller decides whether each was right ([accepted]) and the canvas shows the clean strokes.
+ * caller decides whether each was right ([accepted]) and the canvas shows the clean strokes, or,
+ * with [drawn] (freehand), the learner's own ink for them, with the model shown faintly once the
+ * character is complete.
  */
 @Composable
 fun WritingCanvas(
@@ -98,6 +100,7 @@ fun WritingCanvas(
     onStroke: (List<Pt>) -> Unit,
     modifier: Modifier = Modifier,
     revealIndex: Int? = null,
+    drawn: List<List<Pt>>? = null,
 ) {
     val live = remember { mutableStateListOf<Offset>() }
     var canvasSize by remember { mutableStateOf(1f) }
@@ -128,7 +131,18 @@ fun WritingCanvas(
         val style = Stroke(width, cap = StrokeCap.Round, join = StrokeJoin.Round)
         if (guide == WritingGuide.Trace) strokes.forEach { drawPath(it.toPath(scale), faint, style = style) }
         if (guide == WritingGuide.Guided) strokes.drop(accepted).forEach { drawPath(it.toPath(scale), faint.copy(alpha = 0.35f), style = style) }
-        strokes.take(accepted).forEach { drawPath(it.toPath(scale), ink, style = style) }
+        if (drawn == null) {
+            strokes.take(accepted).forEach { drawPath(it.toPath(scale), ink, style = style) }
+        } else {
+            if (accepted >= strokes.size) strokes.forEach { drawPath(it.toPath(scale), accent.copy(alpha = 0.25f), style = style) }
+            drawn.filter { it.size > 1 }.forEach { pts ->
+                val path = Path().apply {
+                    moveTo(pts[0].x * scale, pts[0].y * scale)
+                    pts.drop(1).forEach { lineTo(it.x * scale, it.y * scale) }
+                }
+                drawPath(path, ink, style = style)
+            }
+        }
         revealIndex?.let { strokes.getOrNull(it) }?.let { drawPath(it.toPath(scale), accent, style = style) }
         hintIndex?.let { strokes.getOrNull(it) }?.segments?.firstOrNull()?.let { seg ->
             drawCircle(accent, 7f * scale / 2, Offset(seg.p0.x * scale, seg.p0.y * scale))
