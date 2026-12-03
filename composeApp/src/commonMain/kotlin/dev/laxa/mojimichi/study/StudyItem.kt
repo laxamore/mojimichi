@@ -101,7 +101,7 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
             otherReadings = (k.onReadings + k.kunReadings).filter { AnswerChecker.normalizeReading(it) != primary },
             components = if (details) dict.componentsOf(k.literal) else emptyList(),
             kanjiParts = emptyList(),
-            exampleWords = if (details) dict.wordsForKanji(k.literal, 8) else emptyList(),
+            exampleWords = if (details) dict.wordsForKanji(k.literal, 8, lang) else emptyList(),
             kanjiUsingComponent = emptyList(), word = null, furigana = null, pitch = null, sentences = emptyList(),
             mnemonicMeaning = mm, mnemonicReading = mr, synonyms = synonyms, note = study.note(key),
         )

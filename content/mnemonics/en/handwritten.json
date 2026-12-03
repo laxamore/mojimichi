@@ -23,24 +23,8 @@
   "meaning": "One straight vertical line: a plain STICK.",
   "draft": false
  },
- "c:尚": {
-  "meaning": "Three little strokes crowded at the top, like the kanji 小 squeezed flat. It's SMALL (top).",
-  "draft": false
- },
- "c:冖": {
-  "meaning": "A roof with no chimney, spread over whatever is underneath: a COVER.",
-  "draft": false
- },
  "c:ハ": {
   "meaning": "Two strokes spreading apart, the same shape as the number 八. This is EIGHT.",
-  "draft": false
- },
- "c:气": {
-  "meaning": "Wavy lines rising out of a pot: STEAM.",
-  "draft": false
- },
- "c:丶": {
-  "meaning": "Just a single drop of ink: a DOT.",
   "draft": false
  },
  "c:ノ": {
@@ -57,10 +41,6 @@
  },
  "c:个": {
   "meaning": "A person's arms spread like a roof over the top of a kanji: PERSON (TOP).",
-  "draft": false
- },
- "c:厶": {
-  "meaning": "A little closed loop, like someone curled up keeping something to themselves. It's PRIVATE.",
   "draft": false
  },
  "k:一": {
@@ -153,11 +133,6 @@
   "reading": "SHE (し) is the CHILD.",
   "draft": false
  },
- "k:学": {
-  "meaning": "A CHILD under a COVER with SMALL things falling on it: a schoolroom where you STUDY.",
-  "reading": "Tourists GAWK (がく) at the students who STUDY all night.",
-  "draft": false
- },
  "k:目": {
   "meaning": "A face drawn sideways: an EYE.",
   "reading": "Don't MOCK (もく) someone with a twitchy EYE.",
@@ -166,6 +141,65 @@
  "k:見": {
   "meaning": "An EYE on LEGS walking around: it goes to SEE things.",
   "reading": "SEE the dog asleep in its KENNEL (けん).",
+  "draft": false
+ },
+ "k:山": {
+  "meaning": "Three peaks rising from the ground: MOUNTAIN.",
+  "reading": "The SUN (さん) rises over the MOUNTAIN.",
+  "draft": false
+ },
+ "k:出": {
+  "meaning": "A MOUNTAIN stacked on an OPEN BOX with a STICK through it: something pushing its way OUT. EXIT.",
+  "reading": "The cowboys EXIT the saloon for the SHOOTOUT (しゅつ).",
+  "draft": false
+ },
+ "c:并": {
+  "meaning": "Two little strokes sticking up at the top: HORNS.",
+  "draft": false
+ },
+ "k:口": {
+  "meaning": "A square opening: a MOUTH.",
+  "reading": "Wipe your MOUTH on the sleeve of your COAT (こう).",
+  "draft": false
+ },
+ "k:中": {
+  "meaning": "A STICK straight through the middle of a MOUTH: IN, INSIDE, MIDDLE.",
+  "reading": "CHEW (ちゅう) your food in the MIDDLE of your mouth.",
+  "draft": false
+ },
+ "k:木": {
+  "meaning": "A trunk with branches and roots: TREE, WOOD.",
+  "reading": "They MOCK (もく) the TREE for being so tall and skinny.",
+  "draft": false
+ },
+ "k:本": {
+  "meaning": "A TREE with ONE line marking its roots, the base of things: a BOOK, the MAIN thing.",
+  "reading": "HONK (ほん) at the car while reading a BOOK.",
+  "draft": false
+ },
+ "c:尚": {
+  "meaning": "Three little strokes crowded at the top, like the kanji 小 squeezed flat. It's SMALL (top).",
+  "draft": false
+ },
+ "c:冖": {
+  "meaning": "A roof with no chimney, spread over whatever is underneath: a COVER.",
+  "draft": false
+ },
+ "c:气": {
+  "meaning": "Wavy lines rising out of a pot: STEAM.",
+  "draft": false
+ },
+ "c:丶": {
+  "meaning": "Just a single drop of ink: a DOT.",
+  "draft": false
+ },
+ "c:厶": {
+  "meaning": "A little closed loop, like someone curled up keeping something to themselves. It's PRIVATE.",
+  "draft": false
+ },
+ "k:学": {
+  "meaning": "A CHILD under a COVER with SMALL things falling on it: a schoolroom where you STUDY.",
+  "reading": "Tourists GAWK (がく) at the students who STUDY all night.",
   "draft": false
  },
  "k:八": {
@@ -191,16 +225,6 @@
  "k:気": {
   "meaning": "STEAM rising, a SLASH and a DOT, someone who has to BEG for air: SPIRIT, MIND, AIR.",
   "reading": "Your SPIRIT is the KEY (き) to everything.",
-  "draft": false
- },
- "k:山": {
-  "meaning": "Three peaks rising from the ground: MOUNTAIN.",
-  "reading": "The SUN (さん) rises over the MOUNTAIN.",
-  "draft": false
- },
- "k:出": {
-  "meaning": "A MOUNTAIN stacked on an OPEN BOX with a STICK through it: something pushing its way OUT. EXIT.",
-  "reading": "The cowboys EXIT the saloon for the SHOOTOUT (しゅつ).",
   "draft": false
  },
  "k:女": {
@@ -229,28 +253,12 @@
   "meaning": "Two vertical strokes on the right side of a kanji, a blade and its edge: KNIFE (SIDE).",
   "draft": false
  },
- "c:并": {
-  "meaning": "Two little strokes sticking up at the top: HORNS.",
-  "draft": false
- },
  "c:礼": {
   "meaning": "The left-side form of an altar, with a dot and a sweep: ALTAR (SIDE).",
   "draft": false
  },
  "c:匕": {
   "meaning": "A curved handle and a scoop: a SPOON.",
-  "draft": false
- },
- "c:爿": {
-  "meaning": "A log cut down the middle, one half standing: SPLIT WOOD.",
-  "draft": false
- },
- "c:聿": {
-  "meaning": "A hand holding a stick upright over paper: a BRUSH.",
-  "draft": false
- },
- "c:宀": {
-  "meaning": "A roof with a chimney dot on top: ROOF.",
   "draft": false
  },
  "k:長": {
@@ -283,36 +291,6 @@
   "reading": "Meditate in ZEN (ぜん) BEFORE everything else, IN FRONT of the temple.",
   "draft": false
  },
- "k:今": {
-  "meaning": "A PERSON (TOP) over ONE line: one person, right here, right NOW.",
-  "reading": "NOW is the time for an ice CONE (こん).",
-  "draft": false
- },
- "k:水": {
-  "meaning": "A stream with drops splashing off both sides: WATER.",
-  "reading": "WATER that tastes SWEET (すい).",
-  "draft": false
- },
- "k:言": {
-  "meaning": "Lines of words coming out of a MOUTH: SAY.",
-  "reading": "SAY it with a GENTLE (げん) voice.",
-  "draft": false
- },
- "k:口": {
-  "meaning": "A square opening: a MOUTH.",
-  "reading": "Wipe your MOUTH on the sleeve of your COAT (こう).",
-  "draft": false
- },
- "k:中": {
-  "meaning": "A STICK straight through the middle of a MOUTH: IN, INSIDE, MIDDLE.",
-  "reading": "CHEW (ちゅう) your food in the MIDDLE of your mouth.",
-  "draft": false
- },
- "k:高": {
-  "meaning": "A LID on a MOUTH on a FRAME on another mouth: a building stacked TALL, HIGH, and EXPENSIVE.",
-  "reading": "A TALL man in an EXPENSIVE COAT (こう).",
-  "draft": false
- },
  "k:土": {
   "meaning": "A cross stuck into a line of ground: SOIL, EARTH.",
   "reading": "The SOIL piles up against the DOOR (ど).",
@@ -328,19 +306,51 @@
   "reading": "The COMPANY started in a SHACK (しゃ).",
   "draft": false
  },
+ "k:田": {
+  "meaning": "A square field divided into four plots: RICE FIELD.",
+  "reading": "Hide in a DEN (でん) next to the RICE FIELD.",
+  "draft": false
+ },
+ "k:東": {
+  "meaning": "The SUN rising behind a TREE: EAST.",
+  "reading": "Stub your TOE (とう) walking EAST into the sunrise.",
+  "draft": false
+ },
+ "c:爿": {
+  "meaning": "A log cut down the middle, one half standing: SPLIT WOOD.",
+  "draft": false
+ },
+ "c:聿": {
+  "meaning": "A hand holding a stick upright over paper: a BRUSH.",
+  "draft": false
+ },
+ "c:宀": {
+  "meaning": "A roof with a chimney dot on top: ROOF.",
+  "draft": false
+ },
+ "k:今": {
+  "meaning": "A PERSON (TOP) over ONE line: one person, right here, right NOW.",
+  "reading": "NOW is the time for an ice CONE (こん).",
+  "draft": false
+ },
+ "k:水": {
+  "meaning": "A stream with drops splashing off both sides: WATER.",
+  "reading": "WATER that tastes SWEET (すい).",
+  "draft": false
+ },
+ "k:言": {
+  "meaning": "Lines of words coming out of a MOUTH: SAY.",
+  "reading": "SAY it with a GENTLE (げん) voice.",
+  "draft": false
+ },
+ "k:高": {
+  "meaning": "A LID on a MOUTH on a FRAME on another mouth: a building stacked TALL, HIGH, and EXPENSIVE.",
+  "reading": "A TALL man in an EXPENSIVE COAT (こう).",
+  "draft": false
+ },
  "k:北": {
   "meaning": "A SPOON and SPLIT WOOD standing back to back, facing away from the sun: NORTH.",
   "reading": "Hang your HOOK (ほく) on the NORTH wall.",
-  "draft": false
- },
- "k:木": {
-  "meaning": "A trunk with branches and roots: TREE, WOOD.",
-  "reading": "They MOCK (もく) the TREE for being so tall and skinny.",
-  "draft": false
- },
- "k:本": {
-  "meaning": "A TREE with ONE line marking its roots, the base of things: a BOOK, the MAIN thing.",
-  "reading": "HONK (ほん) at the car while reading a BOOK.",
   "draft": false
  },
  "k:書": {
@@ -358,24 +368,14 @@
   "reading": "RIO (りょく) has the POWER of a superhero.",
   "draft": false
  },
- "k:半": {
-  "meaning": "HORNS on top of TWO lines with a STICK cutting them: split in HALF.",
-  "reading": "Give me HALF with your HAND (はん).",
-  "draft": false
- },
- "k:田": {
-  "meaning": "A square field divided into four plots: RICE FIELD.",
-  "reading": "Hide in a DEN (でん) next to the RICE FIELD.",
-  "draft": false
- },
- "k:東": {
-  "meaning": "The SUN rising behind a TREE: EAST.",
-  "reading": "Stub your TOE (とう) walking EAST into the sunrise.",
-  "draft": false
- },
  "k:男": {
   "meaning": "POWER in a RICE FIELD: the one doing the heavy field work, a MALE.",
   "reading": "The MAN starts to DANCE (だん) in the field.",
+  "draft": false
+ },
+ "k:半": {
+  "meaning": "HORNS on top of TWO lines with a STICK cutting them: split in HALF.",
+  "reading": "Give me HALF with your HAND (はん).",
   "draft": false
  },
  "k:西": {

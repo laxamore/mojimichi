@@ -67,12 +67,12 @@ class DictionaryRepository(
             db.kanjiQueries.byFilter(kanjiSet, jlpt?.toLong(), grade?.toLong(), strokes?.toLong(), limit).executeAsList().map { it.toInfo() }
         }
 
-    suspend fun wordsForKanji(literal: String, limit: Long = 40): List<KanjiWord> = withContext(io) {
+    suspend fun wordsForKanji(literal: String, limit: Long = 40, lang: Lang = Lang.English): List<KanjiWord> = withContext(io) {
         db.wordQueries.wordsForKanji(literal, limit).executeAsList().map { row ->
             KanjiWord(
                 reading = row.kw_reading,
                 form = row.kw_form,
-                summary = summary(row.ent_seq, row.kw_form, row.primary_reading, row.common, row.jlpt, row.priority),
+                summary = summary(row.ent_seq, row.kw_form, row.primary_reading, row.common, row.jlpt, row.priority, lang),
             )
         }
     }
@@ -148,23 +148,23 @@ class DictionaryRepository(
 
         if (Kana.hasJapanese(query)) {
             val kanji = db.kanjiQueries.byLiterals(Kana.kanjiIn(query)).executeAsList().map { it.toInfo() }
-            val words = japaneseWordHits(query, limit)
+            val words = japaneseWordHits(query, limit, lang)
             return@withContext SearchResults(raw, kanji.sortedBy { Kana.kanjiIn(query).indexOf(it.literal) }, words, null)
         }
 
         val converted = Romaji.convert(query.lowercase().replace(" ", ""), final = true).takeIf { !Romaji.hasLatin(it) }
         val hits = LinkedHashMap<Long, WordHit>()
-        if (converted != null) japaneseWordHits(converted, 20).forEach { hits.putIfAbsent(it.summary.entSeq, it) }
+        if (converted != null) japaneseWordHits(converted, 20, lang).forEach { hits.putIfAbsent(it.summary.entSeq, it) }
         glossHits(query, lang, limit).forEach { hits.putIfAbsent(it.summary.entSeq, it) }
         val kanji = kanjiByMeaning(query, lang)
         SearchResults(raw, kanji, hits.values.take(limit), converted)
     }
 
-    private fun japaneseWordHits(query: String, limit: Int): List<WordHit> {
+    private fun japaneseWordHits(query: String, limit: Int, lang: Lang): List<WordHit> {
         val hira = Kana.toHiragana(query)
         val ordered = LinkedHashMap<Long, WordHit>()
         fun addAll(ids: List<Long>, via: String? = null, inflections: List<dev.laxa.mojimichi.core.deinflect.Inflection> = emptyList()) {
-            for (s in summariesBlocking(ids.filter { it !in ordered }, Lang.English)) ordered[s.entSeq] = WordHit(s, inflections, via)
+            for (s in summariesBlocking(ids.filter { it !in ordered }, lang)) ordered[s.entSeq] = WordHit(s, inflections, via)
         }
         val lim = limit.toLong()
         addAll(db.wordQueries.idsByFormExact(query, lim).executeAsList().map { it.ent_seq })

@@ -75,6 +75,9 @@ class IntegrationTest {
         assertTrue(conj.any { it.summary.entSeq == 1358280L && it.inflections.isNotEmpty() })
         assertEquals("生", dict.search("生", Lang.English).kanji.first().literal)
         assertTrue(dict.search("water", Lang.English).kanji.any { it.literal == "水" })
+        // Japanese and romaji queries show glosses in the learner's meaning language too.
+        assertTrue("makan" in dict.search("taberu", Lang.Indonesian).words.first().summary.glosses)
+        assertTrue(dict.search("eat", Lang.English).kanji.none { it.literal == "\uFA19" })
     }
 
     @Test fun kanjiDataIsComplete() = runBlocking {

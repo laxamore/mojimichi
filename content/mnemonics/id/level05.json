@@ -1,0 +1,184 @@
+{
+ "c:艾": {
+  "meaning": "Dua helai kecil tumbuh berdampingan: RUMPUT.",
+  "draft": true
+ },
+ "c:豕": {
+  "meaning": "Perut bulat di atas kaki pendek dengan ekor keriting: BABI.",
+  "draft": true
+ },
+ "c:老": {
+  "meaning": "Sosok bungkuk bertongkat yang duduk di bagian atas kanji: TUA (ATAS).",
+  "draft": true
+ },
+ "c:攵": {
+  "meaning": "Tangan yang mengayunkan tongkat: PUKUL.",
+  "draft": true
+ },
+ "k:体": {
+  "meaning": "ORANG (SAMPING) di sebelah POHON dengan SATU garis di akarnya: berdiri tegak seperti batang, itulah TUBUH.",
+  "reading": "TUBUH-ku pegal setelah terbang ke TAIWAN (たい).",
+  "draft": true
+ },
+ "k:作": {
+  "meaning": "ORANG (SAMPING) MEMOHON SATU TONGKAT dan GARIS MIRING kayu untuk MEMBUAT sesuatu.",
+  "reading": "MEMBUAT baju dengan SAKU (さく) besar.",
+  "draft": true
+ },
+ "k:火": {
+  "meaning": "Sosok dengan lengan terangkat dan percikan di kedua sisi: API.",
+  "reading": "KAKI (か)-ku hangat di dekat API unggun.",
+  "draft": true
+ },
+ "k:花": {
+  "meaning": "RUMPUT di atas, ORANG (SAMPING) dan SENDOK di bawah: rumput itu berubah dan mekar menjadi BUNGA.",
+  "reading": "Hati-hati, jangan injak BUNGA dengan KAKI (か)-mu!",
+  "draft": true
+ },
+ "k:町": {
+  "meaning": "SAWAH di samping SATU jalan yang ujungnya berKAIT: sebuah KOTA kecil.",
+  "reading": "KOTA kecil ini terkenal dengan COKLAT (ちょう)-nya.",
+  "draft": true
+ },
+ "k:家": {
+  "meaning": "BABI di bawah ATAP: di peternakan dulu, babi tinggal di dalam RUMAH keluarga.",
+  "reading": "Cuci KAKI (か) sebelum masuk RUMAH.",
+  "draft": true
+ },
+ "k:右": {
+  "meaning": "GARIS MIRING dan SATU garis membentuk lengan yang menyuap ke MULUT: tangan untuk makan, tangan KANAN.",
+  "reading": "Di sebelah KANAN ada UDANG (う) goreng.",
+  "draft": true
+ },
+ "k:心": {
+  "meaning": "Tiga titik di sekitar satu lengkungan, seperti organ yang berdetak: HATI, JIWA.",
+  "reading": "HATI yang bahagia memancarkan SINAR (しん).",
+  "draft": true
+ },
+ "k:思": {
+  "meaning": "SAWAH yang duduk di atas HATI: petani itu terus BERPIKIR tentangnya.",
+  "reading": "BERPIKIR dulu, baru SIAP (し) bertindak.",
+  "draft": true
+ },
+ "k:教": {
+  "meaning": "Guru TUA (ATAS) berdiri di atas ANAK yang MEMOHON bantuan, lalu PUKUL papan dengan tongkat: waktunya MENGAJAR.",
+  "reading": "Guru-guru di KYOTO (きょう) senang MENGAJAR sejarah.",
+  "draft": true
+ },
+ "c:ヨ": {
+  "meaning": "Tiga garis bulu yang diikat di satu sisi, seperti kepala SAPU.",
+  "draft": true
+ },
+ "c:癶": {
+  "meaning": "Goresan yang membuka ke kiri dan kanan, seperti dua kaki meninggalkan bekas: JEJAK KAKI.",
+  "draft": true
+ },
+ "c:勹": {
+  "meaning": "Garis melengkung yang melipat ruang kosong, seperti kertas BUNGKUS.",
+  "draft": true
+ },
+ "c:毋": {
+  "meaning": "Bentuk wanita yang dicoret satu garis tegas, cara kuno menulis IBU (KUNO).",
+  "draft": true
+ },
+ "k:事": {
+  "meaning": "SAPU tergantung di KAIT, SATU MULUT memberi perintah: bersih-bersih itu URUSAN penting, sebuah HAL.",
+  "reading": "Naik JIP (じ) untuk mengurus URUSAN kantor.",
+  "draft": true
+ },
+ "k:休": {
+  "meaning": "ORANG (SAMPING) bersandar di POHON untuk ISTIRAHAT.",
+  "reading": "ISTIRAHAT dulu sambil makan KUE (きゅう).",
+  "draft": true
+ },
+ "k:元": {
+  "meaning": "DUA garis di atas TUNGKAI: langkah pertama, ASAL, AWAL.",
+  "reading": "Pesta dibuka dengan GENDANG (げん) sebagai AWAL acara.",
+  "draft": true
+ },
+ "k:発": {
+  "meaning": "JEJAK KAKI di atas, DUA TUNGKAI di bawah siap melangkah: tanda KEBERANGKATAN.",
+  "reading": "Setelah mencetak HAT-TRICK (はつ), tim itu BERANGKAT pulang.",
+  "draft": true
+ },
+ "k:考": {
+  "meaning": "Orang TUA (ATAS) duduk dalam BUNGKUS selimut untuk BERPIKIR dan MEMPERTIMBANGKAN.",
+  "reading": "Minum KOPI (こう) sambil BERPIKIR.",
+  "draft": true
+ },
+ "k:者": {
+  "meaning": "Orang TUA (ATAS) yang berjemur sepanjang HARI: SESEORANG, ORANG.",
+  "reading": "SESEORANG memakai SYAL (しゃ) merah.",
+  "draft": true
+ },
+ "k:画": {
+  "meaning": "SATU garis di atas, SAWAH dalam KOTAK TERBUKA: sebuah GAMBAR berbingkai.",
+  "reading": "Dia melukis GAMBAR GAJAH (が).",
+  "draft": true
+ },
+ "k:母": {
+  "meaning": "Bentuk IBU (KUNO) dengan dua titik di dalam, merawat bayinya: IBU.",
+  "reading": "IBU kaget mendengar BOM (ぼ) petasan.",
+  "draft": true
+ },
+ "k:毎": {
+  "meaning": "Anak MEMOHON pada IBU dan IBU (KUNO) minta jajan SETIAP hari.",
+  "reading": "SETIAP sore aku MAIN (まい) bola.",
+  "draft": true
+ },
+ "k:左": {
+  "meaning": "GARIS MIRING di atas SATU alat KERAJINAN: tangan yang menahan alat itu tangan KIRI.",
+  "reading": "Pegang SABUN (さ) di tangan KIRI.",
+  "draft": true
+ },
+ "k:虫": {
+  "meaning": "Badan gemuk di atas tangkai dengan kaki-kaki kecil: SERANGGA.",
+  "reading": "SERANGGA itu ingin CIUM (ちゅう) bunga mawar.",
+  "draft": true
+ },
+ "k:士": {
+  "meaning": "Salib tinggi di atas garis pendek, seperti pria berdiri tegak dan sopan: PRIA TERHORMAT.",
+  "reading": "PRIA TERHORMAT itu selalu SIAP (し) membantu.",
+  "draft": true
+ },
+ "k:里": {
+  "meaning": "Sepetak sawah berpematang di atas tanah: sebuah DESA.",
+  "reading": "DESA itu RIBUT (り) saat musim panen.",
+  "draft": true
+ },
+ "k:理": {
+  "meaning": "RAJA mengatur setiap DESA miliknya dengan LOGIKA dan NALAR yang jelas.",
+  "reading": "Pakai LOGIKA, jangan RIBUT (り).",
+  "draft": true
+ },
+ "k:弓": {
+  "meaning": "Garis yang melengkung bolak-balik seperti kayu yang ditarik tali: BUSUR.",
+  "reading": "Dia memanah KUE (きゅう) di atas meja dengan BUSUR.",
+  "draft": true
+ },
+ "k:強": {
+  "meaning": "SERANGGA kecil dengan BUSUR PRIBADI miliknya: kecil, tapi sangat KUAT.",
+  "reading": "Kuil kayu tua di KYOTO (きょう) masih berdiri KUAT.",
+  "draft": true
+ },
+ "k:村": {
+  "meaning": "POHON-POHON ditanam dengan UKURAN jarak rapi, rumah kecil di sela-selanya: DESA.",
+  "reading": "Bapak-bapak DESA memakai SONGKOK (そん) saat acara.",
+  "draft": true
+ },
+ "k:矛": {
+  "meaning": "Bentuk MA di atas gagang panjang berkait: TOMBAK.",
+  "reading": "Pasukan membawa TOMBAK sambil memainkan MUSIK (む).",
+  "draft": true
+ },
+ "k:野": {
+  "meaning": "Tanah seluas satu RI dijaga TOMBAK ber-KAIT: PADANG dan LADANG yang luas.",
+  "reading": "YAYASAN (や) itu membeli LADANG yang luas.",
+  "draft": true
+ },
+ "k:近": {
+  "meaning": "Berjalan di JALAN membawa KAPAK; hutannya sudah DEKAT.",
+  "reading": "Rumahku DEKAT KINCIR (きん) angin.",
+  "draft": true
+ }
+}

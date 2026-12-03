@@ -15,8 +15,10 @@ import json
 import logging
 import re
 import sqlite3
+import threading
 import time
 import tomllib
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
@@ -119,6 +121,12 @@ class Usage:
         self.cache_write += getattr(u, "cache_creation_input_tokens", 0) or 0
         self.cache_read += getattr(u, "cache_read_input_tokens", 0) or 0
 
+    def merge(self, other: "Usage") -> None:
+        self.input += other.input
+        self.output += other.output
+        self.cache_write += other.cache_write
+        self.cache_read += other.cache_read
+
     def cost(self, model: str, batch: bool) -> float:
         p = PRICES[model]
         usd = (self.input * p["input"] + self.output * p["output"] + self.cache_write * p["cache_write"] + self.cache_read * p["cache_read"]) / 1e6
@@ -203,8 +211,8 @@ def validate_item(item: Item, out: dict) -> list[str]:
 
 
 def examples(content_dir: Path) -> str:
-    en = json.loads((content_dir / "mnemonics" / "en" / "level01-02.json").read_text(encoding="utf-8"))
-    idn = json.loads((content_dir / "mnemonics" / "id" / "level01-02.json").read_text(encoding="utf-8"))
+    en = json.loads((content_dir / "mnemonics" / "en" / "handwritten.json").read_text(encoding="utf-8"))
+    idn = json.loads((content_dir / "mnemonics" / "id" / "handwritten.json").read_text(encoding="utf-8"))
     sample = [k for k in en if k in ("c:卜", "c:冖", "k:生", "k:学", "k:見", "k:会", "k:行", "k:前", "k:語", "k:安", "k:手", "k:先")]
     rows = []
     for k in sample:
@@ -301,6 +309,7 @@ def generate(
     max_rounds: int = 3,
     force: bool = False,
     redo_readings: bool = False,
+    parallel: int = 6,
 ) -> float:
     import anthropic
 
@@ -334,46 +343,65 @@ def generate(
         else:
             log.info("level %d: already written, skipping", level)
 
-    total = Usage()
-    accepted: dict[int, dict[str, dict]] = {lv: {} for lv in todo}
-    feedback: dict[int, dict[str, list[str]]] = {lv: {} for lv in todo}
-    for round_no in range(1, max_rounds + 1):
-        pending = {lv: [it for it in its if it.key not in accepted[lv]] for lv, its in todo.items()}
-        pending = {lv: its for lv, its in pending.items() if its}
-        if not pending:
-            break
-        log.info("round %d: %d level(s), %d item(s)", round_no, len(pending), sum(map(len, pending.values())))
-        results = _run_batch(client, model, effort, system, pending, feedback, total) if use_batch else _run_direct(
-            client, model, effort, system, pending, feedback, total
-        )
-        for lv, rows in results.items():
-            for it in pending[lv]:
-                row = rows.get(it.key)
-                problems = ["missing from the response"] if row is None else validate_item(it, row)
-                if problems:
-                    feedback[lv][it.key] = problems
-                else:
-                    accepted[lv][it.key] = row
-                    feedback[lv].pop(it.key, None)
+    def run(levels: dict[int, list[Item]]) -> Usage:
+        """All validation rounds for these levels, then writes them and logs the cost."""
+        usage = Usage()
+        accepted: dict[int, dict[str, dict]] = {lv: {} for lv in levels}
+        feedback: dict[int, dict[str, list[str]]] = {lv: {} for lv in levels}
+        for round_no in range(1, max_rounds + 1):
+            pending = {lv: [it for it in its if it.key not in accepted[lv]] for lv, its in levels.items()}
+            pending = {lv: its for lv, its in pending.items() if its}
+            if not pending:
+                break
+            log.info("%s round %d: %d item(s)", _span(pending), round_no, sum(map(len, pending.values())))
+            results = _run_batch(client, model, effort, system, pending, feedback, usage) if use_batch else _run_direct(
+                client, model, effort, system, pending, feedback, usage
+            )
+            for lv, rows in results.items():
+                for it in pending[lv]:
+                    row = rows.get(it.key)
+                    problems = ["missing from the response"] if row is None else validate_item(it, row)
+                    if problems:
+                        feedback[lv][it.key] = problems
+                    else:
+                        accepted[lv][it.key] = row
+                        feedback[lv].pop(it.key, None)
 
-    for lv, items in todo.items():
-        write_level(content_dir, lv, accepted[lv], items, readings_only=redo_readings)
-        failed = {k: v for k, v in feedback[lv].items() if k not in accepted[lv]}
-        log.info("level %d: %d/%d items written", lv, len(accepted[lv]), len(items))
-        for k, problems in failed.items():
-            log.warning("level %d: %s not written: %s", lv, k, "; ".join(problems))
+        for lv, items in levels.items():
+            write_level(content_dir, lv, accepted[lv], items, readings_only=redo_readings)
+            failed = {k: v for k, v in feedback[lv].items() if k not in accepted[lv]}
+            log.info("level %d: %d/%d items written", lv, len(accepted[lv]), len(items))
+            for k, problems in failed.items():
+                log.warning("level %d: %s not written: %s", lv, k, "; ".join(problems))
+        with log_lock, log_path.open("a", encoding="utf-8") as f:
+            f.write(json.dumps({
+                "at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "levels": [min(levels), max(levels)], "model": model,
+                "effort": effort, "batch": use_batch, "usage": usage.__dict__, "usd": round(usage.cost(model, use_batch), 4),
+            }) + "\n")
+        return usage
+
+    total = Usage()
+    log_lock = threading.Lock()
+    if use_batch:
+        if todo:
+            total.merge(run(todo))
+    else:
+        # One worker per level: each level is written as soon as it passes, so an interrupted
+        # run keeps what it finished and a rerun skips it.
+        with ThreadPoolExecutor(max_workers=parallel) as pool:
+            for usage in pool.map(lambda lv: run({lv: todo[lv]}), list(todo)):
+                total.merge(usage)
 
     cost = total.cost(model, use_batch)
-    with log_path.open("a", encoding="utf-8") as f:
-        f.write(json.dumps({
-            "at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "levels": [first, last], "model": model,
-            "effort": effort, "batch": use_batch, "usage": total.__dict__, "usd": round(cost, 4),
-        }) + "\n")
     log.info(
         "tokens: input %d, cache write %d, cache read %d, output %d -> about $%.2f",
         total.input, total.cache_write, total.cache_read, total.output, cost,
     )
     return cost
+
+
+def _span(levels: dict[int, list[Item]]) -> str:
+    return f"level {min(levels)}" if len(levels) == 1 else f"levels {min(levels)}-{max(levels)}"
 
 
 def _run_direct(client, model, effort, system, pending, feedback, total: Usage) -> dict[int, dict[str, dict]]:

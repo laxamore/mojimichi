@@ -44,6 +44,7 @@ def main(argv: list[str] | None = None) -> int:
     p_gen.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
     p_gen.add_argument("--batch", action="store_true", help="use the Message Batches API (50%% cheaper, slower)")
     p_gen.add_argument("--force", action="store_true", help="regenerate items that already have a mnemonic")
+    p_gen.add_argument("--parallel", type=int, default=6, help="levels in flight at once without --batch (default 6)")
     p_gen.add_argument("--redo-readings", action="store_true", help="only rewrite reading mnemonics that teach an outdated reading")
 
     p_tr = sub.add_parser("translate-meanings", help="translate learning-path meanings to Indonesian (uses API credits)")
@@ -52,6 +53,7 @@ def main(argv: list[str] | None = None) -> int:
     p_tr.add_argument("--effort", default="medium", choices=["low", "medium", "high"])
     p_tr.add_argument("--chunk-size", type=int, default=0, help="items per request (default: 100 kanji or 40 words)")
     p_tr.add_argument("--limit", type=int, help="translate at most this many items (for a pilot)")
+    p_tr.add_argument("--direct", action="store_true", help="regular calls instead of the Batch API (twice the price, no queue)")
 
     for p in (p_brief, p_check, p_gen, p_tr):
         p.add_argument("--db", type=Path, default=DEFAULT_OUT)
@@ -89,7 +91,7 @@ def main(argv: list[str] | None = None) -> int:
 
         translate(
             args.db, DEFAULT_CONTENT, TOOL_DIR / "generation-log.jsonl", args.what, args.model, args.effort,
-            args.chunk_size or (100 if args.what == "kanji" else 40), args.limit,
+            args.chunk_size or (100 if args.what == "kanji" else 40), args.limit, use_batch=not args.direct,
         )
         return 0
 
@@ -98,7 +100,7 @@ def main(argv: list[str] | None = None) -> int:
 
         generate(
             args.db, DEFAULT_CONTENT, TOOL_DIR / "generation-log.jsonl", args.first, args.last,
-            model=args.model, effort=args.effort, use_batch=args.batch, force=args.force, redo_readings=args.redo_readings,
+            model=args.model, effort=args.effort, use_batch=args.batch, force=args.force, redo_readings=args.redo_readings, parallel=args.parallel,
         )
         return 0
 

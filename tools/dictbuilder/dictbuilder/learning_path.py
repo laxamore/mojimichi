@@ -17,6 +17,9 @@ log = logging.getLogger(__name__)
 STAND_INS = frozenset("化个并刈乞込尚忙扎汁犯艾邦阡老杰礼疔禹初買滴")
 
 TIER = {"joyo": 0, "jinmeiyo": 1}
+# JMdict priority follows newspaper frequency (会見 and 大蔵省 outrank 見る), so JLPT-listed
+# words move ahead of news vocabulary when picking words for a kanji.
+JLPT_BOOST = {5: 24, 4: 18, 3: 12, 2: 6, 1: 0}
 _GRADE_ORDER = {1: 0, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5, 8: 6, 9: 7, 10: 8}
 
 
@@ -33,6 +36,7 @@ class WordCandidate:
     ent_seq: int
     form: str
     priority: int
+    jlpt: int | None = None
 
 
 def kanji_score(k: KanjiEntry) -> float:
@@ -81,15 +85,32 @@ def build_path(
             indeg[lit] = len(deps)
             for d in deps:
                 dependents.setdefault(d, []).append(lit)
-        heap = [(kanji_score(path_kanji[l]), l) for l in remaining if indeg[l] == 0]
+        # A prerequisite is due as soon as the most urgent kanji that needs it: 斤 on its own
+        # would come late and hold back 新 for dozens of levels.
+        own = {l: kanji_score(path_kanji[l]) for l in remaining}
+        urgency = dict(own)
+        for _ in range(len(remaining)):
+            changed = False
+            for lit in remaining:
+                for d in prereq_kanji[lit]:
+                    if d in urgency and urgency[lit] < urgency[d]:
+                        urgency[d] = urgency[lit]
+                        changed = True
+            if not changed:
+                break
+
+        def rank(l: str) -> tuple[float, float, str]:
+            return urgency[l], own[l], l
+
+        heap = [rank(l) for l in remaining if indeg[l] == 0]
         heapq.heapify(heap)
         while remaining:
             if not heap:
                 # A dependency cycle: release the best-scoring blocked kanji.
-                lit = min(remaining, key=lambda l: kanji_score(path_kanji[l]))
+                lit = min(remaining, key=rank)
                 log.warning("breaking prerequisite cycle at %s", lit)
             else:
-                _, lit = heapq.heappop(heap)
+                *_, lit = heapq.heappop(heap)
                 if lit in placed:
                     continue
             order.append(lit)
@@ -98,7 +119,7 @@ def build_path(
             for dep in dependents.get(lit, []):
                 indeg[dep] -= 1
                 if indeg[dep] == 0 and dep in remaining:
-                    heapq.heappush(heap, (kanji_score(path_kanji[dep]), dep))
+                    heapq.heappush(heap, rank(dep))
 
     # Levels: a fixed number of kanji each; Jinmeiyō starts on a fresh level.
     kanji_level: dict[str, int] = {}
@@ -138,9 +159,18 @@ def build_path(
         items.append(PathItem(lv, "kanji", f"k:{lit}"))
         prerequisites[f"k:{lit}"] = [f"c:{c}" for c in prereq_comp[lit]] + [f"k:{d}" for d in sorted(prereq_kanji[lit])]
 
-    # Words: ~N per kanji on the main track, up to N more on the optional track.
+    # Words: ~N per kanji on the main track, up to N more on the optional track. Each kanji
+    # first gets its most common word written with it alone (見る, 大きい, 水), which also
+    # teaches its kun'yomi; the other slots go by rank.
+    ranked = sorted(words, key=lambda w: (w.priority - JLPT_BOOST.get(w.jlpt, 0), len(w.form), w.ent_seq))
+    own: dict[str, WordCandidate] = {}
+    for cand in ranked:
+        ks = set(kanji_in(cand.form))
+        if len(ks) == 1 and (k := next(iter(ks))) in kanji_level:
+            own.setdefault(k, cand)
+    first = {c.ent_seq for c in own.values()}
     counts: dict[str, int] = {}
-    for cand in sorted(words, key=lambda w: (w.priority, len(w.form), w.ent_seq)):
+    for cand in list(own.values()) + [c for c in ranked if c.ent_seq not in first]:
         ks = kanji_in(cand.form)
         if not ks or any(k not in kanji_level for k in ks):
             continue

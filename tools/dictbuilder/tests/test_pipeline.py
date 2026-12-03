@@ -94,6 +94,25 @@ class PathTest(unittest.TestCase):
         kanji_level = max(i.level for i in items if i.item_key in ("k:日", "k:語"))
         self.assertEqual(word_level, kanji_level)
 
+    def test_rare_part_does_not_hold_back_a_common_kanji(self):
+        ks = {"新": kanji("新", 1, 51), "斤": kanji("斤", 1, 2500)}
+        ks.update({c: kanji(c, 1, 100 + i) for i, c in enumerate("一二三四五六七八九十")})
+        krad = {"新": ["斤"], "斤": ["斤"], **{c: [c] for c in "一二三四五六七八九十"}}
+        items, _ = build_path(ks, krad, [], kanji_per_level=4, words_per_kanji=1)
+        order = [i.item_key for i in items if i.item_type == "kanji"]
+        self.assertEqual(order[:2], ["k:斤", "k:新"])
+
+    def test_each_kanji_keeps_its_own_word(self):
+        ks = {"見": kanji("見", 1, 20), "会": kanji("会", 2, 10), "意": kanji("意", 3, 30)}
+        krad = {"見": ["見"], "会": ["会"], "意": ["意"]}
+        # Compounds that outrank 見る would fill 見's slots on their own.
+        words = [WordCandidate(i, f, 1) for i, f in enumerate(["会見", "意見", "見方", "見直し", "見通し", "見解"], 1)]
+        words += [WordCandidate(7, "見る", 14, 5), WordCandidate(8, "会見場", 2)]
+        items, _ = build_path(ks, krad, words, kanji_per_level=3, words_per_kanji=1)
+        keys = [i.item_key for i in items]
+        self.assertIn("w:7:見る", keys)
+        self.assertEqual(next(i.track for i in items if i.item_key == "w:7:見る"), "main")
+
 
 class SchemaTest(unittest.TestCase):
     def test_reads_create_statements_from_app_schema(self):

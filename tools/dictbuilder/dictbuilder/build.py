@@ -196,7 +196,8 @@ def build(cfg: BuildConfig) -> bool:
             continue  # usually written in kana
         if any(not (is_kana(c) or c in kanji) for c in form):
             continue
-        candidates.append(WordCandidate(w.ent_seq, form, w.priority))
+        jlpt = word_jlpt.get((form, kata_to_hira(primary_reading(w, form))))
+        candidates.append(WordCandidate(w.ent_seq, form, w.priority, jlpt))
     items, prerequisites = build_path(kanji, krad, candidates, cfg.kanji_per_level, cfg.words_per_kanji)
 
     # ---- write the database

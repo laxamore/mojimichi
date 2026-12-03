@@ -1,131 +1,7 @@
 {
- "c:也": {
-  "meaning": "A curly shape with a tail looping back, tagging along behind everything else: ALSO.",
-  "draft": true
- },
- "c:化": {
-  "meaning": "A person squeezed thin, standing sideways at the edge of a kanji: PERSON (SIDE).",
-  "draft": true
- },
- "c:亅": {
-  "meaning": "A straight line with a little hook at the bottom, like a fishhook: BARB.",
-  "draft": true
- },
- "c:勿": {
-  "meaning": "A hand waving streamers sideways, shooing you away: MUST NOT.",
-  "draft": true
- },
- "c:广": {
-  "meaning": "A cliff overhang with a little dot on top, like a lookout post: DOTTED CLIFF.",
-  "draft": true
- },
- "c:込": {
-  "meaning": "A dot and a winding line snaking along the bottom like a path: ROAD.",
-  "draft": true
- },
- "c:マ": {
-  "meaning": "It looks just like the katakana マ: MA.",
-  "draft": true
- },
- "c:艾": {
-  "meaning": "Two little blades sprouting up side by side: GRASS.",
-  "draft": true
- },
- "c:豕": {
-  "meaning": "A round belly on stubby little legs with a curly tail: PIG.",
-  "draft": true
- },
- "c:老": {
-  "meaning": "A bent figure leaning on a cane, sitting at the top of a kanji: OLD (TOP).",
-  "draft": true
- },
- "c:攵": {
-  "meaning": "A hand swinging a stick through the air: STRIKE.",
-  "draft": true
- },
  "k:自": {
   "meaning": "An EYE with a little nose-tip on top: when you point at your nose, you mean ONESELF.",
   "reading": "Drive your own JEEP (じ) all by ONESELF.",
-  "draft": true
- },
- "k:白": {
-  "meaning": "A sun with a little ray shining from the top, glowing so hard it turns WHITE.",
-  "reading": "HACK (はく) a path through the WHITE snow.",
-  "draft": true
- },
- "k:百": {
-  "meaning": "ONE line over WHITE: the white hair of someone who has lived a HUNDRED years.",
-  "reading": "A HYACINTH (ひゃく) garden with a HUNDRED blooms.",
-  "draft": true
- },
- "k:文": {
-  "meaning": "A figure with a crossed pattern on its chest, like decorative writing: a SENTENCE, LITERATURE.",
-  "reading": "A good SENTENCE is a BOON (ぶん) to any story.",
-  "draft": true
- },
- "k:食": {
-  "meaning": "A lid over a bowl of steaming rice: time to EAT some FOOD.",
-  "reading": "The FOOD is so spicy it's a SHOCK (しょく) to EAT.",
-  "draft": true
- },
- "k:地": {
-  "meaning": "SOIL, and ALSO more soil, stretching as far as you can see: the GROUND, the EARTH.",
-  "reading": "Someone spilled CHEESE (ち) all over the GROUND.",
-  "draft": true
- },
- "k:合": {
-  "meaning": "A PERSON (TOP) lays ONE line like a lid over a MOUTH: it FITs perfectly, JOINed together.",
-  "reading": "To FIT is あ (あ), as in 合う and 似合う.",
-  "draft": true
- },
- "k:何": {
-  "meaning": "A PERSON (SIDE) sees ONE MOUTH hanging from a BARB and asks: WHAT?",
-  "reading": "WHAT is なに (なに), as in 何色: what colour?",
-  "draft": true
- },
- "k:方": {
-  "meaning": "A plough with its handle pointing off one way: a DIRECTION.",
-  "reading": "Point your HOE (ほう) in the right DIRECTION.",
-  "draft": true
- },
- "k:回": {
-  "meaning": "A MOUTH inside an ENCLOSURE, spinning round and round: it REVOLVEs many TIMES.",
-  "reading": "A KITE (かい) REVOLVEs in the wind, round after round.",
-  "draft": true
- },
- "k:天": {
-  "meaning": "ONE line above a LARGE person, making TWO lines at the top: what's above even the biggest person is the SKY, the HEAVENS.",
-  "reading": "Pitch your TENT (てん) under the open SKY.",
-  "draft": true
- },
- "k:場": {
-  "meaning": "SOIL, a DAY, ONE line and a sign saying MUST NOT enter: a fenced-off patch of land, a PLACE.",
-  "reading": "A PLACE is ば (ば), as in 場所.",
-  "draft": true
- },
- "k:万": {
-  "meaning": "ONE line, a SLASH and a bent STICK: tally marks scratched all the way up to TEN THOUSAND.",
-  "reading": "One MAN (まん) owns TEN THOUSAND sheep.",
-  "draft": true
- },
- "k:明": {
-  "meaning": "The sun of the DAY and the moon of the MONTH side by side: everything is BRIGHT.",
-  "reading": "MAY (めい) mornings are warm and BRIGHT.",
-  "draft": true
- },
- "k:京": {
-  "meaning": "A LID on top, a MOUTH and something LITTLE below: a tall palace gate in the CAPITAL.",
-  "reading": "KYOTO (きょう) was once Japan's CAPITAL.",
-  "draft": true
- },
- "k:店": {
-  "meaning": "Under a DOTTED CLIFF, a MOUTH calls out DIVINATION for sale: a little STORE, a SHOP.",
-  "reading": "The SHOP is just a TENT (てん) by the road.",
-  "draft": true
- },
- "k:体": {
-  "meaning": "A PERSON (SIDE) next to a TREE with ONE line at its root: standing firm like a trunk, that's the BODY.",
-  "reading": "Your whole BODY looks smarter in a TIE (たい).",
   "draft": true
  },
  "k:首": {
@@ -133,64 +9,99 @@
   "reading": "SHOOT (しゅ) a photo of the giraffe's long NECK.",
   "draft": true
  },
- "k:道": {
-  "meaning": "A NECK (HORNS on ONESELF) strolling down a ROAD: the WAY, the STREET you travel.",
-  "reading": "Follow the WAY to the bakery and buy some DOUGH (どう).",
+ "k:工": {
+  "meaning": "A beam on top, a beam below and a post in between: an I-beam for CONSTRUCTION and CRAFT.",
+  "reading": "Wear a warm COAT (こう) at the CONSTRUCTION site.",
   "draft": true
  },
- "k:作": {
-  "meaning": "A PERSON (SIDE) BEGs for ONE STICK and a SLASH of wood so they can MAKE and BUILD something.",
-  "reading": "MAKE a SACK (さく) out of old cloth.",
+ "k:止": {
+  "meaning": "A foot planted firmly on the ground, toes up: STOP.",
+  "reading": "SHE (し) raises her hand and yells STOP!",
   "draft": true
  },
- "k:用": {
-  "meaning": "A bucket with handles and crossbars: a handy tool you UTILIZE, ready to USE.",
-  "reading": "USE a soft mat for YOGA (よう).",
+ "k:足": {
+  "meaning": "A MOUTH like a kneecap on top of STOP, the planted foot: a LEG, a FOOT.",
+  "reading": "Put a SOCK (そく) on your FOOT.",
   "draft": true
  },
- "k:通": {
-  "meaning": "MA UTILIZEs the ROAD every day: cars PASS THROUGH in busy TRAFFIC.",
-  "reading": "A TSUNAMI (つう) of cars PASSes THROUGH the avenue at rush hour.",
+ "k:父": {
+  "meaning": "Two bushy eyebrows over crossed arms: a stern FATHER.",
+  "reading": "My FATHER plays the FOOL (ふ) to make us laugh.",
   "draft": true
  },
- "k:火": {
-  "meaning": "A figure with arms flung up and sparks flying from both sides: FIRE.",
-  "reading": "Call for help, the CAR (か) is on FIRE!",
+ "k:校": {
+  "meaning": "A FATHER under a LID next to a TREE: he teaches his class outdoors at SCHOOL.",
+  "reading": "Hang your COAT (こう) by the SCHOOL door.",
   "draft": true
  },
- "k:花": {
-  "meaning": "GRASS on top, a PERSON (SIDE) and a SPOON below: the grass changes and blooms into a FLOWER.",
-  "reading": "A FLOWER is はな (はな), as in 花火: flowers of fire.",
+ "k:米": {
+  "meaning": "A stalk with grains scattered in all four directions: RICE.",
+  "reading": "RICE fields line the shore of the BAY (べい).",
   "draft": true
  },
- "k:町": {
-  "meaning": "A RICE FIELD next to ONE road ending in a BARB: a little farming TOWN.",
-  "reading": "A TOWN is まち (まち), as in 下町, the old part of town.",
+ "k:来": {
+  "meaning": "A LID, TWO lines and a STICK on a TREE look like RICE ripening: everyone will COME to harvest.",
+  "reading": "COME over and eat some RICE (らい).",
   "draft": true
  },
- "k:家": {
-  "meaning": "A PIG under a ROOF: on old farms the pig lived right inside the family HOUSE.",
-  "reading": "Park the CAR (か) in front of the HOUSE.",
+ "k:門": {
+  "meaning": "Two doors standing on the left and right, ready to swing open: a GATE.",
+  "reading": "A MONSTER (もん) guards the GATE.",
   "draft": true
  },
- "k:右": {
-  "meaning": "A SLASH and ONE line make an arm bringing food to a MOUTH: the hand you eat with, your RIGHT.",
-  "reading": "On your RIGHT, green slime starts to OOZE (う).",
+ "k:間": {
+  "meaning": "The DAY's sunlight shining through the gap in a GATE: an INTERVAL, a SPACE.",
+  "reading": "Slip a CAN (かん) into the SPACE between the doors.",
   "draft": true
  },
- "k:心": {
-  "meaning": "Three drops around a curved line, like a beating organ: the HEART.",
-  "reading": "Kick me in the SHIN (しん) and my HEART jumps.",
+ "k:外": {
+  "meaning": "In the EVENING the fortune-teller does DIVINATION under the stars, OUTSIDE.",
+  "reading": "A GUY (がい) is waiting OUTSIDE.",
   "draft": true
  },
- "k:思": {
-  "meaning": "A RICE FIELD sitting on your HEART: the farmer can't stop THINKing about it.",
-  "reading": "To THINK is おも (おも), as in 思う.",
+ "k:多": {
+  "meaning": "EVENING stacked on EVENING: so MANY evenings, so MUCH time.",
+  "reading": "So MANY slices of TART (た)!",
   "draft": true
  },
- "k:教": {
-  "meaning": "An OLD (TOP) teacher stands over a CHILD who BEGs for help, and gives the board a STRIKE with a pointer: time to TEACH.",
-  "reading": "Teachers in KYOTO (きょう) love to TEACH history.",
+ "k:午": {
+  "meaning": "A SLASH of harsh sunlight, TEN people BEG for shade in the DRY heat: it's NOON.",
+  "reading": "At NOON, GO (ご) get lunch.",
+  "draft": true
+ },
+ "k:穴": {
+  "meaning": "Under a ROOF, EIGHT LEGS scratch and dig: a HOLE, a CAVE.",
+  "reading": "Water leaks from the HOLE in the KETTLE (けつ).",
+  "draft": true
+ },
+ "k:空": {
+  "meaning": "Use your CRAFT to cut a HOLE in the ceiling and look up: nothing but EMPTY SKY.",
+  "reading": "The clear blue SKY looks so COOL (くう).",
+  "draft": true
+ },
+ "k:辛": {
+  "meaning": "STAND UP on TEN chili peppers and your feet start to burn: SPICY!",
+  "reading": "Spill SPICY sauce on your SHIN (しん) and it burns.",
+  "draft": true
+ },
+ "k:舌": {
+  "meaning": "A forked shape poking out of a MOUTH: the TONGUE.",
+  "reading": "JETS (ぜつ) roar so loud you bite your TONGUE.",
+  "draft": true
+ },
+ "k:話": {
+  "meaning": "SAY it with your TONGUE and MOUTH: TALK, tell a TALE.",
+  "reading": "Grandpa tells a TALE about the WAR (わ).",
+  "draft": true
+ },
+ "k:斤": {
+  "meaning": "A long handle with a blade swinging down from the top: an AXE.",
+  "reading": "All the woodcutter's KIN (きん) share one AXE.",
+  "draft": true
+ },
+ "k:新": {
+  "meaning": "Under a LID with HORNS, you STAND UP by a TREE and swing an AXE; the fresh wood smells SPICY: brand NEW.",
+  "reading": "Kick your NEW ball and hit your SHIN (しん).",
   "draft": true
  }
 }

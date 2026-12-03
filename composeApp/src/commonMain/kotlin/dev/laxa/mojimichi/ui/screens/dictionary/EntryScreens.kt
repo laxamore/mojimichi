@@ -241,7 +241,7 @@ class KanjiViewModel(
                 info = info,
                 components = dict.componentsOf(literal),
                 strokes = dict.strokes(literal).map { ReferenceStroke.parse(it.index, it.type, it.path) },
-                words = dict.wordsForKanji(literal, 40),
+                words = dict.wordsForKanji(literal, 40, settings.current().meaningLang),
                 lookalikes = dict.kanjiMany(info.lookalikes),
             )
         }

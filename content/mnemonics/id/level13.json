@@ -1,0 +1,160 @@
+{
+ "c:酉": {
+  "meaning": "Guci bertutup dengan garis cairan di dalamnya: GUCI SAKE.",
+  "draft": true
+ },
+ "k:利": {
+  "meaning": "Potong PADI dengan PISAU (SAMPING) lalu jual ke pasar: UNTUNG!",
+  "reading": "Pasar jadi RIBUT (り) karena semua mengejar UNTUNG.",
+  "draft": true
+ },
+ "k:参": {
+  "meaning": "Tamu PRIBADI dengan HELAI RAMBUT berkibar melangkahi SATU garis: ia DATANG ke pesta.",
+  "reading": "Pakai SANDAL (さん) dulu sebelum DATANG ke pesta.",
+  "draft": true
+ },
+ "k:配": {
+  "meaning": "ULAR melingkar di samping GUCI SAKE, menuangkan secangkir untuk setiap tamu: ia MEMBAGIKAN minuman.",
+  "reading": "HAI (はい), semuanya! Aku mau MEMBAGIKAN kue.",
+  "draft": true
+ },
+ "k:信": {
+  "meaning": "ORANG (SAMPING) yang BERKATA jujur dan menepati janji: ia layak mendapat KEPERCAYAAN.",
+  "reading": "SINAR (しん) matahari selalu bisa DIPERCAYA datang tiap pagi.",
+  "draft": true
+ },
+ "k:案": {
+  "meaning": "WANITA di bawah ATAP duduk di meja kayu POHON, menyusun RENCANA.",
+  "reading": "Punya RENCANA? ANTRE (あん) dulu.",
+  "draft": true
+ },
+ "k:池": {
+  "meaning": "AIR (SAMPING), dan JUGA air lagi, dan lagi: semuanya terkumpul jadi KOLAM.",
+  "reading": "Surat CINTA (ち) jatuh ke KOLAM.",
+  "draft": true
+ },
+ "k:育": {
+  "meaning": "TUTUP di atas hal PRIBADI, lalu BULAN demi BULAN berlalu: bayi TUMBUH saat kamu MEMBESARKAN-nya.",
+  "reading": "Anak yang DIBESARKAN dengan sayang selalu IKUT (いく) ibunya.",
+  "draft": true
+ },
+ "k:求": {
+  "meaning": "SATU TITIK AIR di gurun panas: hanya itu yang kamu MINTA.",
+  "reading": "Anak-anak MEMINTA KUE (きゅう) lagi.",
+  "draft": true
+ },
+ "k:丸": {
+  "meaning": "SEMBILAN dengan TITIK di dalamnya, melingkar BULAT seperti bola.",
+  "reading": "Wajahnya BULAT dan GANTENG (がん).",
+  "draft": true
+ },
+ "k:州": {
+  "meaning": "SUNGAI dengan TITIK-titik pulau dan TONGKAT penanda batas: sebuah PROVINSI.",
+  "reading": "Seluruh PROVINSI mengadakan SYUKURAN (しゅう) panen.",
+  "draft": true
+ },
+ "k:昨": {
+  "meaning": "HARI dengan GARIS MIRING dan TONGKAT yang mencoretnya dari kalender: hari itu sudah lewat, KEMARIN.",
+  "reading": "KEMARIN SAKU (さく) celanaku robek.",
+  "draft": true
+ },
+ "k:官": {
+  "meaning": "Di bawah ATAP, TONGKAT menyambung MULUT demi MULUT yang bicara seharian: tempat PEJABAT bekerja.",
+  "reading": "Para PEJABAT sibuk di KANTOR (かん).",
+  "draft": true
+ },
+ "k:想": {
+  "meaning": "MATA memandang POHON, lalu HATI mulai merenung: sebuah PIKIRAN, IDE.",
+  "reading": "Dapat IDE bagus sambil makan SOTO (そう).",
+  "draft": true
+ },
+ "k:助": {
+  "meaning": "MATA melihat orang kesulitan, KEKUATAN datang untuk MENOLONG.",
+  "reading": "Si JOMBLO (じょ) itu selalu MENOLONG temannya.",
+  "draft": true
+ },
+ "k:各": {
+  "meaning": "Di MUSIM DINGIN, PUKUL-an bola salju mengenai SETIAP MULUT, satu per satu.",
+  "reading": "SETIAP penari baru masih terlihat KAKU (かく).",
+  "draft": true
+ },
+ "k:変": {
+  "meaning": "TUTUP MUSIM DINGIN di tengah musim panas? ANEH, cuacanya BERUBAH.",
+  "reading": "Kelas tiba-tiba HENING (へん), ANEH sekali.",
+  "draft": true
+ },
+ "k:現": {
+  "meaning": "RAJA datang MELIHAT langsung: ia benar-benar HADIR, NYATA.",
+  "reading": "Suara GENDANG (げん) itu NYATA, bukan mimpi.",
+  "draft": true
+ },
+ "k:私": {
+  "meaning": "PADI yang disimpan secara PRIBADI di lumbungku: milik SAYA.",
+  "reading": "\"SAYA SIAP (し)!\" teriaknya.",
+  "draft": true
+ },
+ "k:追": {
+  "meaning": "TONGKAT dan MULUT yang berteriak di JALAN: kerumunan MENGEJAR-mu.",
+  "reading": "Burung-burung saling MENGEJAR sambil TWEET (つい).",
+  "draft": true
+ },
+ "k:果": {
+  "meaning": "SAWAH di atas POHON bertongkat: pohon itu penuh BUAH.",
+  "reading": "BUAH jatuh menimpa KAKI (か)-ku.",
+  "draft": true
+ },
+ "k:必": {
+  "meaning": "GARIS MIRING menembus HATI: tak bisa dihindari, PASTI.",
+  "reading": "Kamu PASTI harus HITUNG (ひつ) ulang.",
+  "draft": true
+ },
+ "k:羽": {
+  "meaning": "Dua sayap berdampingan, masing-masing dengan goresan ES kecil: BULU.",
+  "reading": "UDANG (う) itu memakai topi BULU.",
+  "draft": true
+ },
+ "k:習": {
+  "meaning": "Burung PUTIH kecil mengepakkan BULU di atas ES berulang kali untuk BELAJAR terbang.",
+  "reading": "Di acara SYUKURAN (しゅう), anak-anak BELAJAR menari.",
+  "draft": true
+ },
+ "k:飲": {
+  "meaning": "Kamu MAKAN tapi KURANG cairan, jadi buka mulut lebar untuk MINUM.",
+  "reading": "MINUM dari gelas bertatah INTAN (いん).",
+  "draft": true
+ },
+ "k:細": {
+  "meaning": "BENANG dari BENANG PENDEK dan helai KECIL yang terbentang di SAWAH tampak sangat RAMPING dan HALUS.",
+  "reading": "Iris SAYUR (さい) itu HALUS dan tipis.",
+  "draft": true
+ },
+ "c:辰": {
+  "meaning": "Kepala seperti tebing dengan ekor bersisik melingkar di bawahnya, seperti naga di kalender zodiak: NAGA (ZODIAK).",
+  "draft": true
+ },
+ "k:農": {
+  "meaning": "Setiap HARI, petani ber-PAKAIAN kerja menancapkan SATU TONGKAT di bawah TEBING tempat NAGA (ZODIAK) tidur: PERTANIAN.",
+  "reading": "NONA (のう) muda itu belajar PERTANIAN.",
+  "draft": true
+ },
+ "k:側": {
+  "meaning": "ORANG (SAMPING) menyimpan uang KERANG dan PISAU (SAMPING) di tiap SISI tubuhnya.",
+  "reading": "SOKONG (そく) temanmu dari SISI kiri.",
+  "draft": true
+ },
+ "k:短": {
+  "meaning": "ANAK PANAH yang panjangnya cuma beberapa KACANG ber-TANDUK dan ber-MULUT: kamu MEMOHON yang lebih panjang, tapi tetap PENDEK.",
+  "reading": "TANDU (たん) itu terlalu PENDEK untuk pasien.",
+  "draft": true
+ },
+ "k:経": {
+  "meaning": "BENANG PENDEK dan KECIL membentuk BENANG, yang dibentangkan LAGI dan LAGI di atas TANAH: garis BUJUR yang MELEWATI daratan.",
+  "reading": "KEINGINAN (けい) makan kue hilang karena kuenya sudah KEDALUWARSA.",
+  "draft": true
+ },
+ "k:科": {
+  "meaning": "Menakar PADI dengan BINTANG BIDUK lalu memilahnya ke tiap JURUSAN, tiap BAGIAN.",
+  "reading": "Mahasiswa JURUSAN olahraga harus punya KAKI (か) yang kuat.",
+  "draft": true
+ }
+}

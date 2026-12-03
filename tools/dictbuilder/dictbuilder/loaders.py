@@ -6,6 +6,7 @@ import gzip
 import json
 import re
 import tomllib
+import unicodedata
 import xml.etree.ElementTree as ET
 import zipfile
 from dataclasses import dataclass, field
@@ -59,6 +60,10 @@ def load_kanjidic(path: Path) -> dict[str, KanjiEntry]:
     data = _zip_json(path)
     out: dict[str, KanjiEntry] = {}
     for c in data["characters"]:
+        # CJK compatibility ideographs (神 U+FA19 next to 神 U+795E) are duplicates of a kanji
+        # already listed; keeping them would teach the same kanji twice.
+        if unicodedata.normalize("NFKC", c["literal"]) != c["literal"]:
+            continue
         misc = c["misc"]
         on, kun, meanings = [], [], []
         rm = c.get("readingMeaning") or {}

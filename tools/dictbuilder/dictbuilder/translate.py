@@ -13,6 +13,7 @@ import logging
 import re
 import sqlite3
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from .generate import PRICES, Usage, _parse_json_text
@@ -129,7 +130,10 @@ def _message(chunk: list[dict], feedback: dict[str, list[str]]) -> str:
     return "\n".join(lines)
 
 
-def translate(db_path: Path, content_dir: Path, log_path: Path, what: str, model: str, effort: str, chunk_size: int, limit: int | None) -> float:
+def translate(
+    db_path: Path, content_dir: Path, log_path: Path, what: str, model: str, effort: str, chunk_size: int, limit: int | None,
+    use_batch: bool = True,
+) -> float:
     import anthropic
 
     client = anthropic.Anthropic(max_retries=4)
@@ -154,26 +158,14 @@ def translate(db_path: Path, content_dir: Path, log_path: Path, what: str, model
             break
         chunks = [pending[i : i + chunk_size] for i in range(0, len(pending), chunk_size)]
         log.info("round %d: %d request(s)", round_no, len(chunks))
-        from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
-        from anthropic.types.messages.batch_create_params import Request
-
-        batch = client.messages.batches.create(requests=[
-            Request(custom_id=f"chunk-{i}", params=MessageCreateParamsNonStreaming(**_params(model, effort, _message(c, feedback))))
-            for i, c in enumerate(chunks)
-        ])
-        log.info("batch %s submitted", batch.id)
-        while client.messages.batches.retrieve(batch.id).processing_status != "ended":
-            time.sleep(60)
+        messages = _run_batch(client, model, effort, chunks, feedback) if use_batch else _run_direct(client, model, effort, chunks, feedback)
         rows: dict[str, list[list[str]]] = {}
-        for r in client.messages.batches.results(batch.id):
-            if r.result.type != "succeeded":
-                log.warning("%s: %s", r.custom_id, r.result.type)
-                continue
-            usage.add(r.result.message.usage)
+        for name, message in messages:
+            usage.add(message.usage)
             try:
-                rows.update({by_id.get(row["key"].strip(), row["key"]): row["senses"] for row in _parse_json_text(r.result.message)["items"]})
+                rows.update({by_id.get(row["key"].strip(), row["key"]): row["senses"] for row in _parse_json_text(message)["items"]})
             except (RuntimeError, json.JSONDecodeError, KeyError, StopIteration) as e:
-                log.warning("%s: %s", r.custom_id, e)
+                log.warning("%s: %s", name, e)
         for it in pending:
             senses = rows.get(it["key"])
             problems = ["missing from the response"] if senses is None else validate(it, senses)
@@ -192,11 +184,40 @@ def translate(db_path: Path, content_dir: Path, log_path: Path, what: str, model
     out_path.write_text(json.dumps(existing, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     for key, problems in feedback.items():
         log.warning("%s not translated: %s", key, "; ".join(problems))
-    cost = usage.cost(model, batch=True)
+    cost = usage.cost(model, batch=use_batch)
     with log_path.open("a", encoding="utf-8") as f:
-        f.write(json.dumps({"translate": what, "items": len(accepted), "model": model, "usage": usage.__dict__, "usd": round(cost, 4)}) + "\n")
+        f.write(json.dumps({"translate": what, "items": len(accepted), "model": model, "batch": use_batch, "usage": usage.__dict__, "usd": round(cost, 4)}) + "\n")
     log.info("%s: %d translated; tokens in %d / out %d -> about $%.2f", what, len(accepted), usage.input, usage.output, cost)
     return cost
+
+
+def _run_batch(client, model: str, effort: str, chunks: list[list[dict]], feedback: dict[str, list[str]]) -> list[tuple[str, object]]:
+    from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
+    from anthropic.types.messages.batch_create_params import Request
+
+    batch = client.messages.batches.create(requests=[
+        Request(custom_id=f"chunk-{i}", params=MessageCreateParamsNonStreaming(**_params(model, effort, _message(c, feedback))))
+        for i, c in enumerate(chunks)
+    ])
+    log.info("batch %s submitted", batch.id)
+    while client.messages.batches.retrieve(batch.id).processing_status != "ended":
+        time.sleep(60)
+    out = []
+    for r in client.messages.batches.results(batch.id):
+        if r.result.type != "succeeded":
+            log.warning("%s: %s", r.custom_id, r.result.type)
+            continue
+        out.append((r.custom_id, r.result.message))
+    return out
+
+
+def _run_direct(client, model: str, effort: str, chunks: list[list[dict]], feedback: dict[str, list[str]]) -> list[tuple[str, object]]:
+    def one(i: int, chunk: list[dict]):
+        with client.messages.stream(**_params(model, effort, _message(chunk, feedback))) as stream:
+            return f"chunk-{i}", stream.get_final_message()
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        return list(pool.map(lambda p: one(*p), enumerate(chunks)))
 
 
 __all__ = ["translate", "PRICES"]

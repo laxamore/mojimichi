@@ -23,24 +23,8 @@
   "meaning": "Satu garis tegak lurus: sebatang TONGKAT.",
   "draft": false
  },
- "c:尚": {
-  "meaning": "Tiga goresan kecil berdesakan di atas, seperti kanji 小 yang dipencet. Ini KECIL (atas).",
-  "draft": false
- },
- "c:冖": {
-  "meaning": "Atap tanpa cerobong yang menaungi apa pun di bawahnya: TUDUNG.",
-  "draft": false
- },
  "c:ハ": {
   "meaning": "Dua goresan yang merenggang, sama seperti angka 八. Ini DELAPAN.",
-  "draft": false
- },
- "c:气": {
-  "meaning": "Garis berombak yang naik dari panci: UAP.",
-  "draft": false
- },
- "c:丶": {
-  "meaning": "Hanya setetes tinta: TITIK.",
   "draft": false
  },
  "c:ノ": {
@@ -57,10 +41,6 @@
  },
  "c:个": {
   "meaning": "Lengan seseorang terbentang seperti atap di atas kanji: ORANG (ATAS).",
-  "draft": false
- },
- "c:厶": {
-  "meaning": "Lingkaran kecil tertutup, seperti orang meringkuk menyimpan sesuatu sendiri. Ini PRIBADI.",
   "draft": false
  },
  "k:一": {
@@ -153,11 +133,6 @@
   "reading": "ANAK itu sudah SIAP (し) sekolah.",
   "draft": false
  },
- "k:学": {
-  "meaning": "ANAK di bawah TUDUNG dengan hal-hal KECIL berjatuhan: ruang kelas tempat BELAJAR.",
-  "reading": "Seekor GAGAK (がく) ikut BELAJAR di jendela kelas.",
-  "draft": false
- },
  "k:目": {
   "meaning": "Wajah yang digambar miring: MATA.",
   "reading": "Segelas MOKA (もく) panas membuat MATA langsung melek.",
@@ -166,6 +141,65 @@
  "k:見": {
   "meaning": "MATA yang punya TUNGKAI berjalan-jalan untuk MELIHAT.",
   "reading": "LIHAT, ada KENTANG (けん) goreng di meja!",
+  "draft": false
+ },
+ "k:山": {
+  "meaning": "Tiga puncak dari tanah: GUNUNG.",
+  "reading": "Mendaki GUNUNG pakai SANDAL (さん)? Jangan!",
+  "draft": false
+ },
+ "k:出": {
+  "meaning": "GUNUNG di atas KOTAK TERBUKA dengan TONGKAT menembus: sesuatu yang KELUAR.",
+  "reading": "SUTRADARA (しゅつ) berteriak: semua KELUAR dari panggung!",
+  "draft": false
+ },
+ "c:并": {
+  "meaning": "Dua goresan kecil yang mencuat di atas: TANDUK.",
+  "draft": false
+ },
+ "k:口": {
+  "meaning": "Bukaan persegi: MULUT.",
+  "reading": "MULUT-ku hangat setelah minum KOPI (こう).",
+  "draft": false
+ },
+ "k:中": {
+  "meaning": "TONGKAT menembus tepat di tengah MULUT: DALAM, TENGAH.",
+  "reading": "CIUM (ちゅう) di TENGAH pipi.",
+  "draft": false
+ },
+ "k:木": {
+  "meaning": "Batang dengan dahan dan akar: POHON, KAYU.",
+  "reading": "Kami minum MOKA (もく) di bawah POHON rindang.",
+  "draft": false
+ },
+ "k:本": {
+  "meaning": "POHON dengan SATU garis di akarnya, dasar segala hal: BUKU, UTAMA.",
+  "reading": "BUKU itu mendapat HONOR (ほん) besar.",
+  "draft": false
+ },
+ "c:尚": {
+  "meaning": "Tiga goresan kecil berdesakan di atas, seperti kanji 小 yang dipencet. Ini KECIL (atas).",
+  "draft": false
+ },
+ "c:冖": {
+  "meaning": "Atap tanpa cerobong yang menaungi apa pun di bawahnya: TUDUNG.",
+  "draft": false
+ },
+ "c:气": {
+  "meaning": "Garis berombak yang naik dari panci: UAP.",
+  "draft": false
+ },
+ "c:丶": {
+  "meaning": "Hanya setetes tinta: TITIK.",
+  "draft": false
+ },
+ "c:厶": {
+  "meaning": "Lingkaran kecil tertutup, seperti orang meringkuk menyimpan sesuatu sendiri. Ini PRIBADI.",
+  "draft": false
+ },
+ "k:学": {
+  "meaning": "ANAK di bawah TUDUNG dengan hal-hal KECIL berjatuhan: ruang kelas tempat BELAJAR.",
+  "reading": "Seekor GAGAK (がく) ikut BELAJAR di jendela kelas.",
   "draft": false
  },
  "k:八": {
@@ -191,16 +225,6 @@
  "k:気": {
   "meaning": "UAP yang naik, GARIS MIRING dan TITIK, orang yang MEMOHON udara: SEMANGAT, PIKIRAN.",
   "reading": "SEMANGAT panas? Nyalakan KIPAS (き).",
-  "draft": false
- },
- "k:山": {
-  "meaning": "Tiga puncak dari tanah: GUNUNG.",
-  "reading": "Mendaki GUNUNG pakai SANDAL (さん)? Jangan!",
-  "draft": false
- },
- "k:出": {
-  "meaning": "GUNUNG di atas KOTAK TERBUKA dengan TONGKAT menembus: sesuatu yang KELUAR.",
-  "reading": "SUTRADARA (しゅつ) berteriak: semua KELUAR dari panggung!",
   "draft": false
  },
  "k:女": {
@@ -229,28 +253,12 @@
   "meaning": "Dua goresan tegak di sisi kanan kanji, bilah dan tajamnya: PISAU (SAMPING).",
   "draft": false
  },
- "c:并": {
-  "meaning": "Dua goresan kecil yang mencuat di atas: TANDUK.",
-  "draft": false
- },
  "c:礼": {
   "meaning": "Bentuk altar di sisi kiri, dengan titik dan sapuan: ALTAR (SAMPING).",
   "draft": false
  },
  "c:匕": {
   "meaning": "Gagang melengkung dan cekungan: SENDOK.",
-  "draft": false
- },
- "c:爿": {
-  "meaning": "Batang kayu dibelah dua, separuh berdiri: KAYU BELAH.",
-  "draft": false
- },
- "c:聿": {
-  "meaning": "Tangan memegang batang tegak di atas kertas: KUAS.",
-  "draft": false
- },
- "c:宀": {
-  "meaning": "Atap dengan titik cerobong di atas: ATAP.",
   "draft": false
  },
  "k:長": {
@@ -283,36 +291,6 @@
   "reading": "Duduk ZEN (ぜん) di DEPAN kuil SEBELUM makan.",
   "draft": false
  },
- "k:今": {
-  "meaning": "ORANG (ATAS) di atas SATU garis: satu orang, di sini, SEKARANG.",
-  "reading": "SEKARANG juga kita nonton KONSER (こん)!",
-  "draft": false
- },
- "k:水": {
-  "meaning": "Aliran dengan percikan di kedua sisi: AIR.",
-  "reading": "SUIT (すい) suit! Peluit berbunyi, waktunya minum AIR.",
-  "draft": false
- },
- "k:言": {
-  "meaning": "Baris-baris kata keluar dari MULUT: BERKATA.",
-  "reading": "BERKATA sambil memukul GENDANG (げん) agar semua mendengar.",
-  "draft": false
- },
- "k:口": {
-  "meaning": "Bukaan persegi: MULUT.",
-  "reading": "MULUT-ku hangat setelah minum KOPI (こう).",
-  "draft": false
- },
- "k:中": {
-  "meaning": "TONGKAT menembus tepat di tengah MULUT: DALAM, TENGAH.",
-  "reading": "CIUM (ちゅう) di TENGAH pipi.",
-  "draft": false
- },
- "k:高": {
-  "meaning": "TUTUP, MULUT, BINGKAI dan mulut lagi, ditumpuk: gedung TINGGI dan MAHAL.",
-  "reading": "KOPI (こう) di kafe TINGGI itu MAHAL.",
-  "draft": false
- },
  "k:土": {
   "meaning": "Salib yang tertancap di garis tanah: TANAH.",
   "reading": "DONAT (ど) jatuh ke TANAH.",
@@ -328,19 +306,51 @@
   "reading": "Pegawai PERUSAHAAN itu memakai SYAL (しゃ).",
   "draft": false
  },
+ "k:田": {
+  "meaning": "Petak persegi dibagi empat: SAWAH.",
+  "reading": "Membakar jerami di SAWAH bisa kena DENDA (でん).",
+  "draft": false
+ },
+ "k:東": {
+  "meaning": "MATAHARI terbit di balik POHON: TIMUR.",
+  "reading": "TOKO (とう) itu ada di sebelah TIMUR.",
+  "draft": false
+ },
+ "c:爿": {
+  "meaning": "Batang kayu dibelah dua, separuh berdiri: KAYU BELAH.",
+  "draft": false
+ },
+ "c:聿": {
+  "meaning": "Tangan memegang batang tegak di atas kertas: KUAS.",
+  "draft": false
+ },
+ "c:宀": {
+  "meaning": "Atap dengan titik cerobong di atas: ATAP.",
+  "draft": false
+ },
+ "k:今": {
+  "meaning": "ORANG (ATAS) di atas SATU garis: satu orang, di sini, SEKARANG.",
+  "reading": "SEKARANG juga kita nonton KONSER (こん)!",
+  "draft": false
+ },
+ "k:水": {
+  "meaning": "Aliran dengan percikan di kedua sisi: AIR.",
+  "reading": "SUIT (すい) suit! Peluit berbunyi, waktunya minum AIR.",
+  "draft": false
+ },
+ "k:言": {
+  "meaning": "Baris-baris kata keluar dari MULUT: BERKATA.",
+  "reading": "BERKATA sambil memukul GENDANG (げん) agar semua mendengar.",
+  "draft": false
+ },
+ "k:高": {
+  "meaning": "TUTUP, MULUT, BINGKAI dan mulut lagi, ditumpuk: gedung TINGGI dan MAHAL.",
+  "reading": "KOPI (こう) di kafe TINGGI itu MAHAL.",
+  "draft": false
+ },
  "k:北": {
   "meaning": "SENDOK dan KAYU BELAH saling memunggungi, membelakangi matahari: UTARA.",
   "reading": "Pergi ke UTARA katanya membawa HOKI (ほく).",
-  "draft": false
- },
- "k:木": {
-  "meaning": "Batang dengan dahan dan akar: POHON, KAYU.",
-  "reading": "Kami minum MOKA (もく) di bawah POHON rindang.",
-  "draft": false
- },
- "k:本": {
-  "meaning": "POHON dengan SATU garis di akarnya, dasar segala hal: BUKU, UTAMA.",
-  "reading": "BUKU itu mendapat HONOR (ほん) besar.",
   "draft": false
  },
  "k:書": {
@@ -358,24 +368,14 @@
   "reading": "RIO (りょく) punya KEKUATAN super.",
   "draft": false
  },
- "k:半": {
-  "meaning": "TANDUK di atas DUA garis yang dibelah TONGKAT: SETENGAH.",
-  "reading": "Potong HANDUK (はん) jadi SETENGAH.",
-  "draft": false
- },
- "k:田": {
-  "meaning": "Petak persegi dibagi empat: SAWAH.",
-  "reading": "Membakar jerami di SAWAH bisa kena DENDA (でん).",
-  "draft": false
- },
- "k:東": {
-  "meaning": "MATAHARI terbit di balik POHON: TIMUR.",
-  "reading": "TOKO (とう) itu ada di sebelah TIMUR.",
-  "draft": false
- },
  "k:男": {
   "meaning": "KEKUATAN di SAWAH: yang bekerja keras di sawah, LAKI-LAKI.",
   "reading": "LAKI-LAKI itu berenang di DANAU (だん).",
+  "draft": false
+ },
+ "k:半": {
+  "meaning": "TANDUK di atas DUA garis yang dibelah TONGKAT: SETENGAH.",
+  "reading": "Potong HANDUK (はん) jadi SETENGAH.",
   "draft": false
  },
  "k:西": {
