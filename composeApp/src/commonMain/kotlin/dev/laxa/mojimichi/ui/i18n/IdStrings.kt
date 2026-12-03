@@ -490,5 +490,6 @@ object IdStrings : Strings {
     override fun coverageMeanings(course: Int, common: Int, all: Int, reviewed: Int) =
         "Arti: kursus $course% · kata umum $common% · semua kata $all% · diperiksa $reviewed%"
     override fun coverageMnemonics(written: Int, reviewed: Int) = "Jembatan keledai: $written% · diperiksa $reviewed%"
+    override val englishOnly = "Inggris"
     override val coverageSource = "Arti: bahasa asli kamus"
 }

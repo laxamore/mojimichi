@@ -66,6 +66,8 @@ data class WordSummary(
     val common: Boolean,
     val jlpt: Int?,
     val priority: Int,
+    /** Shown in English because the word has no translation in the meaning language yet. */
+    val untranslated: Boolean = false,
 ) {
     val display get() = form ?: reading
     val key get() = ItemKey.word(entSeq, form ?: reading)
@@ -105,8 +107,11 @@ data class Attribution(val name: String, val license: String, val url: String, v
 
 /** Part of a scope that is translated (or written), and the part a person has reviewed. */
 data class CoverageShare(val done: Int, val reviewed: Int, val total: Int) {
-    val donePercent get() = if (total == 0) 0 else done * 100 / total
-    val reviewedPercent get() = if (total == 0) 0 else reviewed * 100 / total
+    val donePercent get() = percent(done)
+    val reviewedPercent get() = percent(reviewed)
+
+    // Rounded like docs/COVERAGE.md, so the app and the report agree.
+    private fun percent(n: Int) = if (total == 0) 0 else (n * 200 + total) / (2 * total)
 }
 
 /**

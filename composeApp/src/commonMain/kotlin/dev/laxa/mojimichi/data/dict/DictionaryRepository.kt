@@ -142,7 +142,7 @@ class DictionaryRepository(
             emptyList()
         }
         val glosses = translated.ifEmpty { senses.take(3).flatMap { list(it.glosses).take(3) } }
-        return WordSummary(entSeq, form, reading, glosses, common == 1L, jlpt?.toInt(), priority.toInt())
+        return WordSummary(entSeq, form, reading, glosses, common == 1L, jlpt?.toInt(), priority.toInt(), untranslated = lang != Lang.English && translated.isEmpty())
     }
 
     // ------------------------------------------------------------------ search

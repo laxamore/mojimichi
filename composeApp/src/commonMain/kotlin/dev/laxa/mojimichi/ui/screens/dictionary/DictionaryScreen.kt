@@ -307,6 +307,7 @@ fun WordRow(hit: WordHit, onOpen: (ItemKey) -> Unit) {
             JText(w.display, style = MaterialTheme.typography.titleLarge)
             if (w.form != null) JText("  ${w.reading}", style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Box(Modifier.weight(1f))
+            if (w.untranslated) Box(Modifier.padding(end = 4.dp)) { Tag(s.englishOnly, MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant) }
             if (w.common) Tag(s.commonWord)
             w.jlpt?.let { Box(Modifier.padding(start = 4.dp)) { Tag(s.jlpt(it), MaterialTheme.colorScheme.tertiaryContainer, MaterialTheme.colorScheme.onTertiaryContainer) } }
         }
