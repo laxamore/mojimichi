@@ -170,3 +170,6 @@ sqldelight {
         }
     }
 }
+
+// Another edition of the app (see di/EditionModules.kt) can add its own build setup here.
+if (file("edition.gradle.kts").exists()) apply(from = "edition.gradle.kts")
