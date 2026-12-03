@@ -20,3 +20,4 @@ __pycache__/
 *.pyc
 tools/dictbuilder/.venv/
 tools/dictbuilder/generation-log.jsonl
+dist/
