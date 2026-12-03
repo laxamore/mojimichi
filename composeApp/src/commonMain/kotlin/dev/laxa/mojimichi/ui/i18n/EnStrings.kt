@@ -164,12 +164,9 @@ object EnStrings : Strings {
     override val correct = "Correct"
     override val incorrect = "Incorrect"
     override val typoForgiven = "Correct (small typo forgiven)"
-    override fun shakeOtherWord(display: String, twinReading: String, twinMeaning: String) =
-        "That's $display ($twinReading, $twinMeaning). We're looking for the other $display."
-    override fun twinCueMeaning(meaning: String) = "The one meaning “$meaning”"
-    override fun twinCueReading(reading: String) = "The one read $reading"
-    override fun twinNote(display: String, twinReading: String, twinMeaning: String) =
-        "Not to be confused with $display ($twinReading, $twinMeaning), a different word with the same spelling."
+    override fun shakeOtherWord(display: String) = "That's the other $display. Try again."
+    override fun twinCuePos(label: String) = "Hint: the $label"
+    override fun twinNote(display: String) = "Another word in the course is also written $display."
     override fun shakeOtherReading(type: String?) = when (type) {
         "on" -> "That's a reading of this kanji, but we're looking for the on'yomi."
         "kun" -> "That's a reading of this kanji, but we're looking for the kun'yomi."

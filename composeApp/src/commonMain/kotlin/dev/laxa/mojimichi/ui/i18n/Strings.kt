@@ -154,10 +154,9 @@ interface Strings {
     val incorrect: String
     val typoForgiven: String
     fun shakeOtherReading(type: String?): String
-    fun shakeOtherWord(display: String, twinReading: String, twinMeaning: String): String
-    fun twinCueMeaning(meaning: String): String
-    fun twinCueReading(reading: String): String
-    fun twinNote(display: String, twinReading: String, twinMeaning: String): String
+    fun shakeOtherWord(display: String): String
+    fun twinCuePos(label: String): String
+    fun twinNote(display: String): String
     val shakeKanaInMeaning: String
     val shakeLatin: String
     val shakeEmpty: String

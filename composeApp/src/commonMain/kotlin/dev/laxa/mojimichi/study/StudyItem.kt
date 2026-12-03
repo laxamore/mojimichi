@@ -53,10 +53,11 @@ data class StudyItem(
 data class Mnemonic(val text: String, val mine: Boolean, val draft: Boolean)
 
 /**
- * A different word with the same spelling (空 から next to 空 そら), shown by its reading and
- * meaning. [cue] is this item's own meaning that the other word does not share, for the prompt.
+ * Another course word with the same spelling (空 から next to 空 そら). Its answers are never shown
+ * here, since that word is quizzed too; [pos] is a part-of-speech tag only this word has, if any,
+ * which the quiz shows as a hint.
  */
-data class Twin(val reading: String, val meaning: String, val cue: String)
+data class Twin(val pos: String?)
 
 /** Builds [StudyItem]s from the dictionary and the learner's own content. */
 class StudyItemFactory(private val dict: DictionaryRepository, private val study: StudyRepository) {
@@ -159,12 +160,8 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
             sentences = if (details) dict.sentences(entSeq, 3) else emptyList(),
             mnemonicMeaning = mm, mnemonicReading = mr, synonyms = synonyms, note = study.note(key),
             twin = twin?.let { t ->
-                // Each side is named by a meaning the other does not share (人: "seseorang" vs "warga").
-                val theirs = t.prompt.meanings.accepted.map(AnswerChecker::normalizeMeaning).toSet()
-                val ours = accepted.map(AnswerChecker::normalizeMeaning).toSet()
-                val cue = meanings.firstOrNull { AnswerChecker.normalizeMeaning(it) !in theirs } ?: meanings.first()
-                val theirMeaning = t.meanings.firstOrNull { AnswerChecker.normalizeMeaning(it) !in ours } ?: t.meanings.first()
-                Twin(t.readingLabel ?: t.display, theirMeaning, cue)
+                val theirPos = t.word?.senses?.firstOrNull()?.pos.orEmpty()
+                Twin(senses.first().pos.firstOrNull { it !in theirPos && it !in setOf("vt", "vi") })
             },
         )
     }

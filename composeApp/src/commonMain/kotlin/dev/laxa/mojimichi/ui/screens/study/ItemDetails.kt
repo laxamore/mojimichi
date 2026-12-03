@@ -58,7 +58,7 @@ fun ItemDetails(
                 Text(item.englishMeanings.joinToString(", "), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             if (item.synonyms.isNotEmpty()) Text("${s.synonyms}: ${item.synonyms.joinToString(", ")}", style = MaterialTheme.typography.bodyMedium)
-            item.twin?.let { JText(s.twinNote(item.display, it.reading, it.meaning), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+            item.twin?.let { JText(s.twinNote(item.display), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             item.word?.let { w ->
                 val pos = w.senses.flatMap { it.pos }.distinct()
                 if (pos.isNotEmpty()) Text(pos.joinToString(" · ") { posLabel(it) }, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -187,6 +187,7 @@ fun posLabel(tag: String): String = when {
     tag == "pn" -> "pronoun"
     tag == "ctr" -> "counter"
     tag == "suf" -> "suffix"
+    tag == "n-suf" -> "noun suffix"
     tag == "pref" -> "prefix"
     tag == "int" -> "interjection"
     tag == "conj" -> "conjunction"

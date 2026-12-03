@@ -133,16 +133,15 @@ class IntegrationTest {
         val factory = StudyItemFactory(dict, study)
         val sora = assertNotNull(factory.build(ItemKey.word(1245280, "空"), Lang.English, true))
         val kara = assertNotNull(factory.build(ItemKey.word(1245290, "空"), Lang.English, true))
-        assertEquals(kara.readingLabel, sora.twin?.reading)
+        assertNotNull(sora.twin)
         assertEquals(kara.prompt.readings?.accepted, sora.prompt.readings?.twin)
-        assertEquals(sora.readingLabel, kara.twin?.reading)
         assertTrue(kara.prompt.meanings.twin.isNotEmpty())
         assertNull(factory.build(ItemKey.word(1206900, "学生"), Lang.English, true)?.twin)
-        // 人 ひと and 人 じん share "person": the cue picks a meaning only one of them has.
+        // The hint is a word type only one of them has (人 ひと noun, 人 じん suffix), never an answer.
         val hito = assertNotNull(factory.build(ItemKey.word(1580640, "人"), Lang.English, true))
         val jin = assertNotNull(factory.build(ItemKey.word(1366410, "人"), Lang.English, true))
-        assertTrue(hito.twin!!.cue !in jin.prompt.meanings.accepted)
-        assertTrue(jin.twin!!.cue !in hito.prompt.meanings.accepted)
+        assertEquals("n", hito.twin?.pos)
+        assertEquals("suf", jin.twin?.pos)
     }
 
     @Test fun passingAnExamSkipsTheLevel() = runBlocking {

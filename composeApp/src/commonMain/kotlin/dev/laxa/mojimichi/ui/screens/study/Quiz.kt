@@ -275,19 +275,16 @@ fun QuizPane(
                 if (isReading && item.readingType != null) ReadingTypeBadge(item.readingType, Modifier.padding(start = 10.dp))
             }
         }
-        // Another course word is written the same way: say which one is meant, using the half
-        // of the answer that is not being asked.
-        if (item.twin != null) {
-            val cue = if (isReading) s.twinCueMeaning(item.twin.cue) else item.readingLabel?.let(s::twinCueReading)
-            if (cue != null) {
-                JText(
-                    cue,
-                    Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surfaceVariant).padding(vertical = 6.dp),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    textAlign = TextAlign.Center,
-                )
-            }
+        // Another course word is written the same way: hint which one is meant by its word type,
+        // never by a reading or meaning (both words are quizzed).
+        item.twin?.pos?.let { pos ->
+            JText(
+                s.twinCuePos(posLabel(pos)),
+                Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surfaceVariant).padding(vertical = 6.dp),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.Center,
+            )
         }
         Column(Modifier.fillMaxWidth().weight(1.6f).verticalScroll(rememberScrollState()).padding(16.dp)) {
             AnswerField(
@@ -310,7 +307,7 @@ fun QuizPane(
                         ShakeReason.OtherReading -> s.shakeOtherReading(item.readingType)
                         ShakeReason.KanaInMeaning -> s.shakeKanaInMeaning
                         ShakeReason.LatinInReading -> s.shakeLatin
-                        ShakeReason.OtherWord -> item.twin?.let { s.shakeOtherWord(item.display, it.reading, it.meaning) }.orEmpty()
+                        ShakeReason.OtherWord -> s.shakeOtherWord(item.display)
                         ShakeReason.Empty -> s.shakeEmpty
                     },
                     color = colors.shake,
