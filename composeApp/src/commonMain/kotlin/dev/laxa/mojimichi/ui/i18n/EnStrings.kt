@@ -494,5 +494,6 @@ object EnStrings : Strings {
         "Meanings: course $course% · common words $common% · all words $all% · reviewed $reviewed%"
     override fun coverageMnemonics(written: Int, reviewed: Int) = "Mnemonics: $written% · reviewed $reviewed%"
     override val englishOnly = "English"
+    override val openSourceLibraries = "Open-source libraries"
     override val coverageSource = "Meanings: the dictionaries' own language"
 }

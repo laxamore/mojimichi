@@ -30,6 +30,7 @@ sealed interface Route
 @Serializable data class ListDetailRoute(val id: Long) : Route
 @Serializable data object BackupRoute : Route
 @Serializable data object AboutRoute : Route
+@Serializable data object LibrariesRoute : Route
 @Serializable data object StatsRoute : Route
 @Serializable data object LeechesRoute : Route
 

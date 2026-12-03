@@ -8,6 +8,7 @@ plugins {
     alias(libs.plugins.composeCompiler)
     alias(libs.plugins.kotlinSerialization)
     alias(libs.plugins.sqldelight)
+    alias(libs.plugins.aboutLibraries)
 }
 
 kotlin {
@@ -24,6 +25,7 @@ kotlin {
             languageSettings.optIn("kotlin.time.ExperimentalTime")
         }
         commonMain.dependencies {
+            implementation(libs.aboutlibraries.compose.m3)
             implementation(compose.runtime)
             implementation(compose.foundation)
             implementation(compose.material3)

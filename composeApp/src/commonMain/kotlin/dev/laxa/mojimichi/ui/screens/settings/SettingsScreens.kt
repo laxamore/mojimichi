@@ -348,7 +348,7 @@ class AboutViewModel(dict: DictionaryRepository) : ViewModel() {
 }
 
 @Composable
-fun AboutScreen(onBack: () -> Unit, vm: AboutViewModel = koinViewModel()) {
+fun AboutScreen(onBack: () -> Unit, onLibraries: () -> Unit, vm: AboutViewModel = koinViewModel()) {
     val s = LocalStrings.current
     val links = koinInject<Links>()
     val storage = koinInject<BackupStorage>()
@@ -384,6 +384,7 @@ fun AboutScreen(onBack: () -> Unit, vm: AboutViewModel = koinViewModel()) {
                 }
             }
             Text(s.licenseNote, style = MaterialTheme.typography.bodySmall)
+            Link(s.openSourceLibraries, onLibraries)
         }
     }
 }

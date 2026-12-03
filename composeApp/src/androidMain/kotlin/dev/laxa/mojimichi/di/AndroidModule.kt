@@ -3,6 +3,7 @@ package dev.laxa.mojimichi.di
 import app.cash.sqldelight.db.SqlDriver
 import app.cash.sqldelight.driver.android.AndroidSqliteDriver
 import dev.laxa.mojimichi.BuildConfig
+import dev.laxa.mojimichi.R
 import dev.laxa.mojimichi.core.model.Lang
 import dev.laxa.mojimichi.data.user.AppSettings
 import dev.laxa.mojimichi.data.user.UserDatabase
@@ -20,6 +21,7 @@ import dev.laxa.mojimichi.platform.DictionaryInstaller
 import dev.laxa.mojimichi.platform.DocumentPicker
 import dev.laxa.mojimichi.platform.Edition
 import dev.laxa.mojimichi.platform.HandwritingRecognizer
+import dev.laxa.mojimichi.platform.LibraryList
 import dev.laxa.mojimichi.platform.Links
 import dev.laxa.mojimichi.platform.MlKitHandwriting
 import dev.laxa.mojimichi.platform.Permissions
@@ -50,4 +52,9 @@ val androidModule = module {
     single<CameraTextCapture> { AndroidCameraCapture() }
     single { AppInfo(BuildConfig.VERSION_NAME, BuildConfig.ISSUES_REPO.ifBlank { null }) }
     single<Edition> { PlainEdition }
+    single {
+        LibraryList {
+            runCatching { androidContext().resources.openRawResource(R.raw.aboutlibraries).bufferedReader().use { it.readText() } }.getOrNull()
+        }
+    }
 }

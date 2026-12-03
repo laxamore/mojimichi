@@ -8,6 +8,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.toRoute
 import dev.laxa.mojimichi.core.model.ItemKey
 import dev.laxa.mojimichi.ui.navigation.AboutRoute
+import dev.laxa.mojimichi.ui.navigation.LibrariesRoute
 import dev.laxa.mojimichi.ui.navigation.BackupRoute
 import dev.laxa.mojimichi.ui.navigation.ComponentRoute
 import dev.laxa.mojimichi.ui.navigation.DictionaryRoute
@@ -36,6 +37,7 @@ import dev.laxa.mojimichi.ui.screens.home.HomeScreen
 import dev.laxa.mojimichi.ui.screens.lists.ListDetailScreen
 import dev.laxa.mojimichi.ui.screens.lists.ListsScreen
 import dev.laxa.mojimichi.ui.screens.settings.AboutScreen
+import dev.laxa.mojimichi.ui.screens.settings.LibrariesScreen
 import dev.laxa.mojimichi.ui.screens.settings.BackupScreen
 import dev.laxa.mojimichi.ui.screens.settings.SettingsScreen
 import dev.laxa.mojimichi.ui.screens.study.ExamScreen
@@ -134,7 +136,8 @@ fun AppNavHost(nav: NavHostController, modifier: Modifier = Modifier) {
             )
         }
         composable<BackupRoute> { BackupScreen(onBack = back) }
-        composable<AboutRoute> { AboutScreen(onBack = back) }
+        composable<AboutRoute> { AboutScreen(onBack = back, onLibraries = { nav.navigate(LibrariesRoute) }) }
+        composable<LibrariesRoute> { LibrariesScreen(onBack = back) }
         composable<StatsRoute> { StatsScreen(onBack = back, onOpen = open) }
         composable<LeechesRoute> { LeechesScreen(onBack = back, onOpen = open, onPractice = { nav.navigate(ReviewsRoute(practice = Practice.LEECHES)) }) }
     }

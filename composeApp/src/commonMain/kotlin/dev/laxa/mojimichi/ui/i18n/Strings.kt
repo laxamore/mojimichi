@@ -382,6 +382,7 @@ interface Strings {
     fun coverageMnemonics(written: Int, reviewed: Int): String
     val coverageSource: String
     val englishOnly: String
+    val openSourceLibraries: String
 }
 
 val LocalStrings = staticCompositionLocalOf<Strings> { EnStrings }

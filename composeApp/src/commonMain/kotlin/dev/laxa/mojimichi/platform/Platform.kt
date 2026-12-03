@@ -121,6 +121,11 @@ object PlainEdition : Edition {
     override fun SettingsExtras() = Unit
 }
 
+/** The open-source libraries in this build, as the JSON AboutLibraries generates at build time. */
+fun interface LibraryList {
+    fun json(): String?
+}
+
 /** Build facts the shared code needs. [issuesRepo] is the GitHub "owner/name" for reports, if any. */
 data class AppInfo(val version: String, val issuesRepo: String?)
 
