@@ -95,7 +95,8 @@ def word_items(db: sqlite3.Connection) -> list[dict]:
 
 def validate(item: dict, senses: list[list[str]]) -> list[str]:
     problems = []
-    if len(senses) != item["senses"]:
+    # Kanji senses are flattened into one meaning list, so only word senses must line up.
+    if item["kind"] == "word" and len(senses) != item["senses"]:
         problems.append(f"expected {item['senses']} senses, got {len(senses)}")
         return problems
     for i, glosses in enumerate(senses):
@@ -122,7 +123,7 @@ def _params(model: str, effort: str, message: str) -> dict:
 def _message(chunk: list[dict], feedback: dict[str, list[str]]) -> str:
     lines = [f"Translate these {len(chunk)} items:", ""]
     for it in chunk:
-        lines.append(f"- key {it['key']}: {it['brief']}")
+        lines.append(f"- key {it['id']}: {it['brief']}")
         if it["key"] in feedback:
             lines.append(f"  Previous attempt had problems, fix them: {'; '.join(feedback[it['key']])}")
     return "\n".join(lines)
@@ -138,6 +139,10 @@ def translate(db_path: Path, content_dir: Path, log_path: Path, what: str, model
     items = [it for it in (kanji_items(db) if what == "kanji" else word_items(db)) if it["key"] not in existing]
     if limit:
         items = items[:limit]
+    # Requests use numeric ids: the model can echo a kanji as its CJK compatibility twin.
+    for i, it in enumerate(items):
+        it["id"] = str(i)
+    by_id = {it["id"]: it["key"] for it in items}
     log.info("%s: %d item(s) to translate", what, len(items))
 
     usage = Usage()
@@ -166,7 +171,7 @@ def translate(db_path: Path, content_dir: Path, log_path: Path, what: str, model
                 continue
             usage.add(r.result.message.usage)
             try:
-                rows.update({row["key"]: row["senses"] for row in _parse_json_text(r.result.message)["items"]})
+                rows.update({by_id.get(row["key"].strip(), row["key"]): row["senses"] for row in _parse_json_text(r.result.message)["items"]})
             except (RuntimeError, json.JSONDecodeError, KeyError, StopIteration) as e:
                 log.warning("%s: %s", r.custom_id, e)
         for it in pending:
@@ -180,7 +185,7 @@ def translate(db_path: Path, content_dir: Path, log_path: Path, what: str, model
 
     for key, senses in accepted.items():
         if what == "kanji":
-            existing[key] = {"meanings": [g for s in senses for g in s][:8], "source_en": next(i["english"] for i in items if i["key"] == key), "verified": False}
+            existing[key] = {"meanings": list(dict.fromkeys(g for s in senses for g in s))[:8], "source_en": next(i["english"] for i in items if i["key"] == key), "verified": False}
         else:
             existing[key] = {"senses": {str(i): {"glosses": s, "source": "translated", "verified": False} for i, s in enumerate(senses)}}
     out_path.parent.mkdir(parents=True, exist_ok=True)
