@@ -89,7 +89,9 @@ fun FuriganaText(segments: List<FuriganaSegment>, fontSize: TextUnit = 40.sp, co
     Row(verticalAlignment = Alignment.Bottom) {
         segments.forEach { seg ->
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                JText(seg.reading ?: " ", fontSize = fontSize * 0.38f, color = color.copy(alpha = if (color == Color.Unspecified) 1f else 0.85f))
+                // Color.Unspecified.copy(alpha = …) is opaque black, invisible on the dark theme.
+                val readingColor = if (color == Color.Unspecified) MaterialTheme.colorScheme.onSurfaceVariant else color.copy(alpha = 0.85f)
+                JText(seg.reading ?: " ", fontSize = fontSize * 0.38f, color = readingColor)
                 JText(seg.text, fontSize = fontSize, color = color)
             }
         }

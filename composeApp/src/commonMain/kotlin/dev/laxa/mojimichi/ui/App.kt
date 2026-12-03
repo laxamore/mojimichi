@@ -2,6 +2,8 @@ package dev.laxa.mojimichi.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -148,7 +150,10 @@ private fun MainScaffold() {
             }
         },
     ) { padding ->
-        AppNavHost(nav, Modifier.padding(bottom = padding.calculateBottomPadding()))
+        // Consume what the navigation bar takes, so screens padding for the keyboard (which covers
+        // the bar) don't reserve the bar's height on top of it.
+        val bottom = PaddingValues(bottom = padding.calculateBottomPadding())
+        AppNavHost(nav, Modifier.padding(bottom).consumeWindowInsets(bottom))
     }
 }
 
