@@ -246,7 +246,11 @@ class BackupViewModel(
         refresh()
     }
 
-    fun setFolder(uri: String) = viewModelScope.launch { settings.update { it.copy(backupFolderUri = uri) } }
+    /** Remembers the folder and backs up into it right away, rather than at the next daily run. */
+    fun setFolder(uri: String, ok: String, failed: String) = viewModelScope.launch {
+        settings.update { it.copy(backupFolderUri = uri) }
+        message.value = if (backup.backupToFolder()) ok else failed
+    }
 
     fun backupToFolder(ok: String, failed: String) = viewModelScope.launch {
         message.value = if (backup.backupToFolder()) ok else failed
@@ -288,7 +292,7 @@ fun BackupScreen(onBack: () -> Unit, vm: BackupViewModel = koinViewModel()) {
 
             SectionTitle(s.lastFolderBackup)
             if (settings.backupFolderUri == null) Text(s.folderNotSet, style = MaterialTheme.typography.bodyMedium)
-            OutlinedButton(onClick = { picker.pickFolder { uri -> if (uri != null) vm.setFolder(uri) } }, modifier = Modifier.fillMaxWidth()) { Text(s.chooseFolder) }
+            OutlinedButton(onClick = { picker.pickFolder { uri -> if (uri != null) vm.setFolder(uri, s.folderBackupDone, s.folderBackupFailed) } }, modifier = Modifier.fillMaxWidth()) { Text(s.chooseFolder) }
             if (settings.backupFolderUri != null) {
                 OutlinedButton(onClick = { vm.backupToFolder(s.folderBackupDone, s.folderBackupFailed) }, modifier = Modifier.fillMaxWidth()) { Text(s.backupToFolderNow) }
             }

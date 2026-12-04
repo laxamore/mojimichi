@@ -103,8 +103,8 @@ object EnStrings : Strings {
     override val writingReviews = "Writing reviews"
     override val forecast24h = "Next 24 hours"
     override val forecastWeek = "Next 7 days"
-    override val backupWarning = "No recent backup"
-    override val backupWarningBody = "Nothing has been backed up for over a week. Export a backup or choose a backup folder."
+    override val backupWarning = "Backups only on this phone"
+    override val backupWarningBody = "Automatic backups are made every day, but only on this phone, and nothing has been saved off it for over a week. Choose a backup folder (for example one synced by Google Drive) or export a backup file, so your progress survives losing the phone."
     override fun leeches(n: Int) = count(n, "difficult item", "difficult items")
     override fun awaitingVerification(n: Int) = "$n skipped items still to verify"
     override val skipAhead = "Skip ahead"
