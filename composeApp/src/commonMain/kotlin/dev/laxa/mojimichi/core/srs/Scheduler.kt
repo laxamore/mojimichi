@@ -77,8 +77,14 @@ enum class Stage {
 }
 
 data class SchedulerConfig(
-    /** About 3.5 days from lesson to passing when every answer is right. */
-    val learningStepsMs: List<Long> = listOf(4 * HOUR_MS, 8 * HOUR_MS, DAY_MS, 2 * DAY_MS),
+    /**
+     * About 3.5 days from lesson to passing when every answer is right. 23 and 47 hours rather
+     * than whole days, so a review done at the same time each day is already due.
+     */
+    val learningStepsMs: List<Long> = listOf(4 * HOUR_MS, 8 * HOUR_MS, 23 * HOUR_MS, 47 * HOUR_MS),
+    /** The first levels go faster (about 1.5 days to pass) so a new learner gets going quickly. */
+    val fastLevels: Int = 2,
+    val fastLearningStepsMs: List<Long> = listOf(2 * HOUR_MS, 4 * HOUR_MS, 8 * HOUR_MS, 23 * HOUR_MS),
     val relearningStepsMs: List<Long> = listOf(8 * HOUR_MS),
     val leechLapses: Int = 6,
 )
@@ -102,7 +108,7 @@ class Scheduler(
             difficulty = fsrs.initialDifficulty(Grade.Good),
             learningStep = 0,
             lastReview = now,
-            due = now + config.learningStepsMs.first(),
+            due = now + learningSteps(card).first(),
             reps = 1,
             startedAt = card.startedAt ?: now,
         )
@@ -121,7 +127,7 @@ class Scheduler(
 
         val next = when (card.state) {
             CardState.Learning, CardState.Relearning -> {
-                val steps = if (card.state == CardState.Learning) config.learningStepsMs else config.relearningStepsMs
+                val steps = if (card.state == CardState.Learning) learningSteps(card) else config.relearningStepsMs
                 // Steps of a day or more are real recall, not same-day repetition.
                 val newS = if (elapsed >= 1.0) fsrs.recallStability(d, s, fsrs.retrievability(elapsed, s), grade) else fsrs.shortTermStability(s, grade)
                 if (grade == Grade.Again) {
@@ -177,6 +183,9 @@ class Scheduler(
     /** An item failed in an exam or verification: it goes to lessons like any new item. */
     fun failedProof(card: Card): Card =
         card.copy(state = CardState.Lesson, due = null, stability = null, difficulty = null, learningStep = 0)
+
+    private fun learningSteps(card: Card): List<Long> =
+        if ((card.level ?: Int.MAX_VALUE) <= config.fastLevels) config.fastLearningStepsMs else config.learningStepsMs
 
     private fun graduate(card: Card, now: Long): Card = schedule(card, now)
 

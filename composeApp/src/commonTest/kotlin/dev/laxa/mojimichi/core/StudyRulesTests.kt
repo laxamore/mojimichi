@@ -76,7 +76,7 @@ class FsrsTest {
 class SchedulerTest {
     private val scheduler = Scheduler()
     private val t0 = 1_700_000_000_000L
-    private fun lesson(key: String = "k:生") = Card(ItemKey(key), Skill.Recognition, 1, CardState.Lesson, unlockedAt = t0, cachedText = "生")
+    private fun lesson(key: String = "k:生", level: Int = 3) = Card(ItemKey(key), Skill.Recognition, level, CardState.Lesson, unlockedAt = t0, cachedText = "生")
 
     @Test fun lessonStartsLearningSteps() {
         val c = scheduler.completeLesson(lesson(), t0).card
@@ -90,24 +90,34 @@ class SchedulerTest {
         assertEquals(CardState.Learning, c.state)
         assertEquals(t0 + 12 * HOUR_MS, c.due)
         c = scheduler.answer(c, Grade.Good, t0 + 12 * HOUR_MS).card
-        assertEquals(t0 + 36 * HOUR_MS, c.due)
-        c = scheduler.answer(c, Grade.Good, t0 + 36 * HOUR_MS).card
-        assertEquals(t0 + 84 * HOUR_MS, c.due)
+        assertEquals(t0 + 35 * HOUR_MS, c.due)
+        c = scheduler.answer(c, Grade.Good, t0 + 35 * HOUR_MS).card
+        assertEquals(t0 + 82 * HOUR_MS, c.due)
         assertFalse(c.passed)
-        c = scheduler.answer(c, Grade.Good, t0 + 84 * HOUR_MS).card
+        c = scheduler.answer(c, Grade.Good, t0 + 82 * HOUR_MS).card
         assertEquals(CardState.Review, c.state)
         assertTrue(c.passed)
         assertEquals(Stage.Sprout, c.stage)
+    }
+
+    @Test fun firstLevelsPassFaster() {
+        var c = scheduler.completeLesson(lesson(level = 2), t0).card
+        assertEquals(t0 + 2 * HOUR_MS, c.due)
+        for (step in listOf(2, 6, 14, 37)) {
+            assertFalse(c.passed)
+            c = scheduler.answer(c, Grade.Good, t0 + step * HOUR_MS).card
+        }
+        assertTrue(c.passed)
     }
 
     @Test fun lateMistakeInLearningGoesBackOneStep() {
         var c = scheduler.completeLesson(lesson(), t0).card
         c = scheduler.answer(c, Grade.Good, t0 + 4 * HOUR_MS).card
         c = scheduler.answer(c, Grade.Good, t0 + 12 * HOUR_MS).card
-        c = scheduler.answer(c, Grade.Good, t0 + 36 * HOUR_MS).card
-        c = scheduler.answer(c, Grade.Again, t0 + 84 * HOUR_MS).card
+        c = scheduler.answer(c, Grade.Good, t0 + 35 * HOUR_MS).card
+        c = scheduler.answer(c, Grade.Again, t0 + 82 * HOUR_MS).card
         assertEquals(2, c.learningStep)
-        assertEquals(t0 + 84 * HOUR_MS + DAY_MS, c.due)
+        assertEquals(t0 + 82 * HOUR_MS + 23 * HOUR_MS, c.due)
     }
 
     @Test fun mistakeInLearningRestartsSteps() {

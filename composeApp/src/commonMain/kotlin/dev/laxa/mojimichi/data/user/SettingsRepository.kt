@@ -22,8 +22,10 @@ data class AppSettings(
     val meaningLang: Lang = Lang.English,
     val acceptEnglishWhileDraft: Boolean = true,
     val currentLevel: Int = 1,
-    val dailyNewLimit: Int = 15,
-    val seedLimit: Int = 100,
+    /** New kanji per day (components and words count half); [NO_LIMIT] by default. */
+    val dailyNewLimit: Int = AppSettings.NO_LIMIT,
+    /** Lessons pause while this many items are at Seed. */
+    val seedLimit: Int = 150,
     val desiredRetention: Double = 0.9,
     val lessonBatchSize: Int = 5,
     val reviewOrder: ReviewOrder = ReviewOrder.Random,
@@ -47,7 +49,11 @@ data class AppSettings(
     val lastExportAt: Long = 0,
     val lastFolderBackupAt: Long = 0,
     val vacationStartedAt: Long = 0,
-)
+) {
+    companion object {
+        const val NO_LIMIT = 9999
+    }
+}
 
 class SettingsRepository(
     private val db: UserDatabase,
@@ -89,9 +95,10 @@ class SettingsRepository(
                 meaningLang = m["meaning_lang"]?.let(Lang::of)?.takeIf { it.hasMeanings } ?: d.meaningLang,
                 acceptEnglishWhileDraft = bool("accept_english_while_draft", d.acceptEnglishWhileDraft),
                 currentLevel = int("current_level", d.currentLevel),
-                dailyNewLimit = int("daily_new_limit", d.dailyNewLimit),
-                // Stored under its name from before the stages were renamed, so saved settings still load.
-                seedLimit = int("apprentice_limit", d.seedLimit),
+                // Both limits moved to new keys when their defaults changed (15 -> no limit, 100 -> 150):
+                // a learner who kept an old default gets the new one, a chosen value is kept.
+                dailyNewLimit = m["new_per_day"]?.toIntOrNull() ?: m["daily_new_limit"]?.toIntOrNull()?.takeIf { it != 15 } ?: d.dailyNewLimit,
+                seedLimit = m["seed_limit"]?.toIntOrNull() ?: m["apprentice_limit"]?.toIntOrNull()?.takeIf { it != 100 } ?: d.seedLimit,
                 desiredRetention = m["desired_retention"]?.toDoubleOrNull() ?: d.desiredRetention,
                 lessonBatchSize = int("lesson_batch_size", d.lessonBatchSize),
                 reviewOrder = m["review_order"]?.let { v -> ReviewOrder.entries.firstOrNull { it.name == v } } ?: d.reviewOrder,
@@ -122,8 +129,8 @@ class SettingsRepository(
             "meaning_lang" to s.meaningLang.code,
             "accept_english_while_draft" to s.acceptEnglishWhileDraft.toString(),
             "current_level" to s.currentLevel.toString(),
-            "daily_new_limit" to s.dailyNewLimit.toString(),
-            "apprentice_limit" to s.seedLimit.toString(),
+            "new_per_day" to s.dailyNewLimit.toString(),
+            "seed_limit" to s.seedLimit.toString(),
             "desired_retention" to s.desiredRetention.toString(),
             "lesson_batch_size" to s.lessonBatchSize.toString(),
             "review_order" to s.reviewOrder.name,

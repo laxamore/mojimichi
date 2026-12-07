@@ -193,3 +193,22 @@ class ItemKeyTest {
         assertEquals("汁", ItemKey.component("汁").text)
     }
 }
+
+class SettingsMigrationTest {
+    private fun parse(m: Map<String, String>) = dev.laxa.mojimichi.data.user.SettingsRepository.parse(m)
+
+    @Test fun oldDefaultLimitsBecomeTheNewDefaults() {
+        val s = parse(mapOf("daily_new_limit" to "15", "apprentice_limit" to "100"))
+        assertEquals(dev.laxa.mojimichi.data.user.AppSettings.NO_LIMIT, s.dailyNewLimit)
+        assertEquals(150, s.seedLimit)
+    }
+
+    @Test fun chosenLimitsAreKept() {
+        val s = parse(mapOf("daily_new_limit" to "20", "apprentice_limit" to "75"))
+        assertEquals(20, s.dailyNewLimit)
+        assertEquals(75, s.seedLimit)
+        val again = parse(dev.laxa.mojimichi.data.user.SettingsRepository.serialize(s.copy(dailyNewLimit = 15, seedLimit = 100)))
+        assertEquals(15, again.dailyNewLimit)
+        assertEquals(100, again.seedLimit)
+    }
+}
