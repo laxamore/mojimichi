@@ -24191,6 +24191,11 @@
   "perempuan tua",
   "wanita itu"
  ],
+ "w:1005010": [
+  "bak sampah",
+  "kotak sampah",
+  "tempat buang sampah"
+ ],
  "w:1098580": [
   "halte",
   "perhentian"
@@ -24240,6 +24245,14 @@
   "patriotik",
   "cinta bangsa"
  ],
+ "w:1150750": [
+  "istri tersayang",
+  "istri yang dicintai",
+  "istri kesayangan",
+  "sayang istri",
+  "cinta istri",
+  "mencintai istri"
+ ],
  "w:1150860": [
   "kasih",
   "sayang",
@@ -24248,6 +24261,13 @@
   "rasa cinta",
   "rasa sayang",
   "perhatian"
+ ],
+ "w:1151230": [
+  "jahat",
+  "buruk",
+  "kebatilan",
+  "tokoh antagonis",
+  "antagonis"
  ],
  "w:1151260": [
   "tidak bagus",
@@ -24290,6 +24310,19 @@
   "kualitas jelek",
   "kelas dua",
   "tidak baik"
+ ],
+ "w:1152530": [
+  "mimpi jelek",
+  "mimpi seram",
+  "mimpi menakutkan",
+  "mimpi"
+ ],
+ "w:1153340": [
+  "desakan",
+  "tekanan politik",
+  "memaksa",
+  "pemaksaan",
+  "intimidasi"
  ],
  "w:1153670": [
   "tidak mahal",
@@ -24419,6 +24452,16 @@
   "sesudahnya",
   "sejak saat itu",
   "berikutnya"
+ ],
+ "w:1155110": [
+  "setelah",
+  "seterusnya",
+  "dan seterusnya",
+  "sejak itu",
+  "mulai",
+  "sejak saat itu",
+  "selanjutnya",
+  "ke depan"
  ],
  "w:1155120": [
   "setidaknya",
@@ -24576,6 +24619,67 @@
   "merupakan",
   "sengaja"
  ],
+ "w:1157510": [
+  "beda",
+  "lain",
+  "tidak sama",
+  "membedakan",
+  "bertentangan",
+  "tidak setuju"
+ ],
+ "w:1157580": [
+  "sanggahan",
+  "penolakan",
+  "tidak setuju",
+  "pendapat berbeda"
+ ],
+ "w:1157700": [
+  "lain",
+  "beda",
+  "berlainan",
+  "asing",
+  "tidak sejenis",
+  "lain dari yang lain",
+  "heterogenitas"
+ ],
+ "w:1157760": [
+  "aneh",
+  "ganjil",
+  "kelainan",
+  "anomali",
+  "ketidaknormalan",
+  "janggal",
+  "abnormalitas",
+  "tak normal",
+  "gangguan"
+ ],
+ "w:1157810": [
+  "lain dari yang lain",
+  "luar biasa",
+  "mencolok",
+  "menonjol",
+  "orisinal",
+  "berbeda",
+  "warna lain"
+ ],
+ "w:1158140": [
+  "pengecualian",
+  "jarang",
+  "langka",
+  "lain dari biasanya",
+  "tidak lazim",
+  "tak lazim",
+  "unik",
+  "khusus",
+  "belum pernah ada"
+ ],
+ "w:1158150": [
+  "perbedaan pendapat",
+  "bantahan",
+  "sanggahan",
+  "protes",
+  "pendapat lain"
+ ],
  "w:1158160": [
   "menggeser",
   "memindah",
@@ -24641,6 +24745,12 @@
   "salutan",
   "pelapis"
  ],
+ "w:1158760": [
+  "baju",
+  "pakaian panggung",
+  "pakaian adat",
+  "setelan"
+ ],
  "w:1158810": [
   "busana",
   "sandang"
@@ -24660,6 +24770,13 @@
   "disparitas",
   "ketidaksamaan"
  ],
+ "w:1158900": [
+  "tidak konstitusional",
+  "melanggar konstitusi",
+  "bertentangan dengan konstitusi",
+  "melanggar undang-undang dasar",
+  "inkonstitusionalitas"
+ ],
  "w:1158950": [
   "penyimpangan",
   "menyalahi",
@@ -24668,6 +24785,13 @@
   "pelanggaran hukum",
   "melanggar aturan",
   "pelanggaran norma"
+ ],
+ "w:1158960": [
+  "tidak legal",
+  "gelap",
+  "tak sah",
+  "pelanggaran hukum",
+  "liar"
  ],
  "w:1159710": [
   "kedokteran",
@@ -24705,6 +24829,14 @@
   "bahan obat",
   "obat medis",
   "perlengkapan kesehatan"
+ ],
+ "w:1160140": [
+  "medis",
+  "kesehatan",
+  "perawatan",
+  "pelayanan medis",
+  "pelayanan kesehatan",
+  "kedokteran"
  ],
  "w:1160330": [
   "perigi",
@@ -24782,6 +24914,14 @@
   "digit satuan",
   "nilai satuan"
  ],
+ "w:1161080": [
+  "satu penyebab",
+  "satu faktor",
+  "satu alasan",
+  "salah satu sebab",
+  "sebab",
+  "faktor"
+ ],
  "w:1161130": [
   "1 yen",
   "seluruh wilayah",
@@ -24809,6 +24949,12 @@
   "bagian kecil",
   "pojok pertama"
  ],
+ "w:1161550": [
+  "bagian dari",
+  "rangkaian",
+  "salah satu bagian",
+  "unsur"
+ ],
  "w:1161640": [
   "satu gumpalan",
   "satu bulatan",
@@ -24829,6 +24975,18 @@
   "sekali gerak",
   "sekali tindakan",
   "serentak"
+ ],
+ "w:1162500": [
+  "sebentar",
+  "sedetik",
+  "detik",
+  "momen",
+  "saat",
+  "sekejap mata",
+  "kepala batu",
+  "degil",
+  "keras hati",
+  "tegar"
  ],
  "w:1162680": [
   "satu buku",
@@ -24858,6 +25016,14 @@
   "7 hari",
   "satu minggu penuh",
   "seminggu penuh"
+ ],
+ "w:1163570": [
+  "tingkat pertama",
+  "pengadilan pertama",
+  "pengadilan negeri",
+  "persidangan pertama",
+  "tahap pertama",
+  "sidang tingkat pertama"
  ],
  "w:1163930": [
   "tiga sentimeter",
@@ -24893,6 +25059,25 @@
   "keseluruhan",
   "total"
  ],
+ "w:1164340": [
+  "makin",
+  "lebih",
+  "lebih-lebih",
+  "apalagi",
+  "terlebih lagi",
+  "semakin lagi",
+  "lebih baik lagi",
+  "sebaiknya saja",
+  "selapis",
+  "satu lapisan"
+ ],
+ "w:1164690": [
+  "lebih",
+  "makin",
+  "setingkat",
+  "selangkah",
+  "satu tahap"
+ ],
  "w:1165220": [
   "kelas pertama",
   "peringkat satu",
@@ -24926,6 +25111,55 @@
   "berlipat dua",
   "berlipat ganda"
  ],
+ "w:1165790": [
+  "pada umumnya",
+  "secara umum",
+  "orang awam",
+  "masyarakat umum",
+  "publik",
+  "lazim",
+  "orang biasa"
+ ],
+ "w:1165800": [
+  "biasanya",
+  "lazimnya",
+  "secara luas",
+  "luas",
+  "pada umumnya orang",
+  "lumrah",
+  "secara universal"
+ ],
+ "w:1165850": [
+  "orang awam",
+  "awam",
+  "rakyat biasa",
+  "warga sipil",
+  "orang umum",
+  "khalayak",
+  "publik",
+  "masyarakat",
+  "orang kebanyakan",
+  "sipil"
+ ],
+ "w:1165880": [
+  "pada umumnya",
+  "secara umum",
+  "standar",
+  "khas",
+  "tipikal",
+  "normal",
+  "wajar"
+ ],
+ "w:1165970": [
+  "nomor 1",
+  "paling baik",
+  "terbaik",
+  "juara"
+ ],
+ "w:1166110": [
+  "sebuah suara",
+  "suara"
+ ],
  "w:1166180": [
   "bagian",
   "porsi",
@@ -24957,6 +25191,15 @@
   "semakin",
   "terus",
   "cuma"
+ ],
+ "w:1166710": [
+  "lembar",
+  "satu",
+  "sehelai kertas",
+  "sekeping",
+  "satu keping",
+  "satu helai",
+  "satu buah"
  ],
  "w:1166750": [
   "batu monolit",
@@ -24993,6 +25236,18 @@
   "tanda terima kasih",
   "tanda pengenal",
   "cap"
+ ],
+ "w:1168190": [
+  "percetakan",
+  "cetakan",
+  "print",
+  "mencetakkan"
+ ],
+ "w:1168200": [
+  "alat cetak",
+  "mesin pencetak",
+  "printer",
+  "mesin percetakan"
  ],
  "w:1168390": [
   "gambaran",
@@ -25119,6 +25374,14 @@
   "arah ke kanan",
   "sisi sebelah kanan"
  ],
+ "w:1171210": [
+  "kanan",
+  "kubu kanan",
+  "kelompok kanan",
+  "konservatif",
+  "aliran kanan",
+  "kaum kanan"
+ ],
  "w:1171680": [
   "bulu halus",
   "bulu lembut",
@@ -25132,6 +25395,11 @@
   "pinion",
   "vane",
   "propeller blade"
+ ],
+ "w:1171770": [
+  "mantel jepang",
+  "jaket kimono",
+  "mantel kimono"
  ],
  "w:1171810": [
   "bulu unggas",
@@ -25163,6 +25431,13 @@
   "volume hujan",
   "curah air hujan",
   "tingkat curah hujan"
+ ],
+ "w:1172280": [
+  "lumpang",
+  "batu giling",
+  "penggilingan",
+  "lesung batu",
+  "gilingan"
  ],
  "w:1172610": [
   "hoki",
@@ -25285,12 +25560,24 @@
   "kegiatan usaha",
   "jualan"
  ],
+ "w:1173710": [
+  "pantul",
+  "terpantulkan",
+  "terproyeksi",
+  "kelihatan",
+  "muncul"
+ ],
  "w:1173720": [
   "gambar hidup",
   "film cerita",
   "film layar lebar",
   "film bioskop",
   "wayang gambar"
+ ],
+ "w:1173800": [
+  "rekaman video",
+  "tayangan",
+  "visual"
  ],
  "w:1173860": [
   "sejahtera",
@@ -25310,6 +25597,16 @@
   "mulia",
   "jaya"
  ],
+ "w:1173990": [
+  "makanan bergizi",
+  "zat gizi",
+  "zat makanan",
+  "asupan gizi",
+  "nutrien",
+  "bergizi",
+  "nutrisi makanan",
+  "sari makanan"
+ ],
  "w:1174070": [
   "kekal",
   "langgeng",
@@ -25324,6 +25621,32 @@
   "tinggal tetap",
   "tempat tinggal tetap",
   "domisili tetap"
+ ],
+ "w:1174190": [
+  "abadi",
+  "kekal",
+  "selamanya",
+  "langgeng",
+  "permanen",
+  "seumur hidup",
+  "keabadian selamanya"
+ ],
+ "w:1174230": [
+  "langgeng",
+  "abadi",
+  "berkelanjutan",
+  "kontinuitas",
+  "permanen",
+  "berlangsung lama",
+  "kekal"
+ ],
+ "w:1174260": [
+  "abadi",
+  "kekal",
+  "selama-lamanya",
+  "kekekalan",
+  "permanen",
+  "turun-temurun"
  ],
  "w:1174340": [
   "renang",
@@ -25352,6 +25675,10 @@
   "kesusastraan inggris",
   "teks berbahasa inggris",
   "tulisan berbahasa inggris"
+ ],
+ "w:1174760": [
+  "satelit alami",
+  "satelit buatan"
  ],
  "w:1174790": [
   "wc",
@@ -25391,6 +25718,13 @@
   "kereta kuda",
   "kuda kurir"
  ],
+ "w:1175240": [
+  "bento stasiun kereta",
+  "ekiben",
+  "bekal stasiun",
+  "nasi kotak stasiun",
+  "bento"
+ ],
  "w:1175570": [
   "bulatan",
   "bundaran",
@@ -25429,6 +25763,47 @@
   "alam",
   "ruang"
  ],
+ "w:1176380": [
+  "jumlah total",
+  "keseluruhan",
+  "kumulatif",
+  "akumulasi",
+  "berjangka",
+  "kredit pembelian"
+ ],
+ "w:1176430": [
+  "menunda",
+  "tunda",
+  "mengundurkan",
+  "diundur",
+  "ditunda",
+  "penangguhan",
+  "menangguhkan"
+ ],
+ "w:1176510": [
+  "perpanjang",
+  "memperpanjang waktu",
+  "diperpanjang",
+  "babak perpanjangan",
+  "overtime",
+  "tambahan waktu",
+  "pemanjangan waktu"
+ ],
+ "w:1176540": [
+  "memperpanjang hidup",
+  "perpanjang umur",
+  "perpanjangan umur",
+  "bertahan hidup",
+  "penunjang hidup"
+ ],
+ "w:1176660": [
+  "bantu",
+  "membantu",
+  "menolong",
+  "sokongan",
+  "santunan",
+  "menyokong"
+ ],
  "w:1176790": [
   "memainkan",
   "memainkan peran",
@@ -25449,6 +25824,13 @@
   "pementasan",
   "pertunjukan akting",
   "penampilan akting"
+ ],
+ "w:1176860": [
+  "pertunjukan",
+  "lakon",
+  "seni drama",
+  "seni teater",
+  "pementasan"
  ],
  "w:1176930": [
   "pelatihan",
@@ -25493,6 +25875,29 @@
   "budek",
   "miopi"
  ],
+ "w:1178240": [
+  "landai",
+  "pantai dangkal",
+  "beting",
+  "dangkal"
+ ],
+ "w:1178630": [
+  "khlorida"
+ ],
+ "w:1178680": [
+  "alkali",
+  "basa kimia"
+ ],
+ "w:1178750": [
+  "klor",
+  "cl",
+  "kaporit"
+ ],
+ "w:1178870": [
+  "salinitas air",
+  "keasinan",
+  "natrium"
+ ],
  "w:1179810": [
   "merespons",
   "membalas",
@@ -25503,6 +25908,28 @@
   "menghantam",
   "menekan",
   "memberatkan"
+ ],
+ "w:1179830": [
+  "tanggapi",
+  "jawab",
+  "merespons",
+  "merespon",
+  "menuruti",
+  "sesuai",
+  "menyesuaikan"
+ ],
+ "w:1179840": [
+  "membantu",
+  "bantu",
+  "mendukung",
+  "dukung",
+  "menolong",
+  "menyoraki",
+  "sorak",
+  "semangat",
+  "memberi semangat",
+  "menyemangatkan",
+  "sokongan"
  ],
  "w:1180000": [
   "respon",
@@ -25525,6 +25952,12 @@
   "datar",
   "pinggir"
  ],
+ "w:1180700": [
+  "goa",
+  "lubang",
+  "liang",
+  "lubang horizontal"
+ ],
  "w:1180900": [
   "melintas",
   "potongan melintang",
@@ -25532,6 +25965,17 @@
   "penampang",
   "potong melintang",
   "menjelajah"
+ ],
+ "w:1181130": [
+  "penggelapan uang",
+  "menggelapkan",
+  "menyelewengkan",
+  "korupsi"
+ ],
+ "w:1181190": [
+  "benua eropa",
+  "uni eropa",
+  "erop"
  ],
  "w:1181480": [
   "negara kerajaan",
@@ -25542,10 +25986,23 @@
   "negeri kerajaan",
   "negara monarki"
  ],
+ "w:1181490": [
+  "tahta",
+  "singgasana raja",
+  "kursi raja",
+  "puncak",
+  "posisi puncak",
+  "kejuaraan",
+  "gelar"
+ ],
  "w:1181500": [
   "putra raja",
   "anak raja",
   "kuil kumano"
+ ],
+ "w:1181570": [
+  "raja shogi",
+  "osho"
  ],
  "w:1181780": [
   "kuning",
@@ -25564,6 +26021,22 @@
   "hebat",
   "istimewa",
   "gemilang"
+ ],
+ "w:1181880": [
+  "zaman emas",
+  "masa emas",
+  "era keemasan",
+  "era emas",
+  "puncak kejayaan",
+  "masa kejayaan",
+  "zaman kejayaan"
+ ],
+ "w:1182500": [
+  "lautan lepas",
+  "tengah laut",
+  "lepas laut",
+  "perairan lepas",
+  "laut"
  ],
  "w:1182620": [
   "100 juta",
@@ -25675,6 +26148,14 @@
   "majelis legislatif rendah",
   "dewan legislatif rendah"
  ],
+ "w:1184940": [
+  "menurun",
+  "merosot",
+  "jatuh",
+  "anjlok",
+  "kemunduran",
+  "mundur"
+ ],
  "w:1185170": [],
  "w:1185940": [
   "daerah kota rendah",
@@ -25720,6 +26201,20 @@
   "menjadi fosil",
   "membentuk fosil",
   "menjadi batu"
+ ],
+ "w:1187300": [
+  "andaikata",
+  "seumpama",
+  "seandainya saja",
+  "sementara",
+  "sementara ini",
+  "untuk sementara waktu",
+  "kalau",
+  "jika",
+  "umpamanya",
+  "andai",
+  "anggap saja",
+  "misalkan"
  ],
  "w:1187570": [
   "keputusan sela",
@@ -25775,6 +26270,13 @@
   "tarif",
   "ongkos"
  ],
+ "w:1189600": [
+  "nilai-nilai",
+  "kegunaan",
+  "harga diri",
+  "berharga",
+  "faedah"
+ ],
  "w:1189610": [
   "nilai",
   "tata nilai",
@@ -25798,6 +26300,17 @@
   "produksi",
   "membuat",
   "perlakuan"
+ ],
+ "w:1190580": [
+  "menjadi anggota",
+  "masuk",
+  "ikut serta",
+  "berpartisipasi",
+  "partisipasi",
+  "keikutsertaan",
+  "berafiliasi",
+  "gabung",
+  "anggota"
  ],
  "w:1190710": [
   "diperbolehkan",
@@ -25828,6 +26341,7 @@
   "bakat",
   "harapan"
  ],
+ "w:1191320": [],
  "w:1191420": [
   "liburan panas",
   "libur panas",
@@ -25925,10 +26439,16 @@
   "nada",
   "kidung"
  ],
+ "w:1193260": [],
  "w:1193290": [
   "vokalis",
   "biduan",
   "biduanita"
+ ],
+ "w:1193520": [
+  "aliran sungai",
+  "kali",
+  "perairan sungai"
  ],
  "w:1193540": [
   "makhluk air",
@@ -26016,6 +26536,12 @@
   "pembonceng barang",
   "keranjang barang"
  ],
+ "w:1195430": [
+  "barang",
+  "barang-barang",
+  "koper",
+  "bawaan"
+ ],
  "w:1195710": [
   "mata pelajaran",
   "departemen",
@@ -26082,6 +26608,13 @@
   "kekayaan",
   "harta kekayaan"
  ],
+ "w:1195960": [
+  "lebih dari",
+  "kebanyakan",
+  "terlampau",
+  "kelewatan",
+  "sesudah"
+ ],
  "w:1196030": [
   "dahulu",
   "dulu",
@@ -26095,6 +26628,13 @@
   "kehidupan lampau",
   "kehidupan masa lalu",
   "kelahiran lampau"
+ ],
+ "w:1196060": [
+  "ekstrim",
+  "kasar",
+  "ekstremis",
+  "garis keras",
+  "fanatik"
  ],
  "w:1196120": [
   "kecerobohan",
@@ -26126,12 +26666,35 @@
   "gores",
   "tarikan garis"
  ],
+ "w:1197390": [
+  "foto",
+  "imej",
+  "image",
+  "lukisan"
+ ],
  "w:1197610": [
   "monitor",
   "tayangan",
   "gambar layar",
   "permukaan gambar",
   "bidang lukisan"
+ ],
+ "w:1198060": [
+  "merawat",
+  "rawat",
+  "mengasuh",
+  "asuh",
+  "keperawatan",
+  "perawat",
+  "pendampingan lansia",
+  "perawatan lansia"
+ ],
+ "w:1198110": [
+  "ikut campur",
+  "campur",
+  "mencampuri",
+  "turut campur",
+  "intervensi militer"
  ],
  "w:1198180": [
   "menemui",
@@ -26148,6 +26711,12 @@
   "peserta",
   "personel",
   "staf"
+ ],
+ "w:1198360": [
+  "musyawarah",
+  "kongres",
+  "dewan",
+  "persidangan"
  ],
  "w:1198380": [
   "ruang pertemuan",
@@ -26226,6 +26795,18 @@
   "dibubarkan",
   "bubarkan"
  ],
+ "w:1199030": [
+  "membatalkan",
+  "mencabut",
+  "membebaskan",
+  "menghapus",
+  "melepaskan",
+  "membuka",
+  "membuka kunci",
+  "batal",
+  "pemutusan kontrak",
+  "pelepasan"
+ ],
  "w:1199040": [
   "penghapusan",
   "pemecahan",
@@ -26296,6 +26877,17 @@
   "memulihkan",
   "restorasi"
  ],
+ "w:1199970": [
+  "segar",
+  "enak",
+  "sedap",
+  "ramah",
+  "senang hati",
+  "dengan senang hati",
+  "sejuk",
+  "mengenakkan",
+  "menyegarkan hati"
+ ],
  "w:1200020": [
   "prestasi",
   "pencapaian",
@@ -26318,6 +26910,16 @@
   "cuaca terang",
   "langit terang"
  ],
+ "w:1200120": [
+  "kenyamanan",
+  "nikmat",
+  "betah",
+  "asyik",
+  "lega",
+  "senang",
+  "lapang",
+  "nyaman sekali"
+ ],
  "w:1200750": [
   "merubah",
   "membetulkan",
@@ -26331,6 +26933,14 @@
   "pembaharuan",
   "perubahan"
  ],
+ "w:1200810": [
+  "revisi konstitusi",
+  "amandemen undang-undang dasar",
+  "perubahan undang-undang dasar",
+  "amandemen",
+  "mengamandemen konstitusi",
+  "mengubah konstitusi"
+ ],
  "w:1200840": [
   "pemeriksaan karcis",
   "gerbang karcis",
@@ -26341,6 +26951,15 @@
   "pintu masuk",
   "pemeriksaan tiket kereta"
  ],
+ "w:1200880": [
+  "merenovasi",
+  "perbaiki",
+  "pemugaran",
+  "memugar",
+  "rehabilitasi",
+  "peningkatan",
+  "pembenahan"
+ ],
  "w:1200930": [
   "perbaikan",
   "pembetulan",
@@ -26348,6 +26967,16 @@
   "penyempurnaan",
   "reformasi",
   "pengubahan"
+ ],
+ "w:1200960": [
+  "memperbaiki",
+  "meningkatkan",
+  "perbaiki",
+  "tingkatkan",
+  "pembenahan",
+  "membenahi",
+  "penyempurnaan",
+  "reformasi"
  ],
  "w:1201000": [
   "perubahan",
@@ -26442,6 +27071,13 @@
   "perairan laut",
   "kelautan"
  ],
+ "w:1201530": [
+  "pantai",
+  "pantai renang",
+  "tempat berenang di laut",
+  "pemandian laut",
+  "tempat mandi di laut"
+ ],
  "w:1201650": [
   "dasar samudra",
   "dasar samudera",
@@ -26512,6 +27148,12 @@
   "bentangkan",
   "gelar"
  ],
+ "w:1202680": [
+  "membuka pelabuhan",
+  "pembukaan bandar udara",
+  "peresmian pelabuhan",
+  "pelabuhan dibuka"
+ ],
  "w:1202760": [
   "awal",
   "memulai",
@@ -26537,6 +27179,13 @@
   "perluasan",
   "pengeksploitasian"
  ],
+ "w:1202910": [
+  "hitung suara",
+  "penghitungan surat suara",
+  "perhitungan suara",
+  "menghitung suara",
+  "rekapitulasi suara"
+ ],
  "w:1202950": [
   "pembukaan",
   "keterbukaan",
@@ -26560,6 +27209,23 @@
   "taraf",
   "jabatan"
  ],
+ "w:1203080": [
+  "lapisan masyarakat",
+  "kelas",
+  "tingkat",
+  "kelas sosial",
+  "jenjang",
+  "level",
+  "stratifikasi",
+  "lapis"
+ ],
+ "w:1203090": [
+  "anak tangga",
+  "tangga rumah",
+  "undak-undakan",
+  "undakan",
+  "jenjang"
+ ],
  "w:1203100": [
   "cangkang",
   "moluska",
@@ -26575,6 +27241,11 @@
   "orang luar",
   "luar kelompok",
   "di luar"
+ ],
+ "w:1203260": [
+  "selebihnya",
+  "di tempat lain",
+  "lain-lain"
  ],
  "w:1203270": [
   "menanggalkan",
@@ -26668,6 +27339,31 @@
   "cedera",
   "gangguan"
  ],
+ "w:1204350": [
+  "serangga pengganggu",
+  "serangga berbahaya",
+  "hama tanaman"
+ ],
+ "w:1204570": [
+  "jalan raya",
+  "jalanan",
+  "kota",
+  "wilayah",
+  "area",
+  "kompleks",
+  "pusat",
+  "permukiman"
+ ],
+ "w:1204640": [
+  "jalan",
+  "pinggir jalan",
+  "jalan raya",
+  "tepi jalan",
+  "di jalanan",
+  "ruang publik",
+  "pinggiran jalan",
+  "di jalan raya"
+ ],
  "w:1204860": [
   "tiap",
   "tiap-tiap",
@@ -26727,6 +27423,44 @@
   "berbagai wilayah",
   "setiap daerah"
  ],
+ "w:1205180": [
+  "menyebarkan",
+  "sebar",
+  "meluas",
+  "tersebar",
+  "penyebarluasan",
+  "menyebarluaskan",
+  "proliferasi",
+  "viral"
+ ],
+ "w:1205200": [
+  "memperluas",
+  "meluas",
+  "membesarkan",
+  "membesar",
+  "memperbesar",
+  "pembesaran gambar",
+  "zoom",
+  "perkembangan",
+  "menyebar"
+ ],
+ "w:1205220": [
+  "memperluas",
+  "perpanjangan",
+  "ekstensi",
+  "memperbesar",
+  "pelebaran",
+  "melebarkan",
+  "pengembangan",
+  "esc"
+ ],
+ "w:1205270": [
+  "tingkat",
+  "derajat",
+  "pangkat",
+  "level",
+  "kelas"
+ ],
  "w:1205340": [
   "selisih",
   "disparitas",
@@ -26735,6 +27469,25 @@
   "perbedaan kualitas",
   "ketidaksetaraan"
  ],
+ "w:1205510": [
+  "nuklir",
+  "biji buah",
+  "pusat inti",
+  "inti bumi",
+  "inti planet",
+  "cincin senyawa"
+ ],
+ "w:1205580": [
+  "tes nuklir",
+  "percobaan nuklir",
+  "uji nuklir",
+  "percobaan bom nuklir",
+  "eksperimen nuklir",
+  "uji coba senjata nuklir"
+ ],
+ "w:1205630": [
+  "bahan nuklir"
+ ],
  "w:1205680": [
   "senjata nuklir",
   "persenjataan atom",
@@ -26742,6 +27495,12 @@
   "pengembangan senjata nuklir",
   "militerisasi nuklir",
   "perlengkapan senjata nuklir"
+ ],
+ "w:1205700": [
+  "senjata atom",
+  "bom nuklir",
+  "nuklir",
+  "bom atom"
  ],
  "w:1205830": [
   "yakin",
@@ -26812,6 +27571,11 @@
  "w:1206190": [
   "sudut pandang",
   "perspektif"
+ ],
+ "w:1206300": [
+  "sidang menteri",
+  "rapat menteri",
+  "musyawarah kabinet"
  ],
  "w:1206470": [
   "pembaharuan",
@@ -26998,6 +27762,43 @@
   "ramai",
   "hidup"
  ],
+ "w:1208920": [
+  "andil",
+  "lembar saham",
+  "tunggul pohon",
+  "tonggak",
+  "perusahaan",
+  "pamor"
+ ],
+ "w:1208950": [
+  "saham",
+  "harga sekuritas",
+  "kurs saham"
+ ],
+ "w:1208960": [
+  "surat saham",
+  "sertifikat",
+  "lembar saham",
+  "saham"
+ ],
+ "w:1208970": [
+  "saham perusahaan",
+  "sekuritas",
+  "efek"
+ ],
+ "w:1208980": [
+  "perseroan",
+  "korporasi",
+  "perusahaan",
+  "perusahaan terbatas",
+  "perusahaan saham gabungan",
+  "kk"
+ ],
+ "w:1209010": [
+  "pemilik saham",
+  "pemegang sero",
+  "persero"
+ ],
  "w:1210360": [
   "sejuk",
   "tidak lucu",
@@ -27030,6 +27831,12 @@
   "suhu dingin",
   "cuaca dingin"
  ],
+ "w:1210570": [
+  "menerbitkan",
+  "terbit",
+  "publikasi",
+  "mempublikasikan"
+ ],
  "w:1211490": [
   "selesai",
   "tuntas",
@@ -27057,6 +27864,12 @@
   "penanggung jawab",
   "sekretaris"
  ],
+ "w:1212140": [
+  "jalan utama",
+  "jalan raya utama",
+  "jalan arteri",
+  "arteri"
+ ],
  "w:1212170": [
   "manajemen",
   "atasan",
@@ -27075,6 +27888,13 @@
   "emosi",
   "suasana hati",
   "perasaan hati"
+ ],
+ "w:1212260": [
+  "rasa",
+  "rasakan",
+  "terasa",
+  "merasai",
+  "tersentuh hati"
  ],
  "w:1212330": [
   "rasa",
@@ -27105,6 +27925,24 @@
   "reaction",
   "opinion",
   "view"
+ ],
+ "w:1212780": [
+  "sirkulasi udara",
+  "pergantian udara",
+  "angin-angin",
+  "mengganti udara",
+  "ventilasi udara"
+ ],
+ "w:1212820": [
+  "menukar",
+  "mengonversi",
+  "mengkonversi",
+  "pengubahan",
+  "kurs",
+  "penghitungan ulang",
+  "menghitung ulang",
+  "dikonversi",
+  "konversikan"
  ],
  "w:1213150": [
   "kata pinjaman tiongkok",
@@ -27147,6 +27985,26 @@
   "kamus karakter kanji",
   "kamus aksara kanji"
  ],
+ "w:1213280": [
+  "lingkungan hidup",
+  "situasi",
+  "kondisi",
+  "suasana",
+  "lingkup",
+  "sekeliling"
+ ],
+ "w:1213310": [
+  "badan lingkungan",
+  "lembaga lingkungan hidup",
+  "badan lingkungan jepang"
+ ],
+ "w:1213380": [
+  "cincin",
+  "bentuk cincin",
+  "berbentuk lingkaran",
+  "lingkar",
+  "bundar"
+ ],
  "w:1213400": [
   "wangi",
   "sedap",
@@ -27171,10 +28029,24 @@
   "cari perhatian",
   "ketergantungan pada orang lain"
  ],
+ "w:1213440": [
+  "manja",
+  "manja-manja",
+  "bersikap manja",
+  "kolokan",
+  "menerima kebaikan",
+  "mengandalkan",
+  "bergantung",
+  "memanfaatkan kebaikan"
+ ],
  "w:1213470": [
   "manjakan",
   "memanja",
   "menuruti"
+ ],
+ "w:1213590": [
+  "zat pemanis",
+  "pemanis buatan"
  ],
  "w:1213610": [
   "mengurung",
@@ -27184,6 +28056,14 @@
   "pengekangan",
   "isolasi",
   "pengisolasian"
+ ],
+ "w:1213650": [
+  "pengawas",
+  "dewan komisaris",
+  "inspektur",
+  "pemeriksa keuangan",
+  "auditor internal",
+  "pengaudit"
  ],
  "w:1213660": [
   "supervisi",
@@ -27195,6 +28075,19 @@
   "mengawasi",
   "menginspeksi",
   "penilik"
+ ],
+ "w:1213680": [
+  "mengawasi",
+  "memantau",
+  "menjaga",
+  "mengamati",
+  "pantau",
+  "awasi",
+  "pengintaian",
+  "supervisi",
+  "pengamatan",
+  "surveilans",
+  "monitor"
  ],
  "w:1214190": [
   "yurisdiksi",
@@ -27256,6 +28149,17 @@
   "pesiar",
   "tur"
  ],
+ "w:1214980": [
+  "mengamati",
+  "mengobservasi",
+  "mengukur",
+  "survei",
+  "survey",
+  "meramalkan",
+  "ramalan",
+  "pengamatan ilmiah",
+  "prakiraan"
+ ],
  "w:1215000": [
   "cara pandang",
   "sudut pandangan",
@@ -27288,6 +28192,26 @@
   "durasi",
   "spasi"
  ],
+ "w:1215320": [
+  "salah",
+  "keliru",
+  "khilaf",
+  "kekhilafan",
+  "silap"
+ ],
+ "w:1215770": [
+  "pos",
+  "pos penjagaan",
+  "rintangan",
+  "batas",
+  "palang"
+ ],
+ "w:1215810": [
+  "keterkaitan",
+  "perhubungan",
+  "berhubungan",
+  "terkait"
+ ],
  "w:1215850": [
   "pihak yang berkepentingan",
   "orang berkepentingan",
@@ -27297,6 +28221,11 @@
   "pihak yang terlibat",
   "petugas",
   "karyawan"
+ ],
+ "w:1215870": [
+  "ketertarikan",
+  "peduli",
+  "tertarik"
  ],
  "w:1215910": [
   "daerah kansai",
@@ -27310,6 +28239,32 @@
   "bea masuk",
   "pajak impor",
   "duti"
+ ],
+ "w:1216050": [
+  "terlibat",
+  "berpartisipasi",
+  "ikut serta",
+  "campur tangan",
+  "ikut campur",
+  "peran serta"
+ ],
+ "w:1216060": [
+  "keterkaitan",
+  "terkait",
+  "berkaitan",
+  "berhubungan",
+  "relasi",
+  "korelasi",
+  "sangkut paut"
+ ],
+ "w:1216170": [
+  "korea",
+  "korsel"
+ ],
+ "w:1216180": [
+  "korea",
+  "bahasa korea selatan",
+  "bahasa hangul"
  ],
  "w:1216240": [
   "kepala museum",
@@ -27347,6 +28302,64 @@
   "objek uji",
   "pelacur berbusana biksuni"
  ],
+ "w:1216820": [
+  "rendam",
+  "basahi",
+  "susui",
+  "masukkan",
+  "menyerapkan",
+  "meresapkan",
+  "membuat mengulum",
+  "mengandungkan"
+ ],
+ "w:1216850": [
+  "makna",
+  "maksud tersirat",
+  "tersirat",
+  "kesan",
+  "isyarat",
+  "sindiran",
+  "termasuk",
+  "pencakupan",
+  "arti tersirat",
+  "suasana"
+ ],
+ "w:1216880": [
+  "kandung",
+  "cakup",
+  "muat",
+  "berisi",
+  "mengulum di mulut",
+  "kulum",
+  "menyimpan dalam hati",
+  "tersirat",
+  "melibatkan",
+  "meliputi"
+ ],
+ "w:1216890": [
+  "masukkan",
+  "ikutsertakan",
+  "menyertakan",
+  "sertakan",
+  "mencakup",
+  "memasukkan dalam",
+  "mengikutkan",
+  "termasuk dalam"
+ ],
+ "w:1217000": [
+  "berisi",
+  "mengandung zat",
+  "kandung",
+  "memuat"
+ ],
+ "w:1217040": [
+  "tepian",
+  "pesisir",
+  "tepi pantai",
+  "pinggir",
+  "bantaran",
+  "pinggiran"
+ ],
  "w:1217270": [
   "batu karang",
   "cadas",
@@ -27380,6 +28393,14 @@
   "batu padat",
   "kumpulan batu"
  ],
+ "w:1217730": [
+  "paras",
+  "air muka",
+  "mimik",
+  "ekspresi wajah",
+  "rupa wajah",
+  "tampang"
+ ],
  "w:1217840": [
   "susunan",
   "daftar pemain",
@@ -27400,6 +28421,81 @@
   "sembahyang",
   "surat lamaran",
   "permohonan tertulis"
+ ],
+ "w:1218130": [
+  "intrik",
+  "konspirasi",
+  "persekongkolan",
+  "akal busuk",
+  "muslihat",
+  "akal-akalan",
+  "rencana licik",
+  "rencana",
+  "skema",
+  "tipu muslihat"
+ ],
+ "w:1218150": [
+  "merencanakan",
+  "rencanakan",
+  "perancangan",
+  "merancang",
+  "rancangan",
+  "program",
+  "proyeksi"
+ ],
+ "w:1218190": [
+  "kongsi",
+  "firma",
+  "badan usaha",
+  "korporat"
+ ],
+ "w:1218360": [
+  "bahaya",
+  "rawan bahaya",
+  "riskan",
+  "kritis",
+  "nyaris",
+  "gawat",
+  "tidak aman",
+  "goyah",
+  "diragukan",
+  "terancam"
+ ],
+ "w:1218370": [
+  "nyaris saja",
+  "untung saja",
+  "hampir-hampir"
+ ],
+ "w:1218410": [
+  "khawatir",
+  "cemas",
+  "ragu",
+  "ragu-ragu",
+  "takut",
+  "menakutkan",
+  "mencemaskan",
+  "menyangsikan",
+  "sangsi"
+ ],
+ "w:1218450": [
+  "krisis ekonomi",
+  "kegentingan",
+  "bahaya",
+  "genting",
+  "situasi kritis",
+  "keadaan darurat",
+  "kritis",
+  "saat genting"
+ ],
+ "w:1218560": [
+  "berbahaya sekali",
+  "resiko",
+  "riskan",
+  "beresiko",
+  "berisiko",
+  "tidak aman",
+  "hazard",
+  "awas"
  ],
  "w:1218760": [
   "bahagia",
@@ -27497,6 +28593,20 @@
   "membuat alasan",
   "memasukkan"
  ],
+ "w:1219680": [
+  "dekat",
+  "datang",
+  "berdekatan",
+  "menghampiri"
+ ],
+ "w:1219700": [
+  "berlabuh",
+  "mampir di pelabuhan",
+  "persinggahan",
+  "transit",
+  "berhenti di pelabuhan",
+  "bersandar di pelabuhan"
+ ],
  "w:1219850": [
   "hasrat",
   "keinginan",
@@ -27549,6 +28659,17 @@
   "saat",
   "waktu",
   "kans"
+ ],
+ "w:1220810": [
+  "mesin-mesin",
+  "permesinan",
+  "mekanik",
+  "peralatan",
+  "perangkat"
+ ],
+ "w:1220820": [
+  "memekanisasi",
+  "otomatisasi"
  ],
  "w:1220870": [
   "institusi",
@@ -27678,6 +28799,12 @@
   "pembawaan",
   "perangai"
  ],
+ "w:1222300": [
+  "badan meteorologi",
+  "bmkg jepang",
+  "badan cuaca",
+  "lembaga meteorologi"
+ ],
  "w:1222640": [
   "rasa",
   "firasat",
@@ -27717,6 +28844,14 @@
   "pengekangan",
   "pengawasan",
   "pengontrolan"
+ ],
+ "w:1223021": [
+  "regulasi",
+  "ketentuan",
+  "kaidah",
+  "tata tertib",
+  "aturan main",
+  "hukum"
  ],
  "w:1223060": [
   "penetapan",
@@ -27829,6 +28964,18 @@
  "w:1223680": [
   "muncul"
  ],
+ "w:1223840": [
+  "menuntut",
+  "mendakwa",
+  "tuntutan",
+  "gugatan",
+  "dakwa",
+  "tuntut",
+  "dituntut",
+  "didakwa",
+  "penuntutan hukum",
+  "pendakwaan"
+ ],
  "w:1223850": [
   "menyusun",
   "merancang",
@@ -27907,6 +29054,30 @@
   "tanda tanya",
   "curiga"
  ],
+ "w:1225800": [
+  "kakak ipar",
+  "ipar perempuan",
+  "saudara ipar perempuan",
+  "kakak tiri",
+  "kakak angkat"
+ ],
+ "w:1225860": [
+  "mertua",
+  "bapak mertua",
+  "bapak angkat",
+  "bapak tiri",
+  "papa tiri",
+  "ayah asuh"
+ ],
+ "w:1225890": [
+  "ipar perempuan"
+ ],
+ "w:1225900": [
+  "tanggungjawab",
+  "keharusan",
+  "wajib",
+  "beban"
+ ],
  "w:1226020": [
   "legislator",
   "wakil rakyat",
@@ -27961,6 +29132,15 @@
   "pembahasan",
   "perundingan"
  ],
+ "w:1226630": [
+  "pembeli",
+  "konsumen",
+  "hadirin",
+  "kustomer",
+  "wisatawan",
+  "turis",
+  "langganan"
+ ],
  "w:1226760": [
   "kursi tamu",
   "tempat duduk penonton",
@@ -27978,6 +29158,51 @@
   "fungsi kebalikan",
   "kebalikan fungsi",
   "invers fungsi"
+ ],
+ "w:1226990": [
+  "melawan arus",
+  "membantah",
+  "menolak",
+  "durhaka",
+  "memberontak",
+  "lawan",
+  "menantang",
+  "tidak patuh"
+ ],
+ "w:1227170": [
+  "pembalikan",
+  "berbalik",
+  "membalikkan",
+  "membalik",
+  "balik",
+  "terbalik",
+  "berbalik arah",
+  "membalikkan keadaan",
+  "putar balik",
+  "perubahan mendadak"
+ ],
+ "w:1227190": [
+  "angin dari depan",
+  "angin melawan",
+  "angin buruk",
+  "kesulitan",
+  "situasi sulit"
+ ],
+ "w:1227340": [
+  "lama sekali",
+  "lama tidak",
+  "sudah lama sekali",
+  "sudah lama tidak",
+  "lama tak"
+ ],
+ "w:1227370": [
+  "lama tak jumpa",
+  "lama tidak jumpa",
+  "lama tak bertemu",
+  "sudah lama",
+  "setelah sekian lama",
+  "sudah lama tidak bertemu",
+  "lama tak berjumpa"
  ],
  "w:1227500": [
   "cuti",
@@ -28035,6 +29260,11 @@
   "istana kerajaan",
   "lingkungan istana"
  ],
+ "w:1228480": [
+  "badan rumah tangga istana",
+  "rumah tangga kekaisaran",
+  "badan kekaisaran"
+ ],
  "w:1228490": [
   "busur panah",
   "olahraga panah",
@@ -28078,6 +29308,15 @@
   "menggesa",
   "memburu-buru"
  ],
+ "w:1228680": [
+  "tajam",
+  "pesat",
+  "secara mendadak",
+  "secara drastis",
+  "mendadak sekali",
+  "radikal",
+  "mencolok"
+ ],
  "w:1228870": [
   "kenaikan pesat",
   "kenaikan tajam",
@@ -28120,6 +29359,15 @@
   "membebaskan dari penderitaan",
   "menyelamatkan dari penderitaan"
  ],
+ "w:1229070": [
+  "bantuan",
+  "menyelamatkan",
+  "selamatkan",
+  "pertolongan darurat",
+  "menolong",
+  "penyelamat",
+  "bantuan bencana"
+ ],
  "w:1229080": [
   "bantuan darurat",
   "pertolongan darurat",
@@ -28128,6 +29376,12 @@
   "p3k",
   "pertolongan gawat darurat",
   "kegawatan"
+ ],
+ "w:1229110": [
+  "p3k",
+  "kotak obat",
+  "kit pertolongan pertama",
+  "kotak pertolongan"
  ],
  "w:1229150": [
   "menolong",
@@ -28184,6 +29438,35 @@
   "penerimaan karyawan",
   "rekrut"
  ],
+ "w:1229645": [
+  "bikin menangis",
+  "menyedihkan hati",
+  "mengharu",
+  "menangiskan"
+ ],
+ "w:1229650": [
+  "menangis",
+  "tangis",
+  "isak tangis",
+  "ratapan tangis"
+ ],
+ "w:1229730": [
+  "suara tangisan",
+  "tangis",
+  "isakan",
+  "rengek",
+  "ratapan",
+  "jeritan tangis"
+ ],
+ "w:1229840": [
+  "nangis",
+  "terisak-isak",
+  "mencucurkan air mata",
+  "meratap",
+  "menitikkan air mata",
+  "tersedu-sedu",
+  "sedih"
+ ],
  "w:1229880": [
   "bola lampu",
   "sfer",
@@ -28221,6 +29504,18 @@
   "pelayanan makan siang",
   "penyediaan makan",
   "jatah makan"
+ ],
+ "w:1230300": [
+  "penyediaan air panas",
+  "suplai air panas",
+  "air panas"
+ ],
+ "w:1230350": [
+  "honor",
+  "bayaran",
+  "penghasilan",
+  "pendapatan",
+  "imbalan"
  ],
  "w:1230360": [
   "bayaran",
@@ -28303,6 +29598,16 @@
   "tempat makan minum",
   "tempat minum"
  ],
+ "w:1231810": [
+  "tinggal",
+  "bermukim",
+  "menetap",
+  "hunian",
+  "pemukiman",
+  "domisili",
+  "berdomisili",
+  "menghuni"
+ ],
  "w:1232870": [
   "memberi izin",
   "memperbolehkan",
@@ -28316,6 +29621,51 @@
   "mempercayai",
   "percaya",
   "memberi kesempatan"
+ ],
+ "w:1232880": [
+  "ijin",
+  "mengizinkan",
+  "mengijinkan",
+  "perizinan",
+  "perijinan",
+  "memperbolehkan",
+  "membolehkan",
+  "persetujuan resmi",
+  "menyetujui",
+  "restu"
+ ],
+ "w:1232910": [
+  "toleran",
+  "mentoleransi",
+  "menoleransi",
+  "mengizinkan",
+  "ijin",
+  "menerima",
+  "memaklumi",
+  "maklum",
+  "batas toleransi",
+  "membolehkan"
+ ],
+ "w:1232990": [
+  "penangkapan ikan",
+  "usaha perikanan"
+ ],
+ "w:1233010": [
+  "penangkap ikan",
+  "pemancing",
+  "pengail"
+ ],
+ "w:1233050": [
+  "kapal penangkap ikan",
+  "kapal ikan"
+ ],
+ "w:1233120": [
+  "seafood",
+  "ikan",
+  "kerang",
+  "boga bahari",
+  "ikan dan kerang-kerangan",
+  "hidangan laut"
  ],
  "w:1233220": [
   "ikan-ikan"
@@ -28360,6 +29710,13 @@
   "afidavit",
   "pernyataan saksi",
   "keterangan saksi"
+ ],
+ "w:1233890": [
+  "pengadaan",
+  "suplai",
+  "bantuan",
+  "memberikan",
+  "menyediakan"
  ],
  "w:1234050": [
   "berkompetisi",
@@ -28443,6 +29800,16 @@
   "negosiasi",
   "permusyawaratan",
   "dialog"
+ ],
+ "w:1235650": [
+  "mendukung",
+  "dukung",
+  "mensponsori",
+  "sponsorship",
+  "kerjasama",
+  "sokongan",
+  "menyetujui",
+  "bantuan"
  ],
  "w:1235700": [
   "kerjasama",
@@ -28622,6 +29989,53 @@
   "pengikut",
   "jemaat"
  ],
+ "w:1237370": [
+  "kultur",
+  "pengetahuan umum",
+  "kehalusan",
+  "keterpelajaran",
+  "terpelajar",
+  "berpendidikan",
+  "pengetahuan",
+  "pembinaan diri",
+  "kebudayaan",
+  "sopan santun"
+ ],
+ "w:1237410": [
+  "titian",
+  "jembatan penyeberangan"
+ ],
+ "w:1237440": [
+  "perantaraan",
+  "menjembatani",
+  "mediator",
+  "penghubung",
+  "menengahi",
+  "pengantara",
+  "membangun jembatan"
+ ],
+ "w:1238260": [
+  "pentas",
+  "pertunjukan hiburan",
+  "tontonan",
+  "pameran",
+  "acara",
+  "show",
+  "bisnis hiburan",
+  "dunia hiburan",
+  "menyelenggarakan pertunjukan",
+  "promosi pertunjukan"
+ ],
+ "w:1238410": [
+  "tertarik",
+  "minat pada",
+  "kepedulian",
+  "keingintahuan",
+  "rasa tertarik",
+  "perhatian",
+  "hobi",
+  "ketertarikan pada"
+ ],
  "w:1239380": [
   "dunia bisnis",
   "kalangan usaha",
@@ -28648,6 +30062,15 @@
   "bidang industri",
   "sektor usaha",
   "kategori industri"
+ ],
+ "w:1239460": [
+  "pencapaian",
+  "capaian",
+  "hasil kerja",
+  "kinerja perusahaan",
+  "jasa",
+  "karya",
+  "hasil usaha"
  ],
  "w:1239540": [
   "bisnis",
@@ -28747,6 +30170,14 @@
   "ragu",
   "samar-samar"
  ],
+ "w:1240810": [
+  "kerja",
+  "jabatan",
+  "layanan",
+  "dinas kerja",
+  "tanggung jawab",
+  "ibadah"
+ ],
  "w:1240820": [
   "berikhtiar",
   "berjuang",
@@ -28756,12 +30187,62 @@
   "mendedikasikan diri",
   "mengabdi"
  ],
+ "w:1241060": [
+  "kerajinan",
+  "ketekunan",
+  "pekerja keras",
+  "giat bekerja",
+  "tekun bekerja",
+  "rajin bekerja",
+  "kegigihan",
+  "gigih"
+ ],
+ "w:1241070": [
+  "kerja",
+  "pekerjaan",
+  "berdinas",
+  "bertugas",
+  "layanan",
+  "jam kerja",
+  "menjabat"
+ ],
+ "w:1241160": [
+  "bekerja",
+  "kerja keras",
+  "buruh",
+  "pekerja",
+  "perburuhan",
+  "pengabdian kerja",
+  "jerih",
+  "usaha"
+ ],
+ "w:1241250": [
+  "sama rata",
+  "rata",
+  "merata",
+  "homogen",
+  "sama",
+  "seragam harga",
+  "satu harga",
+  "uniform"
+ ],
  "w:1241310": [
   "setara",
   "seimbang",
   "rata",
   "sama",
   "sepadan"
+ ],
+ "w:1241470": [
+  "mengharamkan",
+  "tahan"
+ ],
+ "w:1241550": [
+  "dilarang",
+  "larang",
+  "terlarang",
+  "tidak boleh",
+  "jangan"
  ],
  "w:1241670": [
   "larangan ekspor impor",
@@ -28849,7 +30330,16 @@
   "tarif bunga",
   "bunga modal"
  ],
+ "w:1243440": [
+  "galaksi bima sakti"
+ ],
  "w:1243490": [],
+ "w:1243530": [
+  "distrik ginza",
+  "pusat perbelanjaan",
+  "kawasan belanja",
+  "pusat keramaian"
+ ],
  "w:1243600": [
   "sembilan buah",
   "usia sembilan tahun",
@@ -28965,6 +30455,19 @@
   "kesulitan",
   "kekecewaan",
   "gugatan"
+ ],
+ "w:1244560": [
+  "nyeri",
+  "kesakitan",
+  "sengsara",
+  "kesengsaraan",
+  "derita",
+  "siksa",
+  "kepedihan",
+  "kesusahan",
+  "beban",
+  "tekanan",
+  "menyiksa"
  ],
  "w:1244680": [
   "susah",
@@ -29091,6 +30594,28 @@
   "maharaja",
   "pemimpin"
  ],
+ "w:1247410": [
+  "arahan atasan",
+  "amanat",
+  "petunjuk",
+  "pidato arahan",
+  "nasihat",
+  "perintah",
+  "briefing"
+ ],
+ "w:1247450": [
+  "kunyomi",
+  "cara baca kun",
+  "cara baca jepang",
+  "bacaan jepang"
+ ],
+ "w:1247470": [
+  "melatih",
+  "berlatih",
+  "latih",
+  "pelatihan militer",
+  "gladi"
+ ],
  "w:1247490": [
   "kumpulan",
   "rombongan",
@@ -29099,6 +30624,22 @@
   "kumpulan orang",
   "gugus"
  ],
+ "w:1247510": [
+  "kawanan hewan",
+  "rombongan",
+  "gerombolan",
+  "sekawanan",
+  "segerombolan",
+  "kumpulan",
+  "gugus",
+  "regu"
+ ],
+ "w:1247570": [
+  "kelompok orang",
+  "sekelompok",
+  "kumpulan orang",
+  "grup"
+ ],
  "w:1247660": [
   "militer",
   "angkatan perang",
@@ -29106,6 +30647,13 @@
   "balatentara",
   "kelompok",
   "regu"
+ ],
+ "w:1247740": [
+  "perluasan persenjataan",
+  "perlombaan senjata",
+  "pembangunan militer",
+  "penambahan senjata",
+  "ekspansi militer"
  ],
  "w:1248080": [
   "militer",
@@ -29118,6 +30666,14 @@
   "militer",
   "anggota tentara",
   "personel tentara"
+ ],
+ "w:1248710": [
+  "tentara",
+  "angkatan perang",
+  "ketentaraan",
+  "bala tentara",
+  "laskar",
+  "angkatan darat"
  ],
  "w:1249370": [
   "kepala sub bagian",
@@ -29171,6 +30727,15 @@
   "wujud",
   "rupa"
  ],
+ "w:1250220": [
+  "wujud",
+  "figur",
+  "tampang",
+  "raut",
+  "penampakan",
+  "format",
+  "postur"
+ ],
  "w:1250310": [
   "wujud",
   "rupa",
@@ -29188,6 +30753,12 @@
   "operasi plastik",
   "bedah plastik",
   "perbaikan"
+ ],
+ "w:1250390": [
+  "format",
+  "pola",
+  "jenis",
+  "struktur"
  ],
  "w:1250820": [
   "panorama",
@@ -29221,6 +30792,31 @@
   "cinderamata",
   "bingkisan"
  ],
+ "w:1251000": [
+  "silsilah",
+  "keturunan",
+  "golongan",
+  "rumpun",
+  "sistem kelompok"
+ ],
+ "w:1251030": [
+  "keturunan darah",
+  "asal-usul",
+  "trah",
+  "aliran pemikiran",
+  "kelompok bahasa",
+  "rumpun bahasa",
+  "jaringan",
+  "kekerabatan",
+  "turunan",
+  "garis"
+ ],
+ "w:1251080": [
+  "serial",
+  "terafiliasi",
+  "grup perusahaan",
+  "jaringan"
+ ],
  "w:1251130": [
   "pengurusan",
   "tata kelola",
@@ -29248,6 +30844,9 @@
   "proses",
   "persinggahan",
   "singgah"
+ ],
+ "w:1251260": [
+  "badan perencanaan ekonomi jepang"
  ],
  "w:1251270": [
   "mengalami",
@@ -29336,6 +30935,11 @@
   "dugaan",
   "hitung-hitungan"
  ],
+ "w:1252230": [
+  "menakar",
+  "takar",
+  "pengukur"
+ ],
  "w:1252390": [
   "anggota polisi",
   "petugas kepolisian",
@@ -29345,6 +30949,24 @@
   "penegak aturan",
   "orang ikut campur",
   "tukang campur"
+ ],
+ "w:1252410": [
+  "pos polisi",
+  "markas polisi",
+  "polsek",
+  "kantor kepolisian",
+  "polres"
+ ],
+ "w:1252420": [
+  "kepolisian nasional",
+  "polisi nasional",
+  "badan polisi nasional"
+ ],
+ "w:1252450": [
+  "polisi metropolitan tokyo",
+  "kepolisian tokyo",
+  "polisi tokyo",
+  "kepolisian metropolitan"
  ],
  "w:1252490": [
   "penjaga",
@@ -29400,6 +31022,62 @@
   "kemahiran",
   "kecakapan",
   "pencapaian"
+ ],
+ "w:1253180": [
+  "menjemput",
+  "jemput",
+  "menyambut",
+  "sambut",
+  "pertemuan",
+  "penyambut"
+ ],
+ "w:1253190": [
+  "sambut",
+  "jemput",
+  "terima",
+  "mendatangkan",
+  "mencapai",
+  "sambutan"
+ ],
+ "w:1253310": [
+  "pertunjukan",
+  "teater",
+  "lakon drama",
+  "drama panggung"
+ ],
+ "w:1253410": [
+  "gedung teater",
+  "panggung",
+  "bioskop",
+  "gedung kesenian"
+ ],
+ "w:1253450": [
+  "grup teater",
+  "rombongan sandiwara",
+  "kelompok drama",
+  "teater"
+ ],
+ "w:1253640": [
+  "memanas",
+  "makin parah",
+  "semakin sengit",
+  "makin keras",
+  "meningkat",
+  "pengintensifan",
+  "eskalasi",
+  "memperburuk",
+  "menjadi sengit",
+  "intensif"
+ ],
+ "w:1253680": [
+  "pertempuran",
+  "pertarungan",
+  "persaingan",
+  "perang sengit",
+  "pertandingan sengit",
+  "pertempuran hebat",
+  "pertarungan ketat",
+  "laga sengit"
  ],
  "w:1253890": [
   "melewati",
@@ -29523,12 +31201,38 @@
   "jadi",
   "sebagai hasil dari"
  ],
+ "w:1254710": [
+  "tb",
+  "tuberkulose",
+  "penyakit paru-paru",
+  "flek paru",
+  "konkresi batuan"
+ ],
  "w:1254730": [
   "ujung-ujungnya",
   "akhir kata",
   "kesudahan",
   "hasilnya",
   "penutup"
+ ],
+ "w:1254790": [
+  "nikah",
+  "kawin",
+  "menikahi",
+  "berumah tangga",
+  "berkeluarga",
+  "berkawin"
+ ],
+ "w:1254810": [
+  "pesta pernikahan",
+  "upacara nikah",
+  "nikahan",
+  "pesta perkawinan",
+  "upacara perkawinan",
+  "kawinan",
+  "akad nikah",
+  "resepsi",
+  "pesta kawin"
  ],
  "w:1254900": [
   "pendirian",
@@ -29579,6 +31283,11 @@
   "sinar bulan",
   "satelit alam"
  ],
+ "w:1255530": [
+  "majalah bulanan",
+  "bulanan",
+  "terbit bulanan"
+ ],
  "w:1255880": [
   "hari senin",
   "senen"
@@ -29623,6 +31332,10 @@
   "saniter",
   "bersih"
  ],
+ "w:1256270": [
+  "asuransi kesehatan nasional",
+  "bpjs kesehatan"
+ ],
  "w:1256360": [
   "bugar",
   "normal",
@@ -29632,6 +31345,14 @@
   "sehat walafiat",
   "sehat jasmani",
   "sehat rohani"
+ ],
+ "w:1256730": [
+  "karcis",
+  "voucher",
+  "voucer",
+  "surat",
+  "kupon belanja",
+  "bon"
  ],
  "w:1257420": [
   "pembinaan",
@@ -29645,7 +31366,24 @@
   "perakitan",
   "pembangunan gedung"
  ],
+ "w:1257500": [
+  "bangunan",
+  "membangun",
+  "bangun",
+  "mendirikan",
+  "arsitektur bangunan",
+  "pendirian"
+ ],
  "w:1257540": [],
+ "w:1257560": [
+  "piagam hukum",
+  "anggaran dasar",
+  "charter"
+ ],
+ "w:1257590": [
+  "uud",
+  "uud 1945"
+ ],
  "w:1257890": [
   "pengecekan",
   "pengujian",
@@ -29678,6 +31416,20 @@
   "tes kecakapan",
   "uji kelayakan"
  ],
+ "w:1258000": [
+  "mempertimbangkan",
+  "pertimbangkan",
+  "memeriksa",
+  "mengkaji",
+  "membahas",
+  "menelaah",
+  "penelitian",
+  "analisis",
+  "evaluasi",
+  "tinjauan",
+  "meninjau",
+  "studi"
+ ],
  "w:1258080": [
   "kuasa",
   "otoritas",
@@ -29702,6 +31454,9 @@
   "dominasi",
   "kontrol",
   "kewibawaan"
+ ],
+ "w:1258330": [
+  "anjing peliharaan"
  ],
  "w:1258520": [
   "penyelidikan",
@@ -29737,6 +31492,16 @@
   "ahli riset",
   "ilmuwan",
   "orang yang meneliti"
+ ],
+ "w:1258660": [
+  "latihan",
+  "training",
+  "magang",
+  "penataran",
+  "diklat",
+  "orientasi",
+  "pendidikan dan pelatihan",
+  "kursus"
  ],
  "w:1258810": [
   "wilayah",
@@ -29835,6 +31600,19 @@
   "pemeriksaan ulang",
   "perbaikan"
  ],
+ "w:1259990": [
+  "jenguk",
+  "besuk",
+  "menjenguk orang sakit",
+  "mengunjungi",
+  "kunjungi",
+  "menengok",
+  "landa",
+  "serang",
+  "pukul",
+  "menimpa",
+  "menghibur"
+ ],
  "w:1260060": [
   "balas jasa",
   "ganti rugi",
@@ -29854,6 +31632,12 @@
   "cara mengartikan",
   "pemahaman",
   "penafsiran"
+ ],
+ "w:1260530": [
+  "sulit",
+  "tajam",
+  "galak",
+  "suram"
  ],
  "w:1260670": [
   "mula",
@@ -29926,6 +31710,21 @@
   "daya atom",
   "kekuatan nuklir",
   "kekuatan atom"
+ ],
+ "w:1262070": [
+  "prinsip dasar",
+  "dasar",
+  "kaidah",
+  "aturan",
+  "pada umumnya",
+  "secara prinsip",
+  "pokoknya",
+  "secara umum",
+  "biasanya",
+  "patokan"
+ ],
+ "w:1262220": [
+  "bom nuklir"
  ],
  "w:1262240": [
   "pembangkit listrik nuklir",
@@ -30105,6 +31904,16 @@
   "on active duty",
   "active"
  ],
+ "w:1264190": [
+  "menjatuhkan vonis",
+  "memvonis",
+  "memutuskan",
+  "memberitahukan",
+  "menyampaikan",
+  "mengumumkan putusan",
+  "perintah",
+  "menghukum"
+ ],
  "w:1264410": [
   "menyebut",
   "menyinggung",
@@ -30233,6 +32042,15 @@
   "memberi nama",
   "menyulut"
  ],
+ "w:1266450": [
+  "tanggapan",
+  "merespons",
+  "simpati",
+  "bekerja sama",
+  "selaras",
+  "bersahutan",
+  "sahut-menyahut"
+ ],
  "w:1266560": [
   "mengeraskan",
   "menguatkan",
@@ -30310,6 +32128,22 @@
   "kampung asal",
   "daerah kelahiran"
  ],
+ "w:1267190": [
+  "almarhumah",
+  "orang yang meninggal",
+  "yang telah meninggal",
+  "orang yang sudah meninggal",
+  "sahabat lama",
+  "kawan lama"
+ ],
+ "w:1267280": [
+  "telaga",
+  "situ"
+ ],
+ "w:1267310": [
+  "telaga",
+  "perairan danau"
+ ],
  "w:1268060": [],
  "w:1268070": [
   "lima buah",
@@ -30367,6 +32201,23 @@
  "w:1269410": [
   "bagian belakang"
  ],
+ "w:1269420": [
+  "dari belakang",
+  "sosok belakang",
+  "penampilan dari belakang",
+  "pandangan belakang",
+  "bayangan punggung"
+ ],
+ "w:1269470": [
+  "mendukung",
+  "dukung",
+  "menyokong",
+  "sponsori",
+  "mensponsori",
+  "sponsorship",
+  "patron",
+  "perlindungan"
+ ],
  "w:1269880": [
   "mundur ke belakang",
   "gerak mundur",
@@ -30420,6 +32271,13 @@
   "melagukan",
   "menampakkan"
  ],
+ "w:1271540": [
+  "mempertahankan konstitusi",
+  "melindungi konstitusi",
+  "menjaga konstitusi",
+  "membela uud",
+  "pembelaan konstitusi"
+ ],
  "w:1271710": [
   "dagang",
   "perniagaan",
@@ -30427,6 +32285,18 @@
   "berniaga",
   "transaksi",
   "kegiatan dagang"
+ ],
+ "w:1271750": [
+  "menukar",
+  "tukar",
+  "mengganti",
+  "ganti",
+  "tukar-menukar",
+  "bertukar",
+  "pergantian",
+  "menukarkan",
+  "menyilih",
+  "ganti rugi"
  ],
  "w:1272280": [
   "perhubungan",
@@ -30437,6 +32307,12 @@
   "relasi",
   "sosialisasi",
   "pergaulan sosial"
+ ],
+ "w:1272350": [
+  "kecelakaan",
+  "kecelakaan jalan",
+  "tabrakan",
+  "laka lantas"
  ],
  "w:1272520": [
   "menyerahkan",
@@ -30503,6 +32379,15 @@
   "spektakel",
   "suasana",
   "babak"
+ ],
+ "w:1273050": [
+  "kilauan",
+  "mengilap",
+  "mengkilap",
+  "berkilau",
+  "kemilap",
+  "glossy",
+  "kilatan"
  ],
  "w:1273170": [
   "pemerintahan",
@@ -30608,6 +32493,23 @@
   "komitmen resmi",
   "janji terbuka"
  ],
+ "w:1275070": [
+  "pencapaian",
+  "jasa-jasa",
+  "sumbangan",
+  "andil",
+  "capaian",
+  "hasil karya",
+  "prestasi gemilang"
+ ],
+ "w:1275110": [
+  "jasa-jasa",
+  "prestasi",
+  "pengabdian berjasa",
+  "sumbangsih",
+  "kontribusi",
+  "berjasa"
+ ],
  "w:1275130": [
   "dampak",
   "pengaruh",
@@ -30634,6 +32536,34 @@
   "hasil guna",
   "keefisienan"
  ],
+ "w:1275340": [
+  "tebal"
+ ],
+ "w:1275490": [
+  "kesejahteraan umum",
+  "kesejahteraan masyarakat",
+  "kesehatan dan kesejahteraan",
+  "jaminan sosial"
+ ],
+ "w:1275500": [
+  "kementerian kesehatan",
+  "departemen kesehatan",
+  "kemenkes",
+  "depkes",
+  "kementerian kesejahteraan"
+ ],
+ "w:1275520": [
+  "pensiun",
+  "dana pensiun",
+  "jaminan pensiun",
+  "tunjangan pensiun",
+  "pensiun karyawan"
+ ],
+ "w:1275540": [
+  "menteri kesehatan",
+  "menteri kesehatan dan kesejahteraan",
+  "menteri sosial"
+ ],
  "w:1275640": [
   "rongga",
   "jalan masuk",
@@ -30646,6 +32576,12 @@
   "tipe",
   "ragam",
   "pembukaan"
+ ],
+ "w:1276150": [
+  "rekening bank",
+  "akun",
+  "rekening tabungan",
+  "akun bank"
  ],
  "w:1277250": [
   "progres",
@@ -30726,6 +32662,10 @@
   "taktik",
   "strategi",
   "akal-akalan"
+ ],
+ "w:1278110": [
+  "mesin produksi",
+  "mesin bubut"
  ],
  "w:1278130": [
   "konstruksi",
@@ -30811,6 +32751,11 @@
   "lapangan luas",
   "tanah terbuka"
  ],
+ "w:1279580": [
+  "aturan sekolah",
+  "peraturan",
+  "tata tertib"
+ ],
  "w:1279590": [
   "kepsek",
   "direktur sekolah"
@@ -30872,6 +32817,15 @@
   "bentuk",
   "sistem",
   "formasi"
+ ],
+ "w:1279810": [
+  "membangun",
+  "bangun",
+  "menyusun",
+  "membentuk",
+  "bangunan",
+  "perancangan",
+  "arsitektur"
  ],
  "w:1279990": [
   "bandar",
@@ -30995,6 +32949,63 @@
   "mengajar",
   "kuliah umum"
  ],
+ "w:1282270": [
+  "kursus kuliah",
+  "mata kuliah",
+  "kelas",
+  "pelajaran",
+  "seri kuliah",
+  "program",
+  "kuliah",
+  "departemen"
+ ],
+ "w:1282280": [
+  "guru",
+  "narasumber",
+  "pemateri",
+  "lektor",
+  "dosen tamu"
+ ],
+ "w:1282290": [
+  "kursus",
+  "latihan",
+  "penataran",
+  "kelas singkat",
+  "workshop",
+  "lokakarya"
+ ],
+ "w:1282340": [
+  "gedung pertemuan",
+  "balai",
+  "ruang pertemuan"
+ ],
+ "w:1282790": [
+  "turun hujan",
+  "turun salju",
+  "hujan",
+  "jatuh dari langit",
+  "tiba"
+ ],
+ "w:1282810": [
+  "hujan turun",
+  "presipitasi",
+  "turun hujan"
+ ],
+ "w:1283030": [],
+ "w:1283050": [
+  "rempah",
+  "bumbu dapur",
+  "bumbu-bumbu",
+  "penyedap"
+ ],
+ "w:1283060": [
+  "wewangian",
+  "minyak harum",
+  "pewangi",
+  "aroma",
+  "parfume",
+  "farfum"
+ ],
  "w:1283190": [
   "jangkung",
   "lantang",
@@ -31055,6 +33066,15 @@
   "siswa sekolah menengah atas",
   "anak sma"
  ],
+ "w:1283690": [
+  "gedung tinggi",
+  "bangunan tinggi",
+  "bertingkat",
+  "tingkat tinggi",
+  "gedung bertingkat",
+  "lapisan tinggi",
+  "atmosfer atas"
+ ],
  "w:1283700": [
   "berkecepatan tinggi",
   "laju tinggi",
@@ -31081,6 +33101,10 @@
   "tingkat atas",
   "lanjut",
   "tingkat lanjut"
+ ],
+ "w:1284220": [
+  "seri",
+  "tipe"
  ],
  "w:1284430": [
   "berjumpa",
@@ -31127,6 +33151,12 @@
   "penghitungan total",
   "agregat"
  ],
+ "w:1284750": [
+  "konstitusionalitas",
+  "sesuai undang-undang dasar",
+  "tidak melanggar konstitusi",
+  "sah secara konstitusi"
+ ],
  "w:1284850": [
   "asrama",
   "penginapan bersama",
@@ -31137,6 +33167,24 @@
   "menginap",
   "penginapan",
   "asrama pelatihan"
+ ],
+ "w:1285250": [
+  "joint venture",
+  "patungan",
+  "kerja sama usaha",
+  "perusahaan patungan",
+  "usaha bersama"
+ ],
+ "w:1285890": [
+  "rajang",
+  "iris",
+  "memotong kecil",
+  "pahat",
+  "memotong-motong",
+  "berdetik",
+  "mengingat",
+  "mengenang",
+  "menorehkan"
  ],
  "w:1285990": [
   "memberitahukan",
@@ -31275,6 +33323,12 @@
   "rakyat jelata",
   "anak bangsa"
  ],
+ "w:1287110": [
+  "referendum",
+  "plebisit",
+  "pemungutan suara nasional",
+  "jajak pendapat nasional"
+ ],
  "w:1287140": [
   "menteri",
   "anggota kabinet",
@@ -31399,6 +33453,49 @@
   "sebentar lagi",
   "akhir-akhir ini"
  ],
+ "w:1289560": [
+  "bingung sekali",
+  "sangat bingung",
+  "kebingungan",
+  "buntu",
+  "putus asa",
+  "habis akal",
+  "kehilangan akal",
+  "bingung",
+  "tak tahu harus berbuat apa",
+  "kewalahan",
+  "tidak berdaya"
+ ],
+ "w:1289590": [
+  "susah",
+  "sulit",
+  "merepotkan",
+  "kesusahan",
+  "bermasalah",
+  "pusing",
+  "dalam kesulitan"
+ ],
+ "w:1289620": [
+  "sulit",
+  "sukar",
+  "kesusahan",
+  "susah",
+  "hambatan",
+  "rintangan",
+  "masalah",
+  "kesulitan hidup",
+  "tidak mungkin",
+  "mustahil"
+ ],
+ "w:1289710": [
+  "tunangan",
+  "lamaran",
+  "dilamar",
+  "melamar",
+  "pertunangan resmi",
+  "tunang",
+  "janji nikah"
+ ],
  "w:1290020": [
   "akar tanaman",
   "akar pohon",
@@ -31412,6 +33509,14 @@
   "akar masalah",
   "asal masalah"
  ],
+ "w:1290100": [
+  "pondasi",
+  "landasan",
+  "pokok",
+  "fundamen",
+  "fundamental",
+  "esensi"
+ ],
  "w:1290260": [
   "landasan",
   "pondasi",
@@ -31420,6 +33525,14 @@
   "pokok",
   "inti",
   "asas"
+ ],
+ "w:1290310": [
+  "campurkan",
+  "mencampurkan",
+  "aduk",
+  "membaur",
+  "mencampuradukkan",
+  "memadukan"
  ],
  "w:1290360": [
   "campur",
@@ -31455,6 +33568,27 @@
   "kompetisi sengit",
   "pertarungan sengit"
  ],
+ "w:1290540": [
+  "kacau",
+  "kekisruhan",
+  "kisruh",
+  "kalut",
+  "chaos",
+  "kemelut",
+  "bingung"
+ ],
+ "w:1290560": [
+  "kacau",
+  "bingung",
+  "chaos",
+  "kerusuhan",
+  "kekisruhan",
+  "kisruh",
+  "huru-hara",
+  "kericuhan",
+  "ricuh",
+  "kacau balau"
+ ],
  "w:1290800": [
   "sebelah kiri",
   "arah kiri",
@@ -31477,11 +33611,28 @@
   "sebelah",
   "berkelit"
  ],
+ "w:1291030": [
+  "kiri",
+  "kubu kiri",
+  "kelompok kiri",
+  "aliran kiri",
+  "kaum kiri",
+  "kiri-kirian"
+ ],
  "w:1291070": [
   "beda",
   "kesenjangan",
   "disparitas",
   "jarak"
+ ],
+ "w:1291360": [
+  "margin keuntungan",
+  "laba selisih",
+  "selisih laba",
+  "keuntungan marjinal",
+  "laba marginal",
+  "margin",
+  "selisih"
  ],
  "w:1291410": [
   "beda",
@@ -31499,6 +33650,32 @@
   "verifikasi",
   "penyidikan",
   "pengusutan"
+ ],
+ "w:1291770": [
+  "duduk",
+  "bangku",
+  "jabatan",
+  "status",
+  "rasi",
+  "teater",
+  "dudukan",
+  "alas duduk",
+  "tempat"
+ ],
+ "w:1291930": [
+  "ketua rapat",
+  "pemimpin",
+  "pimpinan sidang",
+  "ketua sidang",
+  "moderator",
+  "kepala rombongan",
+  "pemimpin teater"
+ ],
+ "w:1292300": [
+  "kedua kalinya",
+  "untuk kedua kalinya",
+  "berulang",
+  "ulang"
  ],
  "w:1292400": [
   "dibuka kembali",
@@ -31527,6 +33704,18 @@
   "rekonstruksi kuno",
   "rekonstruksi proto"
  ],
+ "w:1292630": [
+  "meninjau ulang",
+  "mempertimbangkan kembali",
+  "meninjau kembali",
+  "review",
+  "kaji ulang",
+  "pengkajian ulang",
+  "evaluasi kembali",
+  "peninjauan kembali",
+  "mempertimbangkan ulang",
+  "menelaah ulang"
+ ],
  "w:1292760": [
   "berulang-ulang",
   "sering",
@@ -31549,11 +33738,37 @@
   "lahir kembali",
   "mengingat"
  ],
+ "w:1293360": [
+  "kambuhan",
+  "muncul lagi",
+  "bangkit kembali",
+  "berkobar lagi",
+  "menyala kembali",
+  "terulang",
+  "kebangkitan",
+  "kekambuhan",
+  "memanas kembali"
+ ],
+ "w:1293470": [
+  "jual kembali",
+  "dijual kembali",
+  "penjualan ulang",
+  "resale",
+  "jual ulang",
+  "menjual kembali"
+ ],
  "w:1293560": [
   "restrukturisasi",
   "penyusunan ulang",
   "pembaruan",
   "perombakan struktur"
+ ],
+ "w:1293700": [
+  "ter-",
+  "teramat",
+  "amat",
+  "paling banyak",
+  "sekali"
  ],
  "w:1293720": [
   "sangat buruk",
@@ -31604,6 +33819,11 @@
   "paling hebat",
   "top"
  ],
+ "w:1293880": [
+  "ma",
+  "mahkamah agung jepang",
+  "pengadilan tertinggi"
+ ],
  "w:1293940": [
   "paling akhir",
   "pamungkas",
@@ -31618,6 +33838,12 @@
   "pertama-tama",
   "pertama kali",
   "pada mulanya"
+ ],
+ "w:1294160": [
+  "paling baik",
+  "sebaik-baiknya",
+  "upaya terbaik",
+  "semaksimal mungkin"
  ],
  "w:1294180": [
   "paling besar",
@@ -31652,12 +33878,43 @@
   "penyerta",
   "samping"
  ],
+ "w:1294340": [
+  "anak istri",
+  "anak dan istri",
+  "keluarga",
+  "istri anak",
+  "isteri dan anak",
+  "isteri"
+ ],
  "w:1294630": [
   "talenta",
   "kecakapan",
   "keahlian",
   "kepandaian",
   "keterampilan"
+ ],
+ "w:1294760": [
+  "pengambilan suara",
+  "pengambilan keputusan",
+  "pemilihan suara"
+ ],
+ "w:1294780": [
+  "untung",
+  "profitabilitas",
+  "kelayakan usaha",
+  "untung rugi"
+ ],
+ "w:1294890": [
+  "adopsi",
+  "mengadopsi",
+  "pemakaian",
+  "menggunakan",
+  "memakai",
+  "rekrut",
+  "merekrut",
+  "rekrutmen",
+  "mempekerjakan",
+  "menerima"
  ],
  "w:1294940": [
   "usia",
@@ -31756,6 +34013,35 @@
   "diet nabati",
   "makanan sayur"
  ],
+ "w:1295940": [
+  "adili",
+  "menghakimi perkara",
+  "memutus",
+  "memutuskan perkara",
+  "hakimi",
+  "mengadili perkara",
+  "menilai"
+ ],
+ "w:1296120": [
+  "sidang pengadilan",
+  "persidangan",
+  "mengadili",
+  "proses peradilan",
+  "keputusan pengadilan",
+  "putusan",
+  "penghakiman",
+  "perkara",
+  "pengadilan negeri"
+ ],
+ "w:1296220": [
+  "wewenang",
+  "kewenangan",
+  "keleluasaan",
+  "kebebasan memutuskan",
+  "penilaian",
+  "kebijakan",
+  "keputusan"
+ ],
  "w:1296300": [
   "waktu",
   "momen",
@@ -31813,6 +34099,16 @@
   "patokan",
   "keterangan",
   "fakta"
+ ],
+ "w:1296680": [
+  "kriminal",
+  "pelanggaran",
+  "berdosa",
+  "bersalah",
+  "kesalahan besar",
+  "hukum",
+  "kejam",
+  "tidak berperasaan"
  ],
  "w:1296770": [
   "aset",
@@ -31877,6 +34173,13 @@
   "tanjakan",
   "lereng",
   "jalan miring"
+ ],
+ "w:1297130": [
+  "hanshin tigers"
+ ],
+ "w:1297220": [
+  "semenanjung",
+  "ujung daratan"
  ],
  "w:1297240": [
   "produksi",
@@ -31952,6 +34255,12 @@
   "muslihat",
   "kiat"
  ],
+ "w:1298280": [
+  "rumuskan",
+  "menyusun",
+  "penetapan",
+  "formulasi"
+ ],
  "w:1298520": [
   "eksemplar",
   "penghitung buku",
@@ -31962,6 +34271,21 @@
   "buku",
   "brosur",
   "buku saku"
+ ],
+ "w:1298670": [
+  "mencetak buku",
+  "menerbitkan",
+  "printing",
+  "print"
+ ],
+ "w:1298680": [
+  "memperbarui",
+  "mereformasi",
+  "merombak",
+  "renovasi",
+  "pembaharuan",
+  "inovasi",
+  "penyegaran"
  ],
  "w:1298740": [
   "duga",
@@ -32035,12 +34359,35 @@
   "pembunuhan orang",
   "penghilangan nyawa"
  ],
+ "w:1299240": [
+  "sembarangan",
+  "asal",
+  "tidak rapi",
+  "kasar sekali",
+  "beraneka",
+  "lain-lain",
+  "campur aduk"
+ ],
  "w:1299290": [
   "kelontong",
   "barang aneka",
   "barang campur",
   "aneka kebutuhan",
   "barang kebutuhan"
+ ],
+ "w:1299370": [
+  "lap",
+  "kain pel",
+  "gombal",
+  "serbet",
+  "kain pembersih"
+ ],
+ "w:1299400": [
+  "majalah berkala",
+  "terbitan berkala",
+  "periodikal",
+  "majalah mingguan",
+  "majalah bulanan"
  ],
  "w:1299570": [
   "hutan kecil",
@@ -32057,6 +34404,12 @@
   "sajian",
   "piringan",
   "radikal piring"
+ ],
+ "w:1299690": [
+  "mencuci",
+  "pencuci piring",
+  "cuci-cuci piring",
+  "mencuci perabot"
  ],
  "w:1299740": [
   "tiga buah",
@@ -32213,6 +34566,51 @@
   "usaha",
   "sumber penghidupan"
  ],
+ "w:1303780": [
+  "mesin pabrik",
+  "permesinan industri",
+  "mesin-mesin industri"
+ ],
+ "w:1303850": [
+  "obgyn",
+  "kebidanan dan kandungan",
+  "obstetri ginekologi",
+  "poli kandungan",
+  "dokter kandungan",
+  "kandungan",
+  "ginekologi",
+  "kebidanan"
+ ],
+ "w:1304200": [
+  "menyetujui",
+  "setujui",
+  "mendukung",
+  "sokongan",
+  "pro",
+  "sepakat"
+ ],
+ "w:1304210": [
+  "menyetujui",
+  "setuju",
+  "mendukung",
+  "sokongan",
+  "dukungan penuh"
+ ],
+ "w:1304220": [
+  "pro kontra",
+  "setuju dan tidak setuju",
+  "setuju atau tidak setuju",
+  "ya atau tidak",
+  "suara setuju dan menolak"
+ ],
+ "w:1304480": [
+  "sisa-sisa",
+  "tersisa",
+  "kelebihan",
+  "lebihnya",
+  "saldo",
+  "lainnya"
+ ],
  "w:1304510": [
   "masih ada",
   "tetap ada",
@@ -32237,6 +34635,16 @@
   "naas",
   "tidak beruntung",
   "menyayangkan"
+ ],
+ "w:1304740": [
+  "sisa",
+  "tertinggal",
+  "menetap",
+  "bertahan",
+  "residual",
+  "sisa-sisa",
+  "tinggal di belakang",
+  "menyisa"
  ],
  "w:1304760": [
   "berbakti",
@@ -32286,6 +34694,15 @@
   "duta besar",
   "misi diplomatik",
   "perutusan"
+ ],
+ "w:1306150": [
+  "peruntukan",
+  "penggunaan uang",
+  "alokasi dana",
+  "kegunaan",
+  "pemakaian dana",
+  "pemakaian uang",
+  "tujuan penggunaan"
  ],
  "w:1306200": [
   "menggunakan",
@@ -32418,6 +34835,20 @@
   "bu",
   "madam"
  ],
+ "w:1307710": [
+  "penampakan",
+  "postur",
+  "perawakan",
+  "tampilan",
+  "potongan",
+  "bayangan"
+ ],
+ "w:1307740": [
+  "sikap badan",
+  "posisi tubuh",
+  "gestur",
+  "perilaku"
+ ],
  "w:1307770": [
   "kanak-kanak",
   "belia",
@@ -32441,6 +34872,13 @@
   "buah hati",
   "ananda"
  ],
+ "w:1307990": [
+  "anak keturunan",
+  "cucu",
+  "generasi penerus",
+  "anak cucu keturunan",
+  "turunan"
+ ],
  "w:1308000": [
   "anak",
   "putra",
@@ -32456,6 +34894,18 @@
   "pasar malam",
   "tempat jual beli"
  ],
+ "w:1308190": [
+  "perkotaan",
+  "kawasan kota",
+  "pusat kota",
+  "jalan kota",
+  "kota besar",
+  "daerah kota",
+  "wilayah kota",
+  "urban",
+  "area perkotaan",
+  "kawasan perkotaan"
+ ],
  "w:1308210": [
   "daerah kota",
   "wilayah kota",
@@ -32467,6 +34917,12 @@
   "kawasan terbangun",
   "daerah terbangun",
   "urban"
+ ],
+ "w:1308230": [
+  "situasi pasar",
+  "harga pasar",
+  "pasar",
+  "kondisi bursa"
  ],
  "w:1308300": [
   "pasar tradisional",
@@ -32491,6 +34947,18 @@
   "area kota",
   "intrakota"
  ],
+ "w:1308660": [
+  "dijual di pasaran",
+  "dijual umum",
+  "dijual di toko",
+  "pasaran",
+  "beredar di pasaran",
+  "dipasarkan",
+  "memasarkan",
+  "jual bebas",
+  "obat bebas",
+  "komersil"
+ ],
  "w:1308690": [
   "masyarakat",
   "warga",
@@ -32507,6 +34975,35 @@
   "unit divisi",
   "divisi tentara",
   "pasukan divisi"
+ ],
+ "w:1309050": [
+  "keinginan",
+  "kemauan",
+  "ambisi",
+  "maksud",
+  "kebaikan",
+  "hasrat",
+  "kehendak",
+  "pemberian",
+  "bingkisan"
+ ],
+ "w:1309080": [
+  "sukarelawan",
+  "relawan",
+  "melamar",
+  "pendaftaran",
+  "keinginan",
+  "cita-cita",
+  "permohonan",
+  "mengajukan diri"
+ ],
+ "w:1309110": [
+  "arah",
+  "kehendak",
+  "maksud",
+  "niat",
+  "berorientasi",
+  "keinginan"
  ],
  "w:1309140": [
   "hasrat",
@@ -32569,6 +35066,12 @@
   "menunjuk",
   "memerintahkan"
  ],
+ "w:1309840": [
+  "petunjuk",
+  "acuan",
+  "arahan",
+  "garis pedoman"
+ ],
  "w:1309910": [
   "penentuan",
   "penugasan",
@@ -32626,6 +35129,16 @@
   "menghalangi",
   "menghadang",
   "menyangga beban"
+ ],
+ "w:1310100": [
+  "mendukung",
+  "membantu",
+  "menyokong",
+  "sokong",
+  "bantu",
+  "dukung",
+  "pertolongan",
+  "menolong"
  ],
  "w:1310130": [
   "hibah",
@@ -32688,6 +35201,30 @@
   "memimpin",
   "memerintah"
  ],
+ "w:1310370": [
+  "beri",
+  "memberikan",
+  "sumbangkan",
+  "menyumbang",
+  "menerapkan pengobatan",
+  "mengadakan",
+  "menaburkan",
+  "membagikan",
+  "bersedekah"
+ ],
+ "w:1310380": [
+  "langkah-langkah",
+  "tindakan kebijakan",
+  "program",
+  "upaya",
+  "strategi"
+ ],
+ "w:1310410": [
+  "prasarana",
+  "panti asuhan",
+  "panti jompo",
+  "instalasi"
+ ],
  "w:1310620": [
   "henti",
   "stop",
@@ -32702,6 +35239,11 @@
   "wafat",
   "akhir hidup",
   "keluar"
+ ],
+ "w:1310740": [
+  "sebab kematian",
+  "penyebab meninggal",
+  "sebab meninggal"
  ],
  "w:1310800": [
   "meninggal",
@@ -32760,6 +35302,11 @@
   "hamba",
   "beta",
   "ku"
+ ],
+ "w:1311240": [
+  "kotak pos pribadi",
+  "po box",
+  "kotak surat"
  ],
  "w:1311330": [
   "bersifat pribadi",
@@ -32852,6 +35399,32 @@
   "pelik",
   "berat"
  ],
+ "w:1312010": [
+  "visual",
+  "penglihatan mata",
+  "indera penglihatan",
+  "daya lihat"
+ ],
+ "w:1312040": [
+  "tinjauan",
+  "meninjau",
+  "kunjungan kerja",
+  "pengamatan",
+  "inspeksi lapangan",
+  "menginspeksi",
+  "mengamati"
+ ],
+ "w:1312130": [
+  "pandangan",
+  "cara pandang",
+  "sudut"
+ ],
+ "w:1312140": [
+  "lapang pandang",
+  "pandangan mata",
+  "jangkauan pandang",
+  "cakrawala pandang"
+ ],
  "w:1312260": [
   "mengetes",
   "tes",
@@ -32859,6 +35432,11 @@
   "jajal",
   "mencoba-coba",
   "menguji coba"
+ ],
+ "w:1312270": [
+  "coba",
+  "cobaan",
+  "uji"
  ],
  "w:1312280": [
   "berupaya",
@@ -32887,6 +35465,17 @@
   "derita",
   "kesengsaraan",
   "siksaan"
+ ],
+ "w:1312610": [
+  "majalah berkala",
+  "terbitan berkala"
+ ],
+ "w:1312640": [
+  "halaman",
+  "isi majalah",
+  "rubrik majalah",
+  "ruang majalah",
+  "halaman jurnal"
  ],
  "w:1312690": [
   "syarat",
@@ -33034,6 +35623,19 @@
   "ruang kerja",
   "tempat kerja"
  ],
+ "w:1314600": [
+  "mirip dengan",
+  "seperti",
+  "kemiripan"
+ ],
+ "w:1314610": [
+  "lukisan wajah",
+  "potret wajah",
+  "karikatur",
+  "rupa",
+  "kemiripan wajah",
+  "sketsa wajah"
+ ],
  "w:1315060": [
   "anak",
   "bocah",
@@ -33090,6 +35692,14 @@
   "membiayai",
   "berkarisma"
  ],
+ "w:1315770": [
+  "stamina",
+  "tahan lama",
+  "bertahan",
+  "ketekunan",
+  "tahan",
+  "keuletan"
+ ],
  "w:1315810": [
   "keberlanjutan",
   "kelangsungan",
@@ -33119,6 +35729,14 @@
   "zaman",
   "kurun waktu"
  ],
+ "w:1316220": [
+  "pukul",
+  "waktu tertentu",
+  "saat",
+  "momen",
+  "kesempatan yang baik",
+  "waktu yang tepat"
+ ],
  "w:1316300": [
   "kurun",
   "abad",
@@ -33136,6 +35754,14 @@
   "ketika",
   "waktu tertentu",
   "titik"
+ ],
+ "w:1316400": [
+  "ikut",
+  "susul",
+  "selanjutnya",
+  "kedua",
+  "nomor dua",
+  "datang setelah"
  ],
  "w:1316470": [
   "waktu berikutnya",
@@ -33184,6 +35810,16 @@
   "wakil",
   "deputi"
  ],
+ "w:1316890": [
+  "mengobati",
+  "obati",
+  "merawat",
+  "rawat",
+  "penyembuhan",
+  "menyembuhkan",
+  "pengobatan medis",
+  "perawatan medis"
+ ],
  "w:1317110": [
   "menampakkan",
   "mempertunjukkan",
@@ -33202,6 +35838,14 @@
   "tepi",
   "kerak",
   "kerak roti"
+ ],
+ "w:1317310": [
+  "telinga hidung tenggorokan",
+  "dokter tht",
+  "bagian tht",
+  "spesialis tht",
+  "klinik tht",
+  "otorinolaringologi"
  ],
  "w:1317320": [
   "pendengaran dan penglihatan",
@@ -33224,6 +35868,14 @@
   "perlindungan diri",
   "pengamanan diri",
   "pertahanan"
+ ],
+ "w:1317410": [
+  "jsdf",
+  "angkatan bela diri",
+  "pasukan beladiri",
+  "tentara jepang",
+  "militer jepang",
+  "angkatan bela diri jepang"
  ],
  "w:1317490": [
   "sadar",
@@ -33296,6 +35948,12 @@
   "kendaraan roda empat",
   "mobil penumpang"
  ],
+ "w:1318480": [
+  "mesin penjual",
+  "vending machine",
+  "mesin jual otomatis",
+  "mesin minuman"
+ ],
  "w:1318610": [
   "diri",
   "diriku",
@@ -33343,6 +36001,14 @@
   "surat berhenti",
   "surat berhenti kerja"
  ],
+ "w:1319060": [
+  "seremoni",
+  "formula",
+  "tipe",
+  "model",
+  "pernikahan",
+  "resepsi"
+ ],
  "w:1319210": [
   "7"
  ],
@@ -33353,6 +36019,7 @@
   "pukul 4",
   "jam empat"
  ],
+ "w:1319750": [],
  "w:1319860": [
   "tidak bekerja",
   "tanpa pekerjaan",
@@ -33485,6 +36152,16 @@
   "nyatanya",
   "sebetulnya"
  ],
+ "w:1321140": [
+  "melaksanakan",
+  "laksanakan",
+  "menerapkan",
+  "menjalankan",
+  "pengoperasian",
+  "diberlakukan",
+  "memberlakukan",
+  "eksekusi"
+ ],
  "w:1321170": [
   "inti",
   "pokok",
@@ -33506,6 +36183,22 @@
   "material",
   "sesungguhnya",
   "sebenarnya"
+ ],
+ "w:1321240": [
+  "hasil",
+  "capaian",
+  "kinerja",
+  "prestasi kerja",
+  "bukti nyata"
+ ],
+ "w:1321360": [
+  "kenyataan",
+  "fakta",
+  "realita",
+  "keadaan nyata",
+  "kondisi sebenarnya",
+  "situasi sebenarnya",
+  "kondisi riil"
  ],
  "w:1321530": [
   "kemampuan",
@@ -33542,6 +36235,10 @@
   "sosial",
   "kemasyarakatan",
   "umum"
+ ],
+ "w:1322740": [
+  "sosialis",
+  "paham sosialis"
  ],
  "w:1322800": [
   "sosialis"
@@ -33629,6 +36326,27 @@
   "belia",
   "masa remaja"
  ],
+ "w:1324330": [
+  "sebagian",
+  "sedikit banyak"
+ ],
+ "w:1324350": [
+  "anak-anak muda",
+  "orang muda",
+  "kaum remaja",
+  "remaja",
+  "pemudi",
+  "generasi muda",
+  "muda-mudi"
+ ],
+ "w:1324360": [
+  "anak muda",
+  "kaum muda",
+  "pemuda",
+  "yunior",
+  "junior",
+  "pendatang baru"
+ ],
  "w:1324460": [
   "pucuk daun",
   "daun hijau",
@@ -33702,6 +36420,19 @@
   "mayoritas",
   "dominan"
  ],
+ "w:1325260": [
+  "faham",
+  "ideologi",
+  "aliran",
+  "ajaran"
+ ],
+ "w:1325590": [
+  "kapten tim",
+  "ketua tim",
+  "panglima",
+  "komandan",
+  "kepala"
+ ],
  "w:1325740": [
   "pimpinan",
   "murid terbaik",
@@ -33739,6 +36470,9 @@
   "mengendalikan",
   "hak memimpin",
   "kendali utama"
+ ],
+ "w:1326160": [
+  "irt"
  ],
  "w:1326320": [
   "terpenting",
@@ -33868,6 +36602,14 @@
   "instruksi",
   "petunjuk"
  ],
+ "w:1328110": [
+  "upaya",
+  "jalan",
+  "alat",
+  "tindakan",
+  "siasat",
+  "akal"
+ ],
  "w:1328820": [
   "inti",
   "biji tanaman",
@@ -33972,6 +36714,15 @@
   "menghadapi ujian",
   "mengikuti seleksi"
  ],
+ "w:1329760": [
+  "ikut kuliah",
+  "ikut kelas",
+  "ikut kursus",
+  "menghadiri kuliah",
+  "menghadiri kelas",
+  "kuliah",
+  "kursus"
+ ],
  "w:1329790": [
   "meraih penghargaan",
   "mendapat penghargaan",
@@ -34012,6 +36763,16 @@
   "perpindahan",
   "penyerahan dan penerimaan",
   "tukar menukar"
+ ],
+ "w:1330500": [
+  "penghasilan",
+  "laba",
+  "untung",
+  "profit",
+  "pemasukan",
+  "pendapatan usaha",
+  "hasil usaha",
+  "omzet"
  ],
  "w:1330640": [
   "pendapatan dan belanja",
@@ -34099,6 +36860,17 @@
   "daerah pinggiran",
   "periferi"
  ],
+ "w:1331530": [
+  "menjabat",
+  "memangku",
+  "duduk",
+  "naik takhta",
+  "mulai",
+  "belajar pada",
+  "magang",
+  "mengambil tempat",
+  "jabat"
+ ],
  "w:1331550": [
   "mulai sekolah",
   "masuk pendidikan",
@@ -34107,6 +36879,46 @@
   "mengenyam pendidikan",
   "belajar di sekolah",
   "pendidikan sekolah"
+ ],
+ "w:1331590": [
+  "kerja",
+  "mulai kerja",
+  "lapangan kerja",
+  "jam kerja",
+  "dipekerjakan",
+  "ketenagakerjaan",
+  "penempatan kerja"
+ ],
+ "w:1331670": [
+  "dapat kerja",
+  "mencari kerja",
+  "cari kerja",
+  "kerja",
+  "mulai bekerja",
+  "memperoleh kerja",
+  "dapat pekerjaan",
+  "dipekerjakan",
+  "masuk kerja",
+  "penempatan kerja"
+ ],
+ "w:1331780": [
+  "dilantik",
+  "pengangkatan jabatan",
+  "memangku",
+  "pengambilan jabatan",
+  "naik jabatan",
+  "inaugurasi",
+  "mulai menjabat",
+  "diangkat",
+  "menduduki jabatan"
+ ],
+ "w:1331830": [
+  "kerja",
+  "pekerjaan",
+  "bekerja nyata",
+  "mempekerjakan",
+  "masuk kerja",
+  "ketenagakerjaan"
  ],
  "w:1331840": [
   "propinsi",
@@ -34127,6 +36939,47 @@
   "mengatur hidup",
   "membetulkan"
  ],
+ "w:1332130": [
+  "merevisi",
+  "mengoreksi",
+  "memperbaiki",
+  "pembetulan",
+  "membetulkan",
+  "amandemen",
+  "pengubahan",
+  "mengubah",
+  "penyuntingan",
+  "modifikasi"
+ ],
+ "w:1332320": [
+  "pemulihan",
+  "pulihkan",
+  "perbaiki",
+  "renovasi",
+  "rehabilitasi",
+  "rekonstruksi",
+  "merestorasi",
+  "membenahi"
+ ],
+ "w:1332400": [
+  "perbaiki",
+  "membetulkan",
+  "betulkan",
+  "service",
+  "mereparasi",
+  "pembetulan"
+ ],
+ "w:1332550": [
+  "pungut",
+  "ambil",
+  "angkat",
+  "mengangkat",
+  "memungut dari tanah",
+  "pilih",
+  "menyorot",
+  "menonjolkan",
+  "menunjuk"
+ ],
  "w:1332560": [
   "temuan",
   "barang yang ditemukan",
@@ -34135,6 +36988,19 @@
   "hoki",
   "murah",
   "obral"
+ ],
+ "w:1332570": [
+  "ambil",
+  "kumpulkan",
+  "menemukan barang",
+  "dapat"
+ ],
+ "w:1332580": [
+  "menemukan",
+  "temuan",
+  "pungut",
+  "barang temuan",
+  "menemukan barang"
  ],
  "w:1332650": [
   "gugur",
@@ -34172,6 +37038,11 @@
   "senantiasa",
   "tetap"
  ],
+ "w:1332930": [
+  "harga tutup",
+  "harga akhir",
+  "harga terakhir"
+ ],
  "w:1333070": [
   "berguru",
   "menuntut ilmu",
@@ -34185,10 +37056,41 @@
   "jembatan perahu",
   "jembatan"
  ],
+ "w:1333240": [
+  "massa rakyat",
+  "rakyat banyak",
+  "khalayak",
+  "orang ramai",
+  "kerumunan",
+  "khalayak ramai",
+  "golongan orang"
+ ],
+ "w:1333250": [
+  "dpr",
+  "dewan rakyat",
+  "majelis rendah jepang"
+ ],
+ "w:1333260": [
+  "dpr",
+  "dpr jepang",
+  "majelis rendah jepang"
+ ],
  "w:1333450": [
   "7 hari",
   "tujuh hari",
   "seminggu"
+ ],
+ "w:1333460": [
+  "majalah mingguan",
+  "terbit mingguan",
+  "terbitan seminggu sekali"
+ ],
+ "w:1333490": [
+  "majalah",
+  "tabloid mingguan",
+  "majalah gosip",
+  "terbitan mingguan",
+  "tabloid"
  ],
  "w:1333520": [
   "akhir minggu",
@@ -34313,6 +37215,40 @@
  ],
  "w:1335050": [],
  "w:1335180": [],
+ "w:1335210": [
+  "menurut",
+  "turut",
+  "ikut",
+  "taati",
+  "patuhi",
+  "ikuti",
+  "patuh",
+  "taat",
+  "mengiringi",
+  "mengikut",
+  "menyertai",
+  "sesuai dengan"
+ ],
+ "w:1335250": [
+  "buruh",
+  "staf",
+  "pekerja kantor",
+  "pegawai perusahaan",
+  "karyawan perusahaan",
+  "tenaga kerja",
+  "personel",
+  "kru"
+ ],
+ "w:1335260": [
+  "wajib militer",
+  "pergi berperang",
+  "berdinas militer",
+  "turut berperang",
+  "bertugas di medan perang",
+  "berperang",
+  "ikut serta dalam perang",
+  "dinas perang"
+ ],
  "w:1335320": [
   "menggeluti",
   "berkecimpung",
@@ -34321,6 +37257,16 @@
   "bekerja",
   "terlibat",
   "mengerjakan"
+ ],
+ "w:1335400": [
+  "hingga kini",
+  "sampai saat ini",
+  "sejauh ini",
+  "hingga sekarang",
+  "lama",
+  "sebelumnya",
+  "terdahulu",
+  "lazim"
  ],
  "w:1335830": [
   "tumpuk",
@@ -34333,6 +37279,13 @@
   "menghimpun",
   "mengakumulasi",
   "melapis"
+ ],
+ "w:1336260": [
+  "mengutamakan",
+  "menitikberatkan",
+  "menganggap serius",
+  "memprioritaskan",
+  "menekankan pentingnya"
  ],
  "w:1336500": [
   "kritis",
@@ -34398,6 +37351,51 @@
   "ketentuan takdir",
   "nasib hidup"
  ],
+ "w:1337370": [
+  "selamat",
+  "ucapan",
+  "merayakan",
+  "syukuran",
+  "selamatan",
+  "hadiah",
+  "festival",
+  "pesta perayaan",
+  "kado ucapan selamat",
+  "berkat"
+ ],
+ "w:1337390": [
+  "memperingati",
+  "mengucapkan selamat",
+  "selamat",
+  "berpesta",
+  "merayakan bersama",
+  "bersyukur"
+ ],
+ "w:1337460": [
+  "ucapan selamat",
+  "pidato selamat",
+  "kata sambutan",
+  "sambutan"
+ ],
+ "w:1337500": [
+  "hari libur",
+  "libur nasional",
+  "tanggal merah",
+  "hari besar",
+  "hari besar nasional",
+  "hari libur umum",
+  "hari raya nasional"
+ ],
+ "w:1337520": [
+  "pemberkatan",
+  "berkati",
+  "merestui",
+  "memberi restu",
+  "selamat",
+  "mendoakan",
+  "perayaan",
+  "rayakan"
+ ],
  "w:1338180": [
   "mengungkap",
   "menyingkap",
@@ -34437,6 +37435,32 @@
   "tampil di",
   "penampilan di film",
   "pertunjukan panggung"
+ ],
+ "w:1338350": [
+  "kirim",
+  "mengirim",
+  "mengapalkan",
+  "pengiriman barang",
+  "distribusi",
+  "ekspedisi"
+ ],
+ "w:1338600": [
+  "pergi bekerja",
+  "pergi kerja",
+  "berangkat ke kantor",
+  "hadir",
+  "masuk kantor",
+  "ngantor",
+  "bekerja",
+  "hadir di kantor",
+  "absensi"
+ ],
+ "w:1338720": [
+  "jemput",
+  "menerima",
+  "menyongsong",
+  "sambutan",
+  "penyambutan"
  ],
  "w:1338750": [
   "perdarahan",
@@ -34621,6 +37645,28 @@
   "terapi",
   "penanganan medis"
  ],
+ "w:1342490": [
+  "membuang",
+  "buang",
+  "menangani",
+  "menghukum",
+  "tindakan disiplin",
+  "memusnahkan",
+  "menjual"
+ ],
+ "w:1342510": [
+  "proses",
+  "memproses",
+  "menangani",
+  "mengolah",
+  "olah",
+  "tangani",
+  "penyelesaian",
+  "menyelesaikan",
+  "pembuangan limbah",
+  "membuang",
+  "perlakuan"
+ ],
  "w:1342530": [
   "awal",
   "mula-mula",
@@ -34668,6 +37714,12 @@
   "edisi perdana",
   "versi pertama"
  ],
+ "w:1343060": [
+  "mimpi pertama",
+  "mimpi tahun baru",
+  "mimpi awal tahun",
+  "mimpi setsubun"
+ ],
  "w:1343100": [
   "posisi",
   "letak",
@@ -34708,6 +37760,15 @@
   "gerah",
   "terik"
  ],
+ "w:1343640": [
+  "teken",
+  "meneken",
+  "ttd",
+  "tandatangan",
+  "tanda tangan resmi",
+  "autograf",
+  "penandatanganan"
+ ],
  "w:1343950": [
   "catat",
   "karang",
@@ -34741,6 +37802,13 @@
   "kertas kerja",
   "dokumen tertulis"
  ],
+ "w:1344210": [
+  "bermacam-macam",
+  "beberapa",
+  "berbagai macam",
+  "macam-macam",
+  "para"
+ ],
  "w:1344230": [
   "kamu sekalian",
   "anda sekalian",
@@ -34750,6 +37818,28 @@
   "hadirin sekalian",
   "saudara",
   "bapak-ibu"
+ ],
+ "w:1344270": [
+  "berbagai bangsa",
+  "negara-negara",
+  "banyak negara",
+  "bermacam negara"
+ ],
+ "w:1344330": [
+  "gugus pulau",
+  "kumpulan pulau",
+  "pulau-pulau",
+  "nusantara",
+  "arkipelago"
+ ],
+ "w:1344340": [
+  "bermacam-macam",
+  "berbagai macam",
+  "beragam",
+  "segala",
+  "aneka",
+  "pelbagai",
+  "bermacam"
  ],
  "w:1344410": [
   "mendukung",
@@ -34855,6 +37945,25 @@
   "artis wanita",
   "artis perempuan"
  ],
+ "w:1345630": [
+  "selain dari",
+  "kecuali untuk",
+  "terkecuali",
+  "tanpa",
+  "di luar",
+  "mengecualikan"
+ ],
+ "w:1345670": [
+  "menghilangkan",
+  "menghapus",
+  "membuang",
+  "pembuangan",
+  "pemindahan",
+  "eliminasi",
+  "mengeliminasi",
+  "pembersihan",
+  "membersihkan"
+ ],
  "w:1346230": [
   "kemenangan atau kekalahan",
   "kalah menang",
@@ -34922,6 +38031,20 @@
   "barang komersial",
   "produk dagangan",
   "komoditi"
+ ],
+ "w:1347680": [
+  "jendral",
+  "syogun",
+  "panglima"
+ ],
+ "w:1347710": [
+  "masa mendatang",
+  "masa yang akan datang",
+  "kelak",
+  "nanti",
+  "hari depan",
+  "di masa depan",
+  "akan datang"
  ],
  "w:1347750": [
   "mini",
@@ -35032,6 +38155,39 @@
   "anak muda",
   "pria muda"
  ],
+ "w:1349440": [
+  "menerima pesanan",
+  "terima",
+  "dengar",
+  "sanggup"
+ ],
+ "w:1349480": [
+  "tahu",
+  "paham",
+  "setuju",
+  "baik",
+  "siap",
+  "terima",
+  "mengizinkan",
+  "memahami"
+ ],
+ "w:1349520": [
+  "menyetujui",
+  "setujui",
+  "mengakui",
+  "akui",
+  "perizinan",
+  "pengesahan",
+  "mengesahkan",
+  "persetujuan resmi",
+  "ijin"
+ ],
+ "w:1349570": [
+  "undang",
+  "mengundang",
+  "ajak",
+  "panggilan"
+ ],
  "w:1349590": [
   "mempersilakan",
   "menyilakan",
@@ -35051,6 +38207,21 @@
   "mengadakan rapat",
   "memanggil rapat",
   "mengumpulkan orang"
+ ],
+ "w:1349610": [
+  "undang",
+  "ajakan",
+  "jamuan"
+ ],
+ "w:1349820": [
+  "showa",
+  "zaman showa",
+  "periode showa",
+  "masa showa",
+  "jaman dulu",
+  "jadul banget",
+  "tempo dulu",
+  "ketinggalan zaman"
  ],
  "w:1349860": [
   "pinus",
@@ -35177,6 +38348,15 @@
   "potong",
   "mengirit"
  ],
+ "w:1351100": [
+  "kementerian",
+  "instansi pemerintah",
+  "lembaga pemerintah",
+  "pemerintah",
+  "otoritas",
+  "pihak berwajib",
+  "departemen pemerintah"
+ ],
  "w:1351270": [
   "pasal",
   "penghargaan"
@@ -35223,6 +38403,22 @@
   "keterangan",
   "tanda bukti",
   "memberi kesaksian"
+ ],
+ "w:1351610": [
+  "saham",
+  "bursa efek",
+  "sekuritas efek",
+  "sertifikat"
+ ],
+ "w:1351640": [
+  "bersaksi",
+  "memberi kesaksian",
+  "keterangan",
+  "testimoni",
+  "pernyataan saksi"
+ ],
+ "w:1351660": [
+  "saksi mata"
  ],
  "w:1351830": [],
  "w:1351910": [
@@ -35567,6 +38763,13 @@
   "korespondensi",
   "surat-menyurat"
  ],
+ "w:1356700": [
+  "kondisi saat ini",
+  "suasana",
+  "keadaan sekarang",
+  "posisi",
+  "kenyataan"
+ ],
  "w:1356730": [
   "status",
   "posisi",
@@ -35608,6 +38811,17 @@
   "penghijauan kembali",
   "pembuatan hutan",
   "penghijauan hutan"
+ ],
+ "w:1357420": [
+  "merajut",
+  "menganyam",
+  "bertenun"
+ ],
+ "w:1357450": [
+  "tenunan",
+  "kain tenunan",
+  "fabrik",
+  "bahan kain"
  ],
  "w:1357480": [
   "kerja",
@@ -35656,6 +38870,12 @@
   "bertahan hidup",
   "mencari makan"
  ],
+ "w:1358410": [
+  "garam",
+  "garam meja dapur",
+  "nacl",
+  "garam makan"
+ ],
  "w:1358490": [
   "hidangan",
   "jamuan",
@@ -35695,6 +38915,13 @@
   "santapan",
   "persediaan makanan"
  ],
+ "w:1358810": [
+  "meregangkan",
+  "meluruskan",
+  "regangan",
+  "renang gaya samping",
+  "gaya menyamping"
+ ],
  "w:1358870": [
   "lurus",
   "rata",
@@ -35708,6 +38935,16 @@
   "lelah",
   "ambruk",
   "populer"
+ ],
+ "w:1358930": [
+  "pertumbuhan",
+  "angka pertumbuhan",
+  "rasio pertumbuhan",
+  "persentase pertumbuhan",
+  "kecepatan pertumbuhan",
+  "tingkat kenaikan",
+  "laju kenaikan",
+  "persentase perpanjangan"
  ],
  "w:1359240": [
   "tanda",
@@ -35736,6 +38973,64 @@
   "reliance",
   "trustworthiness",
   "credibility"
+ ],
+ "w:1359730": [
+  "mempercayai",
+  "dipercaya",
+  "andalkan",
+  "keyakinan",
+  "yakin",
+  "reliabilitas",
+  "bergantung",
+  "percayakan"
+ ],
+ "w:1360360": [
+  "diskusi",
+  "membahas",
+  "membicarakan",
+  "mempertimbangkan",
+  "rapat",
+  "perundingan",
+  "deliberasi",
+  "sidang",
+  "bahas"
+ ],
+ "w:1360380": [
+  "menilai",
+  "memeriksa",
+  "meninjau",
+  "menjuri",
+  "seleksi",
+  "evaluasi",
+  "pengujian",
+  "ujian",
+  "screening",
+  "penyaringan",
+  "verifikasi",
+  "audit"
+ ],
+ "w:1360410": [
+  "putusan hakim",
+  "keputusan hakim",
+  "pengadilan",
+  "menghakimi",
+  "mengadili",
+  "memutuskan",
+  "wasit pertandingan",
+  "penghakiman terakhir",
+  "hari penghakiman",
+  "pengadil",
+  "menjuri"
+ ],
+ "w:1360470": [
+  "sidang",
+  "pemeriksaan",
+  "pengadilan",
+  "mengadili",
+  "memeriksa perkara",
+  "pemeriksaan pengadilan",
+  "sidang pengadilan",
+  "proses pengadilan"
  ],
  "w:1360480": [
   "batin",
@@ -35794,6 +39089,12 @@
   "baharu",
   "anyar"
  ],
+ "w:1361590": [
+  "kereta cepat",
+  "kereta super cepat",
+  "kereta api cepat",
+  "kereta peluru jepang"
+ ],
  "w:1361650": [
   "barang baru",
   "produk baru",
@@ -35808,6 +39109,17 @@
   "lama baru",
   "masuk dan keluar",
   "keluar masuk"
+ ],
+ "w:1361750": [
+  "baru",
+  "berkembang pesat",
+  "sedang berkembang",
+  "bermunculan",
+  "baru berkembang",
+  "negara berkembang",
+  "pendatang baru",
+  "naik daun",
+  "tumbuh"
  ],
  "w:1361770": [
   "jenis baru",
@@ -35871,6 +39183,10 @@
   "hutan belantara",
   "wana"
  ],
+ "w:1362640": [
+  "dalam sekali",
+  "kental"
+ ],
  "w:1362660": [
   "menjadi dalam",
   "bertambah dalam",
@@ -35879,6 +39195,30 @@
   "bertambah kuat",
   "menghebat",
   "bertambah"
+ ],
+ "w:1362680": [
+  "perdalam",
+  "mendalami",
+  "tingkatkan",
+  "mempererat"
+ ],
+ "w:1362730": [
+  "sangat serius",
+  "kritis",
+  "darurat",
+  "genting",
+  "mendalam",
+  "parah sekali"
+ ],
+ "w:1362740": [
+  "semakin serius",
+  "makin parah",
+  "semakin parah",
+  "makin gawat",
+  "menjadi serius",
+  "pengintensifan",
+  "eskalasi",
+  "kian serius"
  ],
  "w:1362810": [
   "dini hari",
@@ -35940,6 +39280,16 @@
   "makna sebenarnya",
   "tujuan sebenarnya",
   "maksud asli"
+ ],
+ "w:1363740": [
+  "meniru-niru",
+  "mencontoh",
+  "menjiplak",
+  "contoh",
+  "mimikri",
+  "peniruan",
+  "tingkah laku",
+  "perbuatan"
  ],
  "w:1363780": [
   "fakta",
@@ -36023,6 +39373,13 @@
   "ayah ibu dan anak",
   "induk dan anak",
   "orang tua dengan anak"
+ ],
+ "w:1365260": [
+  "persahabatan internasional",
+  "keakraban",
+  "kerukunan",
+  "goodwill",
+  "bersahabat"
  ],
  "w:1365270": [
   "famili",
@@ -36231,6 +39588,14 @@
   "gunjingan",
   "gosip"
  ],
+ "w:1367720": [
+  "istri",
+  "perempuan bersuami",
+  "wanita yang sudah menikah",
+  "wanita menikah",
+  "isteri orang",
+  "bini orang"
+ ],
  "w:1367760": [
   "orang ahli",
   "tenaga ahli",
@@ -36290,11 +39655,65 @@
  "w:1370420": [
   "perpus"
  ],
+ "w:1371070": [
+  "merekomendasi",
+  "rekomendasikan",
+  "dukung",
+  "mengira-ngira",
+  "penggemar",
+  "fans"
+ ],
+ "w:1371080": [
+  "transisi",
+  "perpindahan",
+  "pergantian",
+  "kemajuan",
+  "beralih",
+  "berubah",
+  "bergeser",
+  "berkembang",
+  "berlalunya waktu"
+ ],
+ "w:1371100": [
+  "kira-kira",
+  "memperkirakan",
+  "mengestimasi",
+  "menaksir",
+  "taksir",
+  "kira",
+  "perkiraan statistik",
+  "prakiraan"
+ ],
+ "w:1371140": [
+  "menggalakkan",
+  "mempromosikan",
+  "dorong",
+  "penggerakan",
+  "memacu",
+  "pendorong",
+  "kemajuan",
+  "percepatan"
+ ],
+ "w:1371210": [
+  "menduga",
+  "memperkirakan",
+  "perkirakan",
+  "estimasi",
+  "kira-kira",
+  "diperkirakan",
+  "diduga",
+  "anggapan",
+  "praanggapan",
+  "prakiraan"
+ ],
  "w:1371260": [
   "tirta",
   "bah",
   "air sejuk",
   "likuid"
+ ],
+ "w:1371320": [
+  "olahraga renang"
  ],
  "w:1371430": [
   "air raksa",
@@ -36366,6 +39785,13 @@
   "kapasitas",
   "ukuran jumlah"
  ],
+ "w:1373720": [
+  "drama pendek",
+  "skit",
+  "lawakan",
+  "sketsa komedi",
+  "drama singkat"
+ ],
  "w:1373750": [
   "hampir",
   "nyaris",
@@ -36414,6 +39840,13 @@
   "bertaraf internasional",
   "terkenal dunia"
  ],
+ "w:1373990": [
+  "seabad",
+  "kurun",
+  "masa",
+  "jaman",
+  "zaman ini"
+ ],
  "w:1374000": [
   "penghujung abad",
   "ujung abad",
@@ -36461,6 +39894,15 @@
   "pengendalian",
   "kendali",
   "pembatas"
+ ],
+ "w:1374800": [
+  "sangsi",
+  "memberi sanksi",
+  "menjatuhkan sanksi",
+  "hukum",
+  "embargo",
+  "hukuman berat",
+  "sanksi ekonomi"
  ],
  "w:1374880": [
   "tatanan",
@@ -36532,6 +39974,22 @@
   "hasil kerja",
   "buah usaha",
   "sukses"
+ ],
+ "w:1375690": [
+  "sukses besar",
+  "kesuksesan",
+  "kejayaan",
+  "pencapaian",
+  "prestasi",
+  "lancar"
+ ],
+ "w:1375760": [
+  "nilai rapor",
+  "angka",
+  "skor",
+  "hasil belajar",
+  "pencapaian",
+  "catatan"
  ],
  "w:1375790": [
   "kemajuan",
@@ -36614,6 +40072,14 @@
   "peraturan eksekutif",
   "undang-undang pemerintah"
  ],
+ "w:1376170": [
+  "keserasian",
+  "konsistensi",
+  "kesesuaian",
+  "penyelarasan",
+  "menyesuaikan",
+  "menyelaraskan"
+ ],
  "w:1376240": [
   "perlengkapan",
   "pengembangan",
@@ -36685,6 +40151,13 @@
   "sahih",
   "formal",
   "orisinil"
+ ],
+ "w:1376910": [
+  "adil",
+  "kebajikan",
+  "yang benar",
+  "hak",
+  "kebaikan"
  ],
  "w:1377080": [
   "tengah siang",
@@ -36801,6 +40274,19 @@
   "keberadaan",
   "kehidupan"
  ],
+ "w:1379230": [
+  "hidup",
+  "bertahan",
+  "keberlangsungan hidup",
+  "selamat",
+  "survive",
+  "eksistensi",
+  "masih hidup"
+ ],
+ "w:1379300": [
+  "sistem ekologi",
+  "ekosistem alam"
+ ],
  "w:1379380": [
   "anak didik",
   "peserta didik",
@@ -36822,6 +40308,40 @@
   "asuransi nyawa",
   "asuransi hidup"
  ],
+ "w:1379850": [
+  "arwah",
+  "jin",
+  "roh halus",
+  "energi",
+  "vitalitas",
+  "daya",
+  "giat",
+  "semangat hidup",
+  "rincian"
+ ],
+ "w:1379940": [
+  "sel sperma",
+  "spermatozoon",
+  "sel mani"
+ ],
+ "w:1379950": [
+  "kejiwaan",
+  "spirit",
+  "rohani",
+  "hati",
+  "pikiran",
+  "akal",
+  "jiwa raga",
+  "tekad"
+ ],
+ "w:1380070": [
+  "memurnikan",
+  "menyuling",
+  "rafinasi",
+  "mengolah",
+  "pengolahan",
+  "olahan"
+ ],
  "w:1380440": [
   "nyanyian",
   "kicauan",
@@ -36835,6 +40355,15 @@
   "perasaan",
   "isyarat",
   "tanda"
+ ],
+ "w:1380460": [
+  "sorakan",
+  "sorak",
+  "semangat",
+  "menyoraki",
+  "dukungan suara",
+  "teriakan dukungan",
+  "memberi semangat"
  ],
  "w:1380470": [
   "seni vokal",
@@ -36893,6 +40422,11 @@
   "farmasi"
  ],
  "w:1380840": [],
+ "w:1380900": [
+  "negara barat",
+  "eropa",
+  "oksiden"
+ ],
  "w:1380980": [
   "barat",
   "bagian barat",
@@ -36966,6 +40500,12 @@
   "sistem fiskal",
   "rezim pajak",
   "aturan pajak"
+ ],
+ "w:1382190": [
+  "kantor pelayanan pajak",
+  "kpp",
+  "dinas pajak",
+  "kantor perpajakan"
  ],
  "w:1382210": [
   "persentase pajak",
@@ -37313,6 +40853,13 @@
   "penghematan biaya",
   "berjimat"
  ],
+ "w:1386370": [
+  "gosip",
+  "kabar burung",
+  "isu",
+  "dugaan",
+  "hipotesis"
+ ],
  "w:1386440": [
   "rayuan",
   "meyakinkan",
@@ -37332,6 +40879,47 @@
   "mendeskripsikan"
  ],
  "w:1386500": [],
+ "w:1386700": [
+  "terus",
+  "tak henti-henti",
+  "tanpa henti",
+  "tiada henti",
+  "tidak henti-hentinya",
+  "terus-terusan",
+  "berkesinambungan"
+ ],
+ "w:1386810": [
+  "sempurna sekali",
+  "paling baik",
+  "paling bagus",
+  "terbagus",
+  "tepat",
+  "emas",
+  "idaman",
+  "langka",
+  "luar biasa"
+ ],
+ "w:1386840": [
+  "tentu",
+  "pasti sekali",
+  "sungguh",
+  "harus",
+  "sudah pasti",
+  "benar-benar",
+  "sama sekali tidak",
+  "tidak mungkin"
+ ],
+ "w:1386960": [
+  "putus harapan",
+  "tanpa harapan",
+  "tidak ada harapan",
+  "tak ada harapan",
+  "patah semangat",
+  "frustrasi",
+  "frustasi",
+  "keputus-asaan",
+  "berputus asa"
+ ],
  "w:1387010": [
   "pemukul lonceng",
   "bandul lonceng",
@@ -37426,6 +41014,67 @@
   "jarak panjang",
   "jauh"
  ],
+ "w:1389410": [
+  "ramal",
+  "meramalkan",
+  "peramalan",
+  "tenung nasib",
+  "nujum",
+  "ahli nujum",
+  "dukun ramal",
+  "horoskop"
+ ],
+ "w:1389430": [
+  "ramal",
+  "meramal nasib",
+  "ramalan",
+  "menenung",
+  "memperkirakan masa depan",
+  "prediksi",
+  "memprediksikan",
+  "perkiraan",
+  "menerka"
+ ],
+ "w:1389460": [
+  "menguasai",
+  "mengisi",
+  "meliputi",
+  "menjadi",
+  "duduki",
+  "tempati",
+  "mendapatkan",
+  "memperoleh tempat",
+  "mencapai",
+  "merebut"
+ ],
+ "w:1389610": [
+  "menduduki",
+  "duduki",
+  "pendudukan militer",
+  "penguasaan",
+  "merebut",
+  "menaklukkan",
+  "okupasi",
+  "menempati"
+ ],
+ "w:1389870": [
+  "direktur pelaksana",
+  "direktur",
+  "direktur senior"
+ ],
+ "w:1389880": [
+  "spesialis",
+  "kejuruan",
+  "bidang keahlian",
+  "bidang studi",
+  "profesi",
+  "spesialisme"
+ ],
+ "w:1389890": [
+  "tenaga ahli",
+  "jago",
+  "otoritas"
+ ],
  "w:1390020": [
   "bengawan",
   "batang air",
@@ -37460,6 +41109,46 @@
   "adu kekuatan",
   "perjuangan",
   "peperangan besar"
+ ],
+ "w:1390600": [
+  "siasat",
+  "rencana",
+  "strategis",
+  "rencana strategis",
+  "taktis"
+ ],
+ "w:1390800": [
+  "cetek",
+  "tidak dalam",
+  "dangkal sekali",
+  "sedikit"
+ ],
+ "w:1390840": [
+  "hitam manis",
+  "cokelat",
+  "coklat",
+  "kecoklatan",
+  "berkulit gelap",
+  "agak hitam",
+  "kehitaman"
+ ],
+ "w:1390930": [
+  "basuh",
+  "bilas",
+  "membersihkan",
+  "selidiki"
+ ],
+ "w:1391080": [
+  "dibaptis",
+  "membaptis",
+  "permandian"
+ ],
+ "w:1391780": [
+  "garis-garis",
+  "jalur kereta",
+  "kabel listrik",
+  "berkas",
+  "level"
  ],
  "w:1391880": [
   "jalur kereta",
@@ -37513,6 +41202,37 @@
   "gelar",
   "pertandingan"
  ],
+ "w:1392380": [
+  "pilihan",
+  "memilih",
+  "seleksi masuk",
+  "penyaringan",
+  "terpilih",
+  "dipilih",
+  "koshien",
+  "turnamen bisbol musim semi"
+ ],
+ "w:1392500": [
+  "terang",
+  "indah",
+  "hebat",
+  "lihai",
+  "mahir",
+  "piawai",
+  "gemilang",
+  "menawan",
+  "luar biasa"
+ ],
+ "w:1392540": [
+  "jelas sekali",
+  "terang benderang",
+  "nyata",
+  "jernih",
+  "cerah",
+  "jelas dan tajam",
+  "tegas",
+  "terang jelas"
+ ],
  "w:1392580": [
   "dulu",
   "lebih awal",
@@ -37546,6 +41266,15 @@
   "dasar",
   "kehendak"
  ],
+ "w:1393750": [
+  "hari depan",
+  "masa mendatang",
+  "harapan",
+  "prospek masa depan",
+  "perjalanan selanjutnya",
+  "perjalanan ke depan",
+  "jalan ke depan"
+ ],
  "w:1393790": [
   "kemarin",
   "hari kemarin",
@@ -37568,6 +41297,21 @@
   "malam menjelang perayaan",
   "malam sebelum hari raya",
   "malam menjelang hari raya"
+ ],
+ "w:1394250": [
+  "baik",
+  "kebaikan hati",
+  "budi",
+  "amal",
+  "kebajikan hati"
+ ],
+ "w:1394310": [
+  "kebaikan hati",
+  "niat yang baik",
+  "kebaikan",
+  "baik hati",
+  "maksud baik",
+  "goodwill"
  ],
  "w:1394770": [
   "keseluruhan",
@@ -37627,6 +41371,13 @@
   "seluruh hari",
   "segenap hari"
  ],
+ "w:1396020": [
+  "umum",
+  "menyeluruh",
+  "seluruh",
+  "pada umumnya",
+  "semua"
+ ],
  "w:1396190": [
   "seluruh amerika",
   "segenap amerika",
@@ -37644,6 +41395,56 @@
   "komplet",
   "utuh"
  ],
+ "w:1396550": [
+  "bidik",
+  "incaran",
+  "target",
+  "arah tembak",
+  "tujuan utama",
+  "objektif",
+  "maksud tujuan",
+  "intensi",
+  "membidik"
+ ],
+ "w:1396590": [
+  "bertujuan untuk",
+  "membidikkan",
+  "menyasar",
+  "sasar",
+  "target",
+  "mengejar target",
+  "mengintip kesempatan"
+ ],
+ "w:1397190": [
+  "wajah tanpa make-up",
+  "wajah alami",
+  "tanpa riasan",
+  "muka polos",
+  "muka asli",
+  "jati diri",
+  "wajah sebenarnya",
+  "sisi asli",
+  "tanpa make-up",
+  "wajah asli tanpa riasan"
+ ],
+ "w:1397220": [
+  "bahan mentah",
+  "unsur",
+  "sumber",
+  "bahan dasar"
+ ],
+ "w:1397340": [
+  "polos",
+  "jinak",
+  "taat",
+  "manut",
+  "nurut",
+  "lugas",
+  "apa adanya",
+  "tulus",
+  "lurus hati",
+  "tidak dibuat-buat"
+ ],
  "w:1397450": [
   "grup",
   "kru",
@@ -37658,6 +41459,11 @@
   "penyusunan",
   "golongan"
  ],
+ "w:1397600": [
+  "menyusun kabinet",
+  "membentuk kabinet",
+  "penyusunan kabinet"
+ ],
  "w:1397620": [
   "organisasi",
   "persatuan",
@@ -37668,6 +41474,47 @@
   "organisasi buruh",
   "persatuan buruh"
  ],
+ "w:1397630": [
+  "mengorganisasi",
+  "mengorganisir",
+  "membentuk",
+  "lembaga",
+  "struktur organisasi",
+  "jaringan tubuh",
+  "jaringan sel",
+  "susun"
+ ],
+ "w:1397660": [
+  "terorganisir",
+  "sistematik",
+  "terstruktur",
+  "terencana",
+  "secara sistematis",
+  "secara terorganisasi"
+ ],
+ "w:1397710": [
+  "aduan",
+  "tuntutan hukum",
+  "dakwaan",
+  "perkara",
+  "keberatan",
+  "protes",
+  "seruan",
+  "permohonan",
+  "himbauan",
+  "imbauan",
+  "permintaan"
+ ],
+ "w:1397770": [
+  "gugatan",
+  "pengaduan",
+  "surat tuntutan",
+  "dakwaan",
+  "surat dakwaan",
+  "berkas gugatan",
+  "permohonan",
+  "surat permohonan"
+ ],
  "w:1399590": [
   "pemikiran",
   "anggapan",
@@ -37676,6 +41523,31 @@
   "bayangan",
   "kesan",
   "pengamatan"
+ ],
+ "w:1399610": [
+  "bayangan",
+  "angan-angan",
+  "bayangkan",
+  "mengkhayalkan",
+  "berkhayal",
+  "menduga",
+  "perkiraan"
+ ],
+ "w:1399660": [
+  "penyelidikan polisi",
+  "investigasi",
+  "menyelidiki",
+  "menyidik",
+  "pemeriksaan",
+  "pengusutan",
+  "mengusut"
+ ],
+ "w:1399920": [
+  "es campur",
+  "es parut",
+  "es kacang",
+  "es sirup",
+  "es gosrok"
  ],
  "w:1400190": [
   "awal",
@@ -37710,6 +41582,13 @@
   "pergulatan",
   "konfrontasi",
   "perseteruan"
+ ],
+ "w:1400820": [
+  "beda",
+  "berbeda",
+  "selisih",
+  "ketidakcocokan",
+  "diskrepansi"
  ],
  "w:1401000": [
   "kawan",
@@ -37774,6 +41653,12 @@
   "total keseluruhan",
   "jumlah"
  ],
+ "w:1401580": [
+  "ketua",
+  "ketua umum",
+  "pimpinan",
+  "kepala"
+ ],
  "w:1401600": [
   "mundur massal",
   "mengundurkan diri massal",
@@ -37792,6 +41677,10 @@
   "kepala",
   "pemimpin tertinggi",
   "penguasa"
+ ],
+ "w:1401820": [
+  "pm",
+  "kepala pemerintahan"
  ],
  "w:1401830": [
   "kantor pm",
@@ -37850,6 +41739,21 @@
   "padang terbuka",
   "padang luas",
   "padang ilalang"
+ ],
+ "w:1402360": [
+  "piranti",
+  "aparatus",
+  "mesin",
+  "perlengkapan",
+  "unit",
+  "dekorasi panggung"
+ ],
+ "w:1402400": [
+  "melengkapi",
+  "perlengkapan perang",
+  "persenjataan",
+  "mempersenjatai",
+  "gear"
  ],
  "w:1402420": [
   "berlari-lari",
@@ -37917,6 +41821,12 @@
   "mengoper",
   "membubuhkan"
  ],
+ "w:1403110": [
+  "arca",
+  "wujud",
+  "figur",
+  "lukisan"
+ ],
  "w:1403160": [
   "penambahan",
   "tambahan",
@@ -37944,6 +41854,10 @@
   "memperbesar",
   "meningkatkan",
   "menambah"
+ ],
+ "w:1403520": [
+  "menkeu",
+  "menteri keuangan jepang"
  ],
  "w:1403720": [
   "konstruksi kapal",
@@ -38005,6 +41919,22 @@
   "kumpulan",
   "bundelan"
  ],
+ "w:1404570": [
+  "ukur",
+  "pengamatan",
+  "penakaran",
+  "menakar",
+  "pengujian"
+ ],
+ "w:1404590": [
+  "survei",
+  "survey",
+  "pemetaan",
+  "ukur",
+  "survei lahan",
+  "pengukuran tanah",
+  "geodesi"
+ ],
  "w:1404630": [
   "duit",
   "uang logam",
@@ -38030,6 +41960,15 @@
   "melayani",
   "sesuai"
  ],
+ "w:1404950": [
+  "kekompakan",
+  "keselarasan",
+  "kesatuan langkah",
+  "langkah bersama",
+  "kecepatan",
+  "tempo",
+  "derap"
+ ],
  "w:1404975": [
   "kilat",
   "gesit",
@@ -38039,6 +41978,14 @@
   "sebelum waktunya",
   "simpel",
   "dahulu"
+ ],
+ "w:1405000": [
+  "secepatnya",
+  "dengan segera",
+  "lekas",
+  "gesit",
+  "kilat",
+  "cekatan"
  ],
  "w:1405070": [
   "kabar kilat",
@@ -38068,11 +42015,57 @@
   "mundur",
   "melampaui"
  ],
+ "w:1406150": [
+  "ada",
+  "eksis",
+  "berada",
+  "keadaan",
+  "wujud",
+  "adanya",
+  "hadir"
+ ],
+ "w:1406190": [
+  "keberlangsungan",
+  "kelanjutan hidup",
+  "melanjutkan",
+  "berlanjut",
+  "mempertahankan",
+  "lestari",
+  "tetap ada",
+  "bertahan hidup"
+ ],
+ "w:1406230": [],
+ "w:1406660": [
+  "merugi",
+  "kehilangan",
+  "kerusakan",
+  "rugi besar",
+  "tak menguntungkan"
+ ],
+ "w:1406700": [
+  "untung dan rugi",
+  "laba dan rugi",
+  "keuntungan dan kerugian",
+  "rugi laba",
+  "profit dan rugi"
+ ],
+ "w:1406710": [
+  "rusak",
+  "rugi",
+  "kehilangan",
+  "kerusakan parah",
+  "luka"
+ ],
  "w:1406740": [
   "asuransi non-jiwa",
   "asuransi properti",
   "asuransi harta benda",
   "asuransi properti dan kecelakaan"
+ ],
+ "w:1406750": [
+  "rugi",
+  "hilang",
+  "kehilangan uang"
  ],
  "w:1406820": [
   "dusun",
@@ -38183,6 +42176,17 @@
   "surya",
   "mentari"
  ],
+ "w:1408810": [
+  "tumbuk",
+  "menumbuk",
+  "ketuk",
+  "ketik",
+  "tabuh",
+  "tepuk",
+  "suntik",
+  "menyentuh hati",
+  "hantam"
+ ],
  "w:1408900": [
   "pemukul bola",
   "pemain pemukul",
@@ -38216,6 +42220,13 @@
   "pe class",
   "sports",
   "exercise"
+ ],
+ "w:1409390": [
+  "sistematika",
+  "susunan",
+  "kerangka",
+  "tatanan",
+  "organisasi sistem"
  ],
  "w:1409420": [
   "mengalami",
@@ -38361,6 +42372,22 @@
   "berhenti dulu",
   "sabar"
  ],
+ "w:1410770": [
+  "kesiapsiagaan",
+  "posisi",
+  "siaga",
+  "siap siaga",
+  "persiapan"
+ ],
+ "w:1410780": [
+  "perangai",
+  "tabiat",
+  "pembawaan",
+  "kelakuan",
+  "gelagat",
+  "tingkah",
+  "laku"
+ ],
  "w:1411110": [
   "pemberian pinjaman",
   "meminjamkan",
@@ -38392,6 +42419,15 @@
   "keluar kerja",
   "pensiun dini",
   "berhenti"
+ ],
+ "w:1411520": [
+  "anggota",
+  "prajurit",
+  "anggota satuan",
+  "anggota kelompok",
+  "personel",
+  "anggota unit",
+  "awak"
  ],
  "w:1412170": [
   "representasi",
@@ -38425,6 +42461,9 @@
   "kondisi keuangan",
   "situasi keuangan",
   "finansial"
+ ],
+ "w:1412840": [
+  "formosa"
  ],
  "w:1412880": [
   "amat",
@@ -38464,6 +42503,13 @@
   "institut",
   "sekolah tinggi",
   "akademi"
+ ],
+ "w:1413300": [
+  "perusahaan raksasa",
+  "korporasi",
+  "konglomerat",
+  "usaha besar",
+  "badan usaha besar"
  ],
  "w:1413310": [
   "kegembiraan",
@@ -38529,6 +42575,17 @@
   "gerbang utama",
   "pasukan penyerang"
  ],
+ "w:1414050": [
+  "publik",
+  "rakyat",
+  "khalayak",
+  "khalayak ramai",
+  "orang banyak",
+  "masyarakat",
+  "umum",
+  "rakyat jelata",
+  "populer"
+ ],
  "w:1414140": [
   "hadiah besar",
   "hadiah pertama",
@@ -38536,6 +42593,10 @@
   "penghargaan tertinggi",
   "hadiah tertinggi",
   "juara umum"
+ ],
+ "w:1414160": [
+  "menteri kabinet",
+  "para menteri"
  ],
  "w:1414220": [
   "orang banyak",
@@ -38546,6 +42607,16 @@
   "ramai-ramai",
   "berbondong-bondong",
   "banyak"
+ ],
+ "w:1414240": [
+  "berhasil besar",
+  "sukses",
+  "keberhasilan",
+  "kesuksesan besar",
+  "sangat sukses",
+  "sukses luar biasa",
+  "sangat berhasil",
+  "berhasil"
  ],
  "w:1414310": [
   "atlantik",
@@ -38581,6 +42652,12 @@
   "masa salju besar",
   "curah salju lebat"
  ],
+ "w:1414420": [
+  "kemenkeu",
+  "departemen keuangan",
+  "depkeu",
+  "kementrian keuangan"
+ ],
  "w:1414430": [
   "departemen keuangan",
   "kemenkeu",
@@ -38595,6 +42672,22 @@
   "kacang kedelai",
   "kacang soya",
   "kacang soy"
+ ],
+ "w:1414780": [
+  "barley",
+  "gandum",
+  "jewawut",
+  "gandum jelai"
+ ],
+ "w:1414870": [
+  "secara besar-besaran",
+  "besar-besaran",
+  "signifikan",
+  "secara drastis",
+  "secara signifikan",
+  "lebar",
+  "sangat besar",
+  "banyak"
  ],
  "w:1415000": [
   "banget",
@@ -38689,6 +42782,12 @@
   "kapling",
   "tanah kaveling",
   "lahan kaveling"
+ ],
+ "w:1415850": [
+  "sungai kecil",
+  "anak sungai",
+  "kali",
+  "paya"
  ],
  "w:1416230": [
   "tiba",
@@ -38825,6 +42924,14 @@
   "memeriksa",
   "meneliti"
  ],
+ "w:1418480": [
+  "arang kayu"
+ ],
+ "w:1418570": [
+  "c",
+  "unsur karbon",
+  "zat arang"
+ ],
  "w:1418620": [
   "sebentar",
   "ringkas",
@@ -38919,6 +43026,16 @@
   "bertekad",
   "berketetapan hati",
   "pasti"
+ ],
+ "w:1419700": [
+  "patahan bumi",
+  "sesar bumi",
+  "retakan",
+  "dislokasi",
+  "jurang",
+  "celah",
+  "kesenjangan pemikiran",
+  "perbedaan"
  ],
  "w:1419780": [
   "melepaskan harapan",
@@ -39095,6 +43212,11 @@
   "tempatan",
   "domestik"
  ],
+ "w:1421100": [
+  "pengadilan distrik",
+  "pengadilan daerah",
+  "pengadilan tingkat pertama"
+ ],
  "w:1421290": [
   "bagan",
   "skema",
@@ -39102,6 +43224,14 @@
   "peta wilayah",
   "rencana",
   "gambar peta"
+ ],
+ "w:1421320": [
+  "lapisan bumi",
+  "lapisan batuan",
+  "stratum",
+  "formasi batuan",
+  "lapisan",
+  "lapisan geologi"
  ],
  "w:1421360": [
   "daerah",
@@ -39138,6 +43268,14 @@
   "mempersiapkan",
   "mempertahankan"
  ],
+ "w:1422140": [
+  "dirikan",
+  "menyusun",
+  "menegakkan",
+  "membentuk",
+  "membangun hubungan",
+  "meletakkan dasar"
+ ],
  "w:1422230": [
   "buluh",
   "aur",
@@ -39152,6 +43290,12 @@
   "pedang kendo",
   "bilah bambu",
   "pedang latihan bambu"
+ ],
+ "w:1422360": [
+  "enggrang",
+  "jangkungan",
+  "kuda bambu",
+  "kuda mainan"
  ],
  "w:1422400": [
   "kebun bambu",
@@ -39261,6 +43405,9 @@
   "kekuasaan terpusat",
   "pemerintahan sentralistis"
  ],
+ "w:1423550": [
+  "eropa bagian tengah"
+ ],
  "w:1423650": [
   "sltp",
   "sekolah lanjutan tingkat pertama"
@@ -39313,6 +43460,13 @@
   "berhenti",
   "penundaan"
  ],
+ "w:1424530": [
+  "umkm",
+  "usaha kecil menengah",
+  "perusahaan kecil dan menengah",
+  "usaha kecil",
+  "industri kecil dan menengah"
+ ],
  "w:1424550": [
   "sentral",
   "pokok",
@@ -39321,6 +43475,16 @@
   "berpusat",
   "terpusat",
   "orientasi"
+ ],
+ "w:1424820": [
+  "menggugurkan kandungan",
+  "pengguguran",
+  "gugur kandungan",
+  "penghentian kehamilan",
+  "terhenti",
+  "dihentikan",
+  "berhenti",
+  "terputus"
  ],
  "w:1424980": [
   "halaman tengah",
@@ -39349,6 +43513,16 @@
   "pergaulan",
   "koneksi"
  ],
+ "w:1425750": [
+  "perantara",
+  "makelar",
+  "mediator",
+  "calo",
+  "agen",
+  "menengahi",
+  "keagenan",
+  "pialang"
+ ],
  "w:1425790": [
   "sobat",
   "kolega",
@@ -39371,6 +43545,18 @@
   "bergabung menjadi anggota",
   "ikut bergabung",
   "ikut serta"
+ ],
+ "w:1425900": [
+  "menengahi",
+  "penengah",
+  "perantara",
+  "mendamaikan",
+  "perdamaian",
+  "melerai",
+  "juru damai",
+  "arbitrasi",
+  "pelerai",
+  "memediasi"
  ],
  "w:1426090": [
   "akur",
@@ -39436,6 +43622,11 @@
   "otot penutup kerang",
   "aduktor kerang"
  ],
+ "w:1426520": [
+  "catatan kaki",
+  "keterangan tambahan",
+  "penjelasan"
+ ],
  "w:1426530": [
   "atensi",
   "hati-hati",
@@ -39477,6 +43668,66 @@
   "penggemar berat",
   "inti"
  ],
+ "w:1427090": [
+  "karya",
+  "karya sastra",
+  "mengarang",
+  "menulis",
+  "menulis buku",
+  "penulisan",
+  "tulis",
+  "karang"
+ ],
+ "w:1427100": [
+  "hak pengarang",
+  "hak cipta penulis"
+ ],
+ "w:1427110": [
+  "penyusun",
+  "pencipta",
+  "penulis buku",
+  "pengarang buku"
+ ],
+ "w:1427120": [
+  "menulis",
+  "mengarang",
+  "karangan",
+  "tulisan",
+  "karya",
+  "pengarangan",
+  "tulis",
+  "karang"
+ ],
+ "w:1427140": [
+  "karya",
+  "buku karangan",
+  "karangan",
+  "publikasi",
+  "terbitan"
+ ],
+ "w:1427170": [
+  "nabung",
+  "uang tabungan",
+  "celengan",
+  "menyimpan uang",
+  "deposito",
+  "simpan uang"
+ ],
+ "w:1427200": [
+  "menampung air",
+  "menyimpan air",
+  "waduk",
+  "reservoir",
+  "penampung air"
+ ],
+ "w:1427210": [
+  "dam",
+  "tandon",
+  "kolam penampungan",
+  "penampungan air",
+  "reservoir",
+  "embung"
+ ],
  "w:1427220": [
   "simpanan",
   "stok",
@@ -39488,6 +43739,21 @@
   "mengawetkan",
   "cadangan"
  ],
+ "w:1427430": [
+  "sejuta juta",
+  "1000000000000",
+  "gejala",
+  "firasat",
+  "indikasi"
+ ],
+ "w:1427590": [
+  "instansi pemerintah",
+  "badan pemerintah",
+  "jawatan",
+  "lembaga pemerintah",
+  "dinas",
+  "departemen"
+ ],
  "w:1427900": [
   "menempel",
   "merekatkan",
@@ -39498,6 +43764,23 @@
   "pagi-pagi",
   "makan pagi",
   "sarapan pagi"
+ ],
+ "w:1428320": [
+  "surat kabar pagi",
+  "harian pagi",
+  "koran edisi pagi"
+ ],
+ "w:1428420": [
+  "korea selatan",
+  "semenanjung korea",
+  "joseon",
+  "chosun"
+ ],
+ "w:1428450": [],
+ "w:1428470": [
+  "korut",
+  "rrdk",
+  "dprk"
  ],
  "w:1428550": [
   "pagi dan petang",
@@ -39598,6 +43881,23 @@
   "perdamaian perburuhan",
   "konsiliasi perburuhan"
  ],
+ "w:1429340": [
+  "amat",
+  "sekali",
+  "luar biasa",
+  "sungguh-sungguh",
+  "melampaui",
+  "lebih"
+ ],
+ "w:1429410": [
+  "melebihi",
+  "lebih",
+  "berlebih",
+  "kelebihan muatan",
+  "melampaui",
+  "lewat batas",
+  "ekses"
+ ],
  "w:1429700": [
   "mengudara",
   "melesat",
@@ -39656,6 +43956,11 @@
   "pemimpin agama",
   "orang tua"
  ],
+ "w:1430250": [
+  "ayam",
+  "daging unggas",
+  "burung-burung"
+ ],
  "w:1430330": [
   "burung-burung"
  ],
@@ -39692,6 +43997,23 @@
   "di depan",
   "di hadapan",
   "di muka"
+ ],
+ "w:1432330": [
+  "memojokan",
+  "terpojok",
+  "memacu",
+  "menekan",
+  "menghalau masuk"
+ ],
+ "w:1432360": [
+  "pengejaran",
+  "kejar musuh",
+  "menyerang musuh yang lari",
+  "pukulan susulan",
+  "serangan susulan",
+  "pukulan beruntun",
+  "garam di luka",
+  "memperparah"
  ],
  "w:1432410": [
   "menyusul",
@@ -39737,6 +44059,30 @@
   "penghilangan",
   "pemusnahan"
  ],
+ "w:1432680": [
+  "aduh",
+  "sakit sekali",
+  "menyakitkan",
+  "perih",
+  "ngilu",
+  "linu",
+  "pegal",
+  "malu-maluin",
+  "memalukan sekali",
+  "rugi",
+  "berat",
+  "menyakitkan hati"
+ ],
+ "w:1432760": [
+  "menyadari",
+  "sadar sepenuhnya",
+  "benar-benar menyadari",
+  "merasakan",
+  "terasa sekali",
+  "sangat merasakan",
+  "insaf",
+  "merasakan betul"
+ ],
  "w:1432850": [
   "komuter",
   "menghadiri",
@@ -39766,6 +44112,15 @@
   "valuta",
   "uang",
   "alat tukar"
+ ],
+ "w:1433140": [
+  "pergi kerja",
+  "berangkat kerja",
+  "ke kantor",
+  "komuter",
+  "perjalanan kerja",
+  "nglaju",
+  "laju"
  ],
  "w:1433230": [
   "jumlah",
@@ -39804,6 +44159,16 @@
   "satelit telekomunikasi",
   "satelit penyiaran",
   "satelit"
+ ],
+ "w:1433400": [
+  "belanja online",
+  "pesan lewat pos",
+  "penjualan jarak jauh",
+  "mail order",
+  "belanja daring",
+  "penjualan via pos",
+  "penjualan online",
+  "belanja lewat pos"
  ],
  "w:1433460": [
   "pengumuman",
@@ -39847,6 +44212,16 @@
   "murah",
   "berharga murah",
   "ekonomis"
+ ],
+ "w:1434730": [
+  "merosot",
+  "lesu darah",
+  "stagnasi",
+  "kelesuan",
+  "resesi",
+  "anjlok",
+  "rendah",
+  "menggantung"
  ],
  "w:1434920": [
   "menghentikan",
@@ -39992,6 +44367,18 @@
   "presentasi",
   "pemasukan"
  ],
+ "w:1436440": [
+  "menuntut",
+  "gugatan",
+  "mengajukan tuntutan",
+  "tuntutan",
+  "mengadukan",
+  "melapor ke pengadilan",
+  "memperkarakan",
+  "menuntut ke pengadilan",
+  "perkara",
+  "gugatan hukum"
+ ],
  "w:1436540": [
   "derajat",
   "level",
@@ -40001,6 +44388,19 @@
   "kurang lebih",
   "lebih kurang",
   "perkiraan"
+ ],
+ "w:1437260": [
+  "-wi",
+  "-iah",
+  "-ik"
+ ],
+ "w:1437340": [
+  "pas",
+  "layak",
+  "tepat",
+  "serasi",
+  "cocok untuk",
+  "sesuai untuk"
  ],
  "w:1437420": [
   "cocok",
@@ -40096,6 +44496,14 @@
   "keadaan cuaca",
   "kondisi cuaca"
  ],
+ "w:1439090": [
+  "genius",
+  "berbakat",
+  "bakat",
+  "anak berbakat",
+  "orang jenius",
+  "orang berbakat"
+ ],
  "w:1439580": [
   "alamiah",
   "natural",
@@ -40147,6 +44555,27 @@
   "pintu toko",
   "depan pertokoan"
  ],
+ "w:1441080": [
+  "mengubah",
+  "beralih",
+  "mengalihkan",
+  "pergantian",
+  "transformasi",
+  "pengubahan",
+  "perpindahan",
+  "berubah",
+  "titik balik"
+ ],
+ "w:1441120": [
+  "mutasi",
+  "dipindahtugaskan",
+  "pindah kerja",
+  "pindah kantor",
+  "dimutasi",
+  "pemindahan tugas",
+  "transfer kerja",
+  "pindah"
+ ],
  "w:1441390": [
   "bercak",
   "butir",
@@ -40158,6 +44587,16 @@
   "sudut",
   "pungtuasi",
   "buah"
+ ],
+ "w:1441870": [
+  "sampaikan",
+  "memberitahu",
+  "beri tahu",
+  "beritahukan",
+  "mengabarkan",
+  "menyebarkan",
+  "mengajarkan",
+  "menularkan"
  ],
  "w:1442100": [
   "mitos",
@@ -40287,6 +44726,33 @@
   "satuan volume",
   "takaran"
  ],
+ "w:1444610": [
+  "serahkan",
+  "menyerahkan kepada",
+  "memberi",
+  "kasih",
+  "mengasih",
+  "memberikan kepada",
+  "mengalihkan",
+  "oper",
+  "menyeberang",
+  "seberangkan",
+  "memindahkan",
+  "membentang"
+ ],
+ "w:1444650": [
+  "burung migrasi",
+  "burung pengembara"
+ ],
+ "w:1444700": [
+  "ke luar negeri",
+  "pergi ke luar negeri",
+  "bepergian ke luar negeri",
+  "berlayar",
+  "lawatan",
+  "kunjungan ke luar negeri",
+  "perjalanan luar negeri"
+ ],
  "w:1444750": [
   "pencatatan",
   "pendataan",
@@ -40328,6 +44794,11 @@
   "catatan",
   "rekaman",
   "langganan"
+ ],
+ "w:1444880": [
+  "negara sedang berkembang",
+  "negeri berkembang",
+  "negara dunia ketiga"
  ],
  "w:1444950": [
   "ibukota",
@@ -40465,6 +44936,19 @@
   "pisau ukir",
   "bilah"
  ],
+ "w:1446760": [
+  "pulau-pulau",
+  "kepulauan",
+  "daerah",
+  "wilayah"
+ ],
+ "w:1447000": [
+  "lontar",
+  "melontar",
+  "melempari",
+  "buang",
+  "lemparkan"
+ ],
  "w:1447140": [
   "lemparan",
   "melempar",
@@ -40493,6 +44977,9 @@
   "pemungutan"
  ],
  "w:1447440": [],
+ "w:1447560": [
+  "eropa bagian timur"
+ ],
  "w:1447590": [
   "wilayah tokai",
   "tokai",
@@ -40530,6 +45017,19 @@
   "jepun",
   "timur jauh",
   "oriental"
+ ],
+ "w:1448580": [
+  "air hangat",
+  "pemandian",
+  "onsen",
+  "sumber air panas",
+  "pemandian umum",
+  "logam cair"
+ ],
+ "w:1448600": [
+  "uap panas",
+  "kukus",
+  "asap"
  ],
  "w:1448860": [
   "kena",
@@ -40645,6 +45145,13 @@
   "hasil",
   "kesimpulan"
  ],
+ "w:1449570": [
+  "menjawab",
+  "jawab",
+  "menanggapi",
+  "balasan",
+  "membela"
+ ],
  "w:1449670": [
   "unifikasi",
   "penggabungan",
@@ -40675,6 +45182,29 @@
   "pengaturan",
   "kendali"
  ],
+ "w:1449910": [
+  "wistaria",
+  "bunga wisteria",
+  "bunga wistaria"
+ ],
+ "w:1449960": [
+  "berdiskusi",
+  "berdebat",
+  "bermusyawarah",
+  "pembahasan",
+  "perundingan",
+  "membahas",
+  "rapat"
+ ],
+ "w:1449980": [
+  "berdebat",
+  "mendebat",
+  "berdiskusi",
+  "mendiskusikan",
+  "pembahasan",
+  "adu argumen",
+  "membahas"
+ ],
  "w:1450030": [
   "kacang-kacangan",
   "legum",
@@ -40700,6 +45230,14 @@
   "kepala bank",
   "pimpinan bank",
   "manajer ruang belakang panggung"
+ ],
+ "w:1450890": [
+  "pusing kepala",
+  "kepala sakit",
+  "sakit kepala berat",
+  "migrain",
+  "kepala pusing",
+  "pening"
  ],
  "w:1450900": [
   "pikiran",
@@ -40818,6 +45356,16 @@
   "sama-sama",
   "sekutu",
   "pasangan"
+ ],
+ "w:1452410": [
+  "kawan",
+  "rekan seperjuangan",
+  "teman seperjuangan",
+  "sekutu",
+  "sejawat",
+  "seide",
+  "sepemikiran",
+  "sepikiran"
  ],
  "w:1452440": [
   "orang itu",
@@ -40949,6 +45497,11 @@
   "mendapatkan poin",
   "jumlah angka"
  ],
+ "w:1454610": [
+  "suara yang diperoleh",
+  "mendapat suara",
+  "memperoleh suara"
+ ],
  "w:1454670": [
   "teristimewa",
   "secara istimewa",
@@ -40963,6 +45516,14 @@
   "perizinan",
   "hak istimewa",
   "piagam"
+ ],
+ "w:1454850": [
+  "latihan keras",
+  "pelatihan khusus",
+  "pelatihan intensif",
+  "latihan spesial",
+  "gemblengan",
+  "kursus singkat"
  ],
  "w:1455080": [
   "keunikan",
@@ -41013,6 +45574,15 @@
   "berdikari",
   "karakteristik",
   "ciri khas"
+ ],
+ "w:1455870": [
+  "menguasai",
+  "monopolisasi",
+  "eksklusif",
+  "hak eksklusif",
+  "menguasai sendirian",
+  "kuasai",
+  "dimonopoli"
  ],
  "w:1456010": [
   "ciri khas",
@@ -41081,6 +45651,23 @@
   "grup surat kabar",
   "kelompok surat kabar"
  ],
+ "w:1456590": [
+  "tusuk",
+  "menusuk",
+  "sodok",
+  "tikam",
+  "dorongan",
+  "hunjaman"
+ ],
+ "w:1457040": [
+  "dengan tiba-tiba",
+  "secara tiba-tiba",
+  "tahu-tahu",
+  "sekonyong-konyong",
+  "mendadak sekali",
+  "tidak terduga",
+  "tanpa diduga"
+ ],
  "w:1457080": [
   "mendobrak masuk",
   "menyerobot masuk",
@@ -41091,6 +45678,14 @@
   "masuk",
   "terjun",
   "memulai"
+ ],
+ "w:1457100": [
+  "menembus",
+  "terobos",
+  "tembus",
+  "mendobrak",
+  "melewati batas",
+  "melampaui batas"
  ],
  "w:1457730": [
   "bagian dalam",
@@ -41111,6 +45706,10 @@
   "sudut internal",
   "pojok dalam",
   "bagian dalam"
+ ],
+ "w:1457910": [
+  "kabinet pemerintah",
+  "dewan menteri"
  ],
  "w:1458770": [
   "dalam",
@@ -41230,6 +45829,13 @@
   "dua gugur",
   "dua kali mati"
  ],
+ "w:1462040": [
+  "abad 20",
+  "abad keduapuluh",
+  "abad ke dua puluh",
+  "abad xx",
+  "pir jepang"
+ ],
  "w:1463040": [
   "hari kedua ratus dua puluh",
   "220 hari",
@@ -41258,6 +45864,11 @@
   "keluarga dekat",
   "famili"
  ],
+ "w:1463650": [
+  "raga",
+  "jasad",
+  "daging"
+ ],
  "w:1463770": [
   "mentari",
   "surya",
@@ -41281,6 +45892,11 @@
   "bendera negara jepang",
   "bendera hinomaru"
  ],
+ "w:1463970": [
+  "nikkeijin",
+  "jepang",
+  "berdarah jepang"
+ ],
  "w:1464030": [
   "sinar surya",
   "cahaya surya",
@@ -41288,6 +45904,15 @@
   "cahaya mentari",
   "kota nikko",
   "bodhisattwa suryaprabha"
+ ],
+ "w:1464100": [
+  "diari",
+  "agenda",
+  "jurnal harian",
+  "logbook",
+  "buku catatan",
+  "catatan",
+  "diary"
  ],
  "w:1464300": [
   "rencana",
@@ -41365,6 +45990,19 @@
   "telepon",
   "buat"
  ],
+ "w:1465840": [
+  "menjadi menteri",
+  "diangkat menjadi menteri",
+  "masuk ke kabinet"
+ ],
+ "w:1465980": [
+  "menempati",
+  "pindah",
+  "masuk rumah",
+  "mulai tinggal",
+  "menghuni",
+  "pindahan"
+ ],
  "w:1466180": [
   "tawaran",
   "penawaran harga",
@@ -41398,6 +46036,11 @@
   "pemukiman penduduk",
   "memasuki pemukiman",
   "menetap"
+ ],
+ "w:1466820": [
+  "mandi berendam",
+  "berendam air panas",
+  "pemandian"
  ],
  "w:1467150": [
   "mempercayakan",
@@ -41513,6 +46156,9 @@
   "ikan hias",
   "ikan akuarium"
  ],
+ "w:1467960": [
+  "air panas"
+ ],
  "w:1468060": [
   "masa tua",
   "usia lanjut",
@@ -41527,6 +46173,10 @@
   "ujung tahun",
   "penghujung tahun",
   "penghabisan tahun"
+ ],
+ "w:1469320": [
+  "hasrat",
+  "harapan"
  ],
  "w:1469390": [
   "cita-cita",
@@ -41547,6 +46197,48 @@
   "memori",
   "kesadaran"
  ],
+ "w:1469570": [
+  "bakar",
+  "membakar",
+  "berkobar",
+  "menyala-nyala",
+  "membara",
+  "berapi-api",
+  "semangat",
+  "nyala"
+ ],
+ "w:1469640": [
+  "membakar",
+  "terbakar",
+  "bakar",
+  "pembakaran sempurna",
+  "pengapian",
+  "habis-habisan",
+  "berusaha keras",
+  "mengerahkan seluruh tenaga"
+ ],
+ "w:1469650": [
+  "irit bahan bakar",
+  "pemakaian bahan bakar",
+  "penggunaan bensin",
+  "konsumsi bensin",
+  "konsumsi bbm",
+  "efisiensi bbm",
+  "jarak tempuh per liter",
+  "keiritan"
+ ],
+ "w:1469660": [
+  "bbm",
+  "bensin",
+  "bahan bakar minyak",
+  "bakar"
+ ],
+ "w:1470120": [
+  "kecakapan",
+  "keahlian",
+  "kapasitas",
+  "teater noh"
+ ],
  "w:1470370": [
   "kesanggupan",
   "kapasitas",
@@ -41566,6 +46258,10 @@
   "daya pikir",
   "intelek"
  ],
+ "w:1470450": [
+  "kematian otak",
+  "mati batang otak"
+ ],
  "w:1470490": [
   "stroke otak",
   "penyakit stroke",
@@ -41575,6 +46271,15 @@
   "perdarahan di otak",
   "pecah pembuluh darah otak",
   "serangan stroke"
+ ],
+ "w:1470550": [
+  "dalam benak",
+  "ingatan",
+  "dalam pikiran",
+  "pikiran seseorang",
+  "kepala",
+  "otak",
+  "hati"
  ],
  "w:1470600": [
   "tani",
@@ -41742,6 +46447,34 @@
   "mengalami kekalahan",
   "kejatuhan",
   "kemerosotan"
+ ],
+ "w:1472650": [
+  "tinggi",
+  "tinggi tubuh",
+  "perawakan"
+ ],
+ "w:1472700": [
+  "renang gaya punggung",
+  "gaya telentang"
+ ],
+ "w:1472720": [
+  "latar adegan",
+  "latar panggung"
+ ],
+ "w:1472730": [
+  "di belakang",
+  "belakang layar"
+ ],
+ "w:1472800": [
+  "belakang",
+  "punggung badan"
+ ],
+ "w:1472840": [
+  "penyelewengan",
+  "pengkhianatan kepercayaan",
+  "korupsi",
+  "menyalahgunakan kepercayaan",
+  "melanggar kepercayaan"
  ],
  "w:1472850": [
   "nomor baju",
@@ -41911,6 +46644,25 @@
   "memperniagakan",
   "perdagangan barang"
  ],
+ "w:1474620": [
+  "dokter",
+  "profesor",
+  "pakar",
+  "orang pintar",
+  "sarjana",
+  "ilmuwan",
+  "phd"
+ ],
+ "w:1474700": [
+  "ilmu alam",
+  "ilmu pengetahuan alam",
+  "sejarah alamiah",
+  "pengetahuan umum"
+ ],
+ "w:1474720": [
+  "musium",
+  "musea"
+ ],
  "w:1474900": [
   "tak bersalah",
   "orang tidak bersalah",
@@ -41985,6 +46737,32 @@
   "petasan kertas",
   "mercon kertas",
   "bom petasan"
+ ],
+ "w:1475900": [
+  "meledakkan",
+  "ledakkan",
+  "membom",
+  "menghancurkan dengan bahan peledak",
+  "pemboman",
+  "ledak",
+  "penghancuran"
+ ],
+ "w:1475910": [
+  "meletus",
+  "letupan",
+  "ledak",
+  "peledakan",
+  "erupsi",
+  "ledakan amarah",
+  "meledakkan",
+  "ledakan emosi",
+  "ledakan bom",
+  "meluapkan"
+ ],
+ "w:1476080": [
+  "jawawut",
+  "oat",
+  "barli"
  ],
  "w:1476520": [
   "tegalan",
@@ -42086,6 +46864,14 @@
   "rilis",
   "menerbitkan"
  ],
+ "w:1478010": [
+  "serang",
+  "menyerbu",
+  "balas dendam",
+  "menghancurkan",
+  "membasmi",
+  "menaklukkan"
+ ],
  "w:1478190": [
   "cabut",
   "tarik keluar",
@@ -42099,6 +46885,32 @@
   "menguras",
   "mengambil foto",
   "coli"
+ ],
+ "w:1478250": [
+  "hebat",
+  "istimewa",
+  "terbaik",
+  "menonjol sekali",
+  "sangat baik",
+  "sempurna",
+  "luar biasa hebat",
+  "tak tertandingi",
+  "teramat",
+  "jempolan",
+  "prima",
+  "paling unggul"
+ ],
+ "w:1478300": [
+  "fundamental",
+  "radikal sekali",
+  "secara mendasar",
+  "secara drastis",
+  "dari akarnya",
+  "dasar",
+  "menyeluruh",
+  "perombakan total",
+  "total",
+  "besar-besaran"
  ],
  "w:1478440": [
   "meterai",
@@ -42188,6 +47000,15 @@
   "penyesalan diri",
   "menyesali"
  ],
+ "w:1480650": [
+  "melanggar",
+  "melanggar aturan",
+  "foul",
+  "pelanggaran aturan",
+  "kecurangan",
+  "berbuat curang",
+  "pelanggaran hukum"
+ ],
  "w:1480670": [
   "perlawanan",
   "penolakan",
@@ -42215,6 +47036,14 @@
   "pulih",
   "naik kembali",
   "kenaikan"
+ ],
+ "w:1481090": [
+  "memberontak",
+  "berontak",
+  "revolusi",
+  "kerusuhan",
+  "pembelotan",
+  "pemberontak"
  ],
  "w:1481350": [
   "bilah",
@@ -42246,6 +47075,47 @@
   "grafis",
   "seni cetak",
   "reproduksi seni"
+ ],
+ "w:1481550": [
+  "melakukan kejahatan",
+  "berbuat salah",
+  "langgar",
+  "membuat kesalahan",
+  "mengerjakan kejahatan"
+ ],
+ "w:1481570": [
+  "tindak kejahatan",
+  "perbuatan kriminal",
+  "tindak pidana",
+  "kriminal",
+  "aksi kejahatan"
+ ],
+ "w:1481590": [
+  "pidana",
+  "kriminal",
+  "tindak kejahatan",
+  "kriminalitas",
+  "pelanggaran hukum"
+ ],
+ "w:1481610": [
+  "kriminil",
+  "narapidana",
+  "pelanggar hukum",
+  "pelaku"
+ ],
+ "w:1481630": [
+  "kriminal",
+  "tersangka",
+  "pelaku tindak pidana",
+  "pelanggar"
+ ],
+ "w:1481800": [
+  "menjual",
+  "jual",
+  "jualan",
+  "perdagangan",
+  "dijual",
+  "penjualan barang"
  ],
  "w:1482010": [
   "santapan",
@@ -42280,6 +47150,44 @@
   "penafian",
   "membantah"
  ],
+ "w:1483070": [
+  "dia laki-laki",
+  "kekasih",
+  "cowok",
+  "pacar laki-laki",
+  "dirinya"
+ ],
+ "w:1483090": [
+  "kalian",
+  "orang-orang itu",
+  "mereka itu"
+ ],
+ "w:1483100": [
+  "higan",
+  "ekuinoks",
+  "minggu ekuinoks",
+  "upacara higan",
+  "nirvana",
+  "tepi seberang sungai",
+  "dunia seberang",
+  "alam baka",
+  "pantai seberang",
+  "seberang sungai"
+ ],
+ "w:1483140": [
+  "cowok",
+  "pacar laki-laki",
+  "pria",
+  "kekasih pria"
+ ],
+ "w:1483150": [
+  "dia perempuan",
+  "gadis",
+  "cewek",
+  "perempuan itu",
+  "wanita itu",
+  "pacar wanita"
+ ],
  "w:1483240": [
   "pesimistik",
   "keputusasaan",
@@ -42298,6 +47206,12 @@
   "ikrar",
   "sumpah buddha",
   "kaul buddha"
+ ],
+ "w:1483280": [
+  "kisah tragis",
+  "musibah",
+  "kemalangan",
+  "nasib tragis"
  ],
  "w:1483350": [
   "jerit",
@@ -42319,6 +47233,14 @@
   "menyerang",
   "mencerca"
  ],
+ "w:1483420": [
+  "kritikan",
+  "kritisi",
+  "mengkritisi",
+  "mengecam",
+  "kritis",
+  "celaan"
+ ],
  "w:1483430": [
   "kritikal",
   "suka mengkritik",
@@ -42334,6 +47256,10 @@
   "pengkritikan",
   "komentar kritis"
  ],
+ "w:1483520": [
+  "nisbah",
+  "banding"
+ ],
  "w:1483540": [
   "bandingkan",
   "memperbandingkan",
@@ -42342,6 +47268,12 @@
   "berkompetisi",
   "berlomba",
   "mengukur"
+ ],
+ "w:1483640": [
+  "massa jenis",
+  "densitas relatif",
+  "proporsi",
+  "kepentingan"
  ],
  "w:1483680": [
   "nisbah",
@@ -42395,6 +47327,42 @@
   "tidak seperti yang diharapkan",
   "dangkal",
   "badan"
+ ],
+ "w:1484350": [
+  "korban",
+  "luka",
+  "kerusakan parah",
+  "dampak",
+  "derita",
+  "menderita kerugian",
+  "bencana"
+ ],
+ "w:1484370": [
+  "korban kejahatan",
+  "pihak korban",
+  "penderita",
+  "orang yang dirugikan"
+ ],
+ "w:1484410": [
+  "tertuduh",
+  "pihak tergugat",
+  "terdakwa kasus",
+  "yang dituduh"
+ ],
+ "w:1484420": [
+  "terdakwa kasus",
+  "pihak terdakwa",
+  "tergugat",
+  "yang dituduh"
+ ],
+ "w:1484540": [
+  "terkena radiasi",
+  "terpapar radiasi",
+  "korban bom atom",
+  "kena bom",
+  "tertimpa bom",
+  "paparan radiasi",
+  "korban radiasi"
  ],
  "w:1484590": [
   "belanja",
@@ -42512,6 +47480,14 @@
   "tata rias",
   "merawat kecantikan"
  ],
+ "w:1486720": [],
+ "w:1487060": [
+  "hidung meler",
+  "ingusan",
+  "meler",
+  "lendir hidung",
+  "beringus"
+ ],
  "w:1487400": [
   "mesti",
   "harus",
@@ -42619,6 +47595,15 @@
  "w:1488810": [
   "sasaran tembak",
   "tujuan"
+ ],
+ "w:1488840": [
+  "es batu",
+  "bongkahan es"
+ ],
+ "w:1488880": [
+  "glasier",
+  "sungai es",
+  "gletsyer"
  ],
  "w:1489030": [
   "bongkahan es",
@@ -42811,6 +47796,16 @@
   "diperlukan",
   "tidak bisa diabaikan"
  ],
+ "w:1491950": [
+  "krisis ekonomi",
+  "kemerosotan ekonomi",
+  "depresi ekonomi",
+  "lesu",
+  "kelesuan",
+  "ekonomi lesu",
+  "kemunduran ekonomi",
+  "malaise"
+ ],
  "w:1492350": [
   "sial",
   "malang",
@@ -42843,6 +47838,19 @@
   "doubt",
   "unbelief",
   "lack of trust"
+ ],
+ "w:1493120": [
+  "curiga",
+  "ragu",
+  "ragu-ragu",
+  "aneh",
+  "janggal",
+  "kejanggalan",
+  "pertanyaan",
+  "keheranan",
+  "misterius",
+  "patut dicurigai",
+  "tidak jelas"
  ],
  "w:1493700": [
   "defisit",
@@ -42967,6 +47975,48 @@
  "w:1496800": [
   "fuji"
  ],
+ "w:1496840": [
+  "kain tenun",
+  "tekstil kain",
+  "bahan kain"
+ ],
+ "w:1496850": [
+  "lap",
+  "lap dapur",
+  "kain lap",
+  "kain lap piring",
+  "serbet dapur"
+ ],
+ "w:1496870": [
+  "amal",
+  "sumbangan",
+  "bersedekah",
+  "dana",
+  "donasi",
+  "sesajen"
+ ],
+ "w:1497110": [
+  "menyebar",
+  "meluas",
+  "menyebarluaskan",
+  "mempopulerkan",
+  "memasyarakatkan",
+  "tersebar",
+  "populer",
+  "persebaran",
+  "difusi",
+  "sosialisasi"
+ ],
+ "w:1497190": [
+  "standar",
+  "lazim",
+  "wajar",
+  "sederhana",
+  "biasa saja",
+  "kebanyakan",
+  "reguler",
+  "sedang"
+ ],
  "w:1497610": [
   "papa",
   "papi",
@@ -43025,6 +48075,13 @@
   "alat",
   "sarana"
  ],
+ "w:1498740": [
+  "senjata",
+  "mempersenjatai",
+  "angkat senjata",
+  "bersenjata lengkap",
+  "memanggul senjata"
+ ],
  "w:1498880": [
   "ilmu bela diri",
   "seni tempur",
@@ -43043,6 +48100,22 @@
   "paksaan",
   "pemaksaan",
   "kekuatan"
+ ],
+ "w:1499150": [
+  "stage",
+  "teater",
+  "panggung pertunjukan",
+  "latar belakang",
+  "setting",
+  "lakon",
+  "pertunjukan"
+ ],
+ "w:1499160": [
+  "di balik layar",
+  "di belakang panggung",
+  "belakang layar",
+  "panggung belakang",
+  "backstage"
  ],
  "w:1499290": [
   "biro",
@@ -43064,6 +48137,16 @@
   "hunian",
   "kediaman",
   "flat"
+ ],
+ "w:1499430": [
+  "tentara",
+  "satuan tugas",
+  "kesatuan",
+  "batalyon",
+  "korps",
+  "kompi",
+  "detasemen",
+  "satuan militer"
  ],
  "w:1499460": [
   "kepala divisi",
@@ -43177,6 +48260,10 @@
   "hadiah ekstra",
   "bonus hadiah"
  ],
+ "w:1500610": [
+  "judul kecil",
+  "subtajuk"
+ ],
  "w:1500700": [
   "bangkit kembali",
   "hidup kembali",
@@ -43203,6 +48290,47 @@
   "rekonstruksi",
   "pemugaran"
  ],
+ "w:1500750": [
+  "kebangkitan",
+  "pembangunan",
+  "membangun kembali",
+  "memulihkan",
+  "pulih",
+  "bangkit kembali",
+  "renaisans",
+  "restorasi",
+  "pemugaran",
+  "rehabilitasi"
+ ],
+ "w:1500880": [
+  "luas",
+  "kelebaran",
+  "jarak",
+  "keluwesan",
+  "ruang gerak",
+  "variasi"
+ ],
+ "w:1500920": [
+  "lapang",
+  "beragam",
+  "berbagai",
+  "menyeluruh",
+  "luas jangkauannya",
+  "melebar"
+ ],
+ "w:1500940": [
+  "sandang",
+  "kostum",
+  "seragam",
+  "dosis"
+ ],
+ "w:1500970": [
+  "baju",
+  "pakaian sehari-hari",
+  "penampilan",
+  "tata busana",
+  "setelan"
+ ],
  "w:1501020": [
   "keberkahan",
   "hoki",
@@ -43214,6 +48342,54 @@
   "nasib baik",
   "kebaikan"
  ],
+ "w:1501320": [
+  "kombinasi",
+  "campuran",
+  "terpadu",
+  "digabung",
+  "gabung",
+  "senyawa"
+ ],
+ "w:1501350": [
+  "ruwet",
+  "pelik",
+  "berbelit",
+  "berbelit-belit",
+  "kompleksitas",
+  "kerumitan",
+  "complicated"
+ ],
+ "w:1501400": [
+  "banyak",
+  "lebih dari satu",
+  "berganda",
+  "plural"
+ ],
+ "w:1501440": [
+  "salinan",
+  "menyalin",
+  "replika",
+  "menggandakan",
+  "duplikat",
+  "kopi",
+  "tiruan",
+  "reproduksi ulang"
+ ],
+ "w:1501760": [
+  "sang buddha",
+  "budha",
+  "arca budha",
+  "orang mati",
+  "mendiang",
+  "jenazah"
+ ],
+ "w:1501930": [
+  "agama budha",
+  "budha",
+  "buddha",
+  "buddhis",
+  "agama buda"
+ ],
  "w:1501970": [
   "bahasa perancis",
   "perancis",
@@ -43223,6 +48399,13 @@
   "patung sang buddha",
   "arca sang buddha",
   "patung buddhistis"
+ ],
+ "w:1502300": [
+  "prancis",
+  "perancis",
+  "bahasa perancis",
+  "sastra perancis",
+  "teks prancis"
  ],
  "w:1502390": [
   "objek",
@@ -43440,6 +48623,30 @@
   "harmonis",
   "rukun"
  ],
+ "w:1508340": [
+  "baris",
+  "deret",
+  "antrean",
+  "antrian",
+  "urutan",
+  "susunan",
+  "jejeran",
+  "barisan rumah"
+ ],
+ "w:1508350": [
+  "juga",
+  "dan juga",
+  "maupun",
+  "sekaligus",
+  "serta juga"
+ ],
+ "w:1508520": [
+  "berdampingan",
+  "bersanding",
+  "koeksistensi",
+  "paralel",
+  "berjajar"
+ ],
  "w:1508750": [
   "makanan pokok",
   "kebutuhan dasar",
@@ -43581,6 +48788,10 @@
   "kompilasi",
   "pengaturan"
  ],
+ "w:1512070": [
+  "sekeliling",
+  "pinggir"
+ ],
  "w:1512080": [
   "sekitaran",
   "kawasan",
@@ -43630,6 +48841,11 @@
   "menanggapi",
   "sahutan"
  ],
+ "w:1512360": [
+  "pesawat",
+  "jadwal penerbangan",
+  "layanan pos"
+ ],
  "w:1512410": [
   "informasi",
   "pesan",
@@ -43678,6 +48894,42 @@
   "dalam belajar",
   "sedang menuntut ilmu"
  ],
+ "w:1512710": [
+  "kelopak",
+  "fasih",
+  "bekal",
+  "omongan"
+ ],
+ "w:1512830": [
+  "bela",
+  "pembela",
+  "advokasi",
+  "membenarkan",
+  "pembelaan diri"
+ ],
+ "w:1512850": [
+  "ahli hukum",
+  "penasihat hukum",
+  "kuasa hukum",
+  "lawyer",
+  "advokat hukum"
+ ],
+ "w:1513040": [
+  "kefasihan",
+  "fasih",
+  "kepandaian berbicara",
+  "retorika",
+  "cara bicara",
+  "kepiawaian bicara"
+ ],
+ "w:1513060": [
+  "bekal",
+  "nasi kotak",
+  "makan siang",
+  "kotak makan siang",
+  "kotak bekal",
+  "bekal makanan"
+ ],
  "w:1513210": [
   "menggaransi",
   "memastikan",
@@ -43716,6 +48968,12 @@
   "higiene",
   "higienitas"
  ],
+ "w:1513440": [
+  "asuransi jiwa",
+  "garansi produk",
+  "pertanggungan",
+  "proteksi"
+ ],
  "w:1513470": [
   "dana asuransi",
   "uang pertanggungan",
@@ -43723,6 +48981,22 @@
   "santunan asuransi",
   "klaim",
   "manfaat asuransi"
+ ],
+ "w:1513530": [
+  "lindungi",
+  "melindungi",
+  "melestarikan",
+  "penjagaan",
+  "menjaga",
+  "pengayoman",
+  "mengayomi",
+  "proteksi"
+ ],
+ "w:1513680": [
+  "proteksionisme",
+  "perdagangan proteksionis",
+  "proteksi perdagangan",
+  "perlindungan perdagangan"
  ],
  "w:1513700": [
   "menjaga",
@@ -43749,6 +49023,17 @@
   "menjaga"
  ],
  "w:1513790": [],
+ "w:1513940": [
+  "awet",
+  "mengawetkan",
+  "melestarikan",
+  "konservasi",
+  "penyimpanan data",
+  "save",
+  "pemeliharaan",
+  "memelihara",
+  "preservasi"
+ ],
  "w:1513970": [
   "pemilikan",
   "milik",
@@ -43761,6 +49046,17 @@
   "mempertahankan",
   "menjaga",
   "memegang"
+ ],
+ "w:1514140": [
+  "menangkap ikan",
+  "menangkap hewan",
+  "memburu",
+  "meringkus",
+  "menangkap bola"
+ ],
+ "w:1514200": [
+  "penangkap bola",
+  "catcher bisbol"
  ],
  "w:1514320": [
   "melangkah",
@@ -43956,6 +49252,14 @@
   "kiblat",
   "arah hadap"
  ],
+ "w:1517020": [
+  "strategi",
+  "siasat",
+  "upaya",
+  "kiat",
+  "tindakan",
+  "akal"
+ ],
  "w:1517030": [
   "pola",
   "model",
@@ -43987,6 +49291,11 @@
   "prosedur kerja",
   "metode kerja"
  ],
+ "w:1517150": [
+  "peraturan",
+  "aturan",
+  "darma"
+ ],
  "w:1517160": [
   "usul undang-undang",
   "usulan undang-undang",
@@ -44002,6 +49311,11 @@
   "subjek hukum",
   "organisasi hukum",
   "badan korporasi"
+ ],
+ "w:1517380": [
+  "hukum alam",
+  "prinsip",
+  "dalil"
  ],
  "w:1518070": [
   "mendatangi",
@@ -44037,6 +49351,38 @@
   "melawat",
   "sambang"
  ],
+ "w:1518130": [
+  "limpah",
+  "makmur sejahtera",
+  "sejahtera",
+  "kaya raya",
+  "subur",
+  "luas",
+  "kelimpahan",
+  "kemakmuran",
+  "lebih",
+  "banyak",
+  "sangat kaya",
+  "berkecukupan"
+ ],
+ "w:1518150": [
+  "panen besar",
+  "panen",
+  "hasil panen melimpah",
+  "panen berlimpah",
+  "panen bagus"
+ ],
+ "w:1518180": [
+  "kaya akan",
+  "banyak sekali",
+  "limpah",
+  "kelimpahan",
+  "berlimpah ruah",
+  "melimpah ruah",
+  "berlebih",
+  "beraneka",
+  "luas"
+ ],
  "w:1518730": [
   "mengungsi",
   "pengungsi",
@@ -44047,12 +49393,32 @@
   "meninggalkan negara",
   "kabur ke luar negeri"
  ],
+ "w:1519340": [
+  "amuk",
+  "membuat onar",
+  "rusuh",
+  "berbuat rusuh",
+  "brutal",
+  "bertindak brutal",
+  "beringas"
+ ],
  "w:1519460": [
   "serangan",
   "kekerasan",
   "perkosaan",
   "pemukulan",
   "pengeroyokan"
+ ],
+ "w:1519480": [
+  "amuk",
+  "ngebut",
+  "kebut-kebutan",
+  "lepas kontrol",
+  "di luar kendali",
+  "sembrono",
+  "gegabah",
+  "liar",
+  "melaju liar"
  ],
  "w:1519520": [
   "kekacauan",
@@ -44065,6 +49431,16 @@
   "keganasan",
   "kebrutalan",
   "brutalitas"
+ ],
+ "w:1519600": [
+  "geng",
+  "mafia",
+  "gangster",
+  "sindikat",
+  "organisasi kriminal",
+  "kelompok gangster",
+  "organisasi kejahatan",
+  "boryokudan"
  ],
  "w:1519620": [
   "cita-cita",
@@ -44105,6 +49481,14 @@
   "mengelak",
   "menjauhkan"
  ],
+ "w:1520200": [
+  "bertahan",
+  "membela",
+  "pembelaan",
+  "melindungi",
+  "pertahanan negara",
+  "defensif"
+ ],
  "w:1520380": [
   "penangkalan",
   "menangkal",
@@ -44128,12 +49512,20 @@
   "sebelah utara",
   "angin dari utara"
  ],
+ "w:1520750": [
+  "nordik",
+  "eropa bagian utara",
+  "negara-negara nordik"
+ ],
  "w:1520810": [
   "pulau hokkaido",
   "prefektur hokkaido"
  ],
  "w:1520860": [
   "pekin"
+ ],
+ "w:1521200": [
+  "korut"
  ],
  "w:1522150": [
   "kitab",
@@ -44203,6 +49595,10 @@
   "orang tersebut",
   "yang dimaksud"
  ],
+ "w:1523140": [
+  "rak",
+  "kotak buku"
+ ],
  "w:1523150": [
   "penampilan sebenarnya",
   "pertunjukan live",
@@ -44237,6 +49633,11 @@
   "serat goni",
   "serat linen"
  ],
+ "w:1524420": [
+  "rami",
+  "kain linen",
+  "linen rami"
+ ],
  "w:1524440": [
   "obat terlarang",
   "narkotik",
@@ -44250,6 +49651,11 @@
   "adik",
   "adik wanita",
   "saudari"
+ ],
+ "w:1524610": [
+  "lembaran",
+  "buah",
+  "carik"
  ],
  "w:1524630": [
   "jumlah lembaran",
@@ -44294,6 +49700,11 @@
   "setiap sekon",
   "per sekon",
   "tiap sekon"
+ ],
+ "w:1525250": [
+  "bungsu",
+  "anak bontot",
+  "bontot"
  ],
  "w:1525780": [
   "darurat",
@@ -44461,11 +49872,58 @@
   "partai demokrat",
   "demokrat jepang"
  ],
+ "w:1528920": [
+  "orang banyak",
+  "khalayak",
+  "publik",
+  "rakyat jelata",
+  "warga"
+ ],
  "w:1529110": [
   "paham kebangsaan",
   "semangat kebangsaan",
   "paham nasional",
   "kebangsaan"
+ ],
+ "w:1529410": [
+  "bermimpi",
+  "angan",
+  "khayal",
+  "fantasi",
+  "cita",
+  "fana"
+ ],
+ "w:1529420": [
+  "sama sekali tidak",
+  "tidak sedikit pun",
+  "bahkan dalam mimpi",
+  "tak terbayangkan",
+  "tak pernah terpikir",
+  "sekali-kali"
+ ],
+ "w:1529480": [
+  "mengkhayal",
+  "berkhayal",
+  "bermimpi",
+  "melamun",
+  "angan-angan",
+  "impian",
+  "fantasi",
+  "visi",
+  "lamun",
+  "mimpi di siang bolong"
+ ],
+ "w:1529500": [
+  "keasyikan",
+  "terpaku",
+  "tenggelam",
+  "tergila-gila akan",
+  "kecanduan",
+  "larut",
+  "terhanyut",
+  "tergila-gila pada",
+  "fokus",
+  "bermimpi"
  ],
  "w:1529750": [
   "tidak berkaitan",
@@ -44486,6 +49944,14 @@
   "tidak aktif",
   "tidak berguna",
   "tidak berfungsi"
+ ],
+ "w:1529980": [
+  "tak bersalah",
+  "bebas",
+  "bebas murni",
+  "vonis bebas",
+  "dibebaskan",
+  "putusan bebas"
  ],
  "w:1530180": [
   "tidak bersyarat",
@@ -44602,6 +50068,14 @@
   "kismat",
   "suratan"
  ],
+ "w:1532050": [
+  "selamat",
+  "lolos dari kematian",
+  "nyaris mati",
+  "hampir mati",
+  "luput dari maut",
+  "selamat dari maut"
+ ],
  "w:1532160": [
   "arahan",
   "titah",
@@ -44640,6 +50114,18 @@
   "terang dan bayangan",
   "kecerahan dan kegelapan"
  ],
+ "w:1532400": [
+  "terang",
+  "jernih",
+  "lugas",
+  "eksplisit",
+  "nyata",
+  "gampang dimengerti",
+  "mudah dipahami",
+  "terang-benderang",
+  "jelas sekali",
+  "pasti"
+ ],
  "w:1532410": [
   "nyata",
   "terang",
@@ -44651,6 +50137,27 @@
   "kentara",
   "lugas"
  ],
+ "w:1532660": [
+  "pemimpin persekutuan",
+  "kepala",
+  "ketua",
+  "pemuka",
+  "pemimpin aliansi",
+  "negara utama"
+ ],
+ "w:1532670": [
+  "janji",
+  "persekutuan",
+  "aliansi",
+  "kesepakatan",
+  "traktat",
+  "perjanjian",
+  "berikrar",
+  "bersumpah",
+  "pakta persekutuan",
+  "ikatan janji",
+  "kovenan"
+ ],
  "w:1532680": [
   "sahabat karib",
   "kawan karib",
@@ -44660,6 +50167,17 @@
   "kawan setia",
   "sahabat sejati",
   "teman setia"
+ ],
+ "w:1532710": [
+  "sesat",
+  "nyasar",
+  "hilang",
+  "ragu",
+  "tergoda"
+ ],
+ "w:1532790": [
+  "maze",
+  "jalan bercabang"
  ],
  "w:1532860": [
   "suara binatang",
@@ -44717,6 +50235,15 @@
   "perizinan",
   "izin mengemudi",
   "lisensi mengemudi"
+ ],
+ "w:1533200": [
+  "bebas",
+  "dibebaskan",
+  "membebaskan dari",
+  "dispensasi",
+  "keringanan",
+  "bebas biaya",
+  "pengampunan"
  ],
  "w:1533220": [
   "pemberhentian dari jabatan",
@@ -44933,6 +50460,14 @@
   "arah",
   "daya tarik"
  ],
+ "w:1537790": [
+  "sasaran",
+  "sasaran kecaman",
+  "garis depan",
+  "sorotan",
+  "sasaran serangan",
+  "bulan-bulanan"
+ ],
  "w:1537970": [
   "peranan",
   "pekerjaan",
@@ -44960,6 +50495,11 @@
   "bagian",
   "pembagian peran",
   "posisi"
+ ],
+ "w:1538100": [
+  "lebih kurang",
+  "kisaran",
+  "hampir"
  ],
  "w:1538130": [
   "persetujuan",
@@ -45088,6 +50628,36 @@
   "baik",
   "hebat"
  ],
+ "w:1539650": [
+  "berani",
+  "kegagahan",
+  "keperwiraan",
+  "nyali"
+ ],
+ "w:1539660": [
+  "gagah",
+  "perwira",
+  "kesatria",
+  "pemberani",
+  "heroik",
+  "bersemangat tinggi",
+  "penuh semangat"
+ ],
+ "w:1539740": [
+  "berani",
+  "keberanian hati",
+  "kegagahan",
+  "nekat"
+ ],
+ "w:1539800": [
+  "pahlawan pemberani",
+  "jagoan",
+  "ksatria",
+  "satria",
+  "orang berani",
+  "hero",
+  "pendekar"
+ ],
  "w:1539980": [
   "rekan",
   "sobat",
@@ -45147,6 +50717,13 @@
   "perusahaan terbatas",
   "pt"
  ],
+ "w:1541130": [
+  "sekuritas",
+  "saham",
+  "obligasi",
+  "saham dan surat berharga",
+  "surat-surat berharga"
+ ],
  "w:1541240": [
   "elektor",
   "pemilik hak",
@@ -45163,6 +50740,12 @@
   "manjur",
   "aktif",
   "fungsional"
+ ],
+ "w:1541350": [
+  "dinyatakan bersalah",
+  "vonis bersalah",
+  "terbukti bersalah",
+  "salah"
  ],
  "w:1541360": [
   "relawan",
@@ -45242,6 +50825,31 @@
   "kampanye",
   "tur politik"
  ],
+ "w:1542350": [
+  "kementerian pos",
+  "departemen pos dan telekomunikasi",
+  "departemen pos"
+ ],
+ "w:1542380": [
+  "mengepos",
+  "mengirim surat",
+  "mengirimkan lewat pos",
+  "kirim pos",
+  "dikirim lewat pos",
+  "via pos",
+  "pos",
+  "pengeposan",
+  "mengirim"
+ ],
+ "w:1542430": [
+  "pos",
+  "kantor pos jepang"
+ ],
+ "w:1542690": [
+  "surat kabar sore",
+  "harian sore",
+  "koran edisi sore"
+ ],
  "w:1542730": [
   "santapan malam",
   "makan petang",
@@ -45286,6 +50894,17 @@
   "spekulasi",
   "perhitungan"
  ],
+ "w:1543200": [
+  "memperkirakan",
+  "meramalkan",
+  "ramalan",
+  "estimasi",
+  "prakiraan",
+  "dugaan",
+  "menduga",
+  "taksiran",
+  "proyeksi"
+ ],
  "w:1543240": [
   "rancangan",
   "program",
@@ -45327,6 +50946,12 @@
   "pemrograman",
   "berlangganan"
  ],
+ "w:1543910": [
+  "sisa",
+  "lebih",
+  "bersisa",
+  "berlebihan"
+ ],
  "w:1544380": [
   "kesempatan",
   "kemungkinan",
@@ -45354,6 +50979,12 @@
   "partai yang berkuasa",
   "partai politik berkuasa",
   "partai pemegang kekuasaan"
+ ],
+ "w:1544880": [
+  "partai pemerintah dan oposisi",
+  "koalisi dan oposisi",
+  "pemerintah dan oposisi",
+  "partai penguasa dan partai oposisi"
  ],
  "w:1545350": [
   "ringan",
@@ -45384,6 +51015,15 @@
  ],
  "w:1545390": [
   "orang yang dicurigai"
+ ],
+ "w:1545400": [
+  "paras",
+  "wajah",
+  "postur",
+  "sosok",
+  "perawakan",
+  "tampang",
+  "penampakan"
  ],
  "w:1545440": [
   "menerima",
@@ -45458,9 +51098,21 @@
   "kertas formulir",
   "lembaran kertas"
  ],
+ "w:1546380": [
+  "guna",
+  "fungsi",
+  "pemakaian",
+  "manfaat",
+  "tujuan penggunaan"
+ ],
  "w:1546490": [
   "biri-biri",
   "kambing biri-biri"
+ ],
+ "w:1546520": [
+  "daging biri-biri",
+  "domba",
+  "mutton"
  ],
  "w:1546530": [
   "wol domba",
@@ -45472,6 +51124,21 @@
   "pucuk",
   "jarum",
   "pelepah"
+ ],
+ "w:1546610": [
+  "perlu",
+  "butuh",
+  "memakan",
+  "mengharuskan"
+ ],
+ "w:1546670": [
+  "faktor",
+  "penyebab",
+  "sebab",
+  "faktor penyebab",
+  "musabab",
+  "sebab utama",
+  "pemicu"
  ],
  "w:1546680": [
   "permohonan",
@@ -45486,6 +51153,11 @@
   "menagih",
   "mendesak",
   "mengharuskan"
+ ],
+ "w:1546800": [
+  "bagian",
+  "item",
+  "unsur penting"
  ],
  "w:1546830": [
   "permohonan",
@@ -45506,6 +51178,44 @@
   "tenaga yang"
  ],
  "w:1547020": [],
+ "w:1547090": [
+  "menghidupkan",
+  "memberi nafkah",
+  "nafkah",
+  "memelihara anak",
+  "mengasuh",
+  "merawat",
+  "membesarkan anak",
+  "pelihara",
+  "memupuk kebiasaan",
+  "mengembangkan kemampuan",
+  "pulih",
+  "memulihkan"
+ ],
+ "w:1547190": [
+  "latihan",
+  "membina",
+  "mendidik",
+  "mengembangkan",
+  "pengembangan",
+  "kaderisasi",
+  "penggemblengan",
+  "didik",
+  "latih",
+  "bina"
+ ],
+ "w:1547320": [
+  "serakah",
+  "ketamakan",
+  "tamak",
+  "rakus",
+  "kerakusan",
+  "nafsu makan",
+  "ambisi",
+  "keinginan hati",
+  "kemauan",
+  "kemaruk"
+ ],
  "w:1547330": [
   "pingin",
   "pengin",
@@ -45549,6 +51259,11 @@
   "terkena",
   "menuai"
  ],
+ "w:1547460": [
+  "kamar kecil",
+  "ruang mandi",
+  "tempat mandi"
+ ],
  "w:1547710": [
   "berikutnya",
   "selanjutnya",
@@ -45576,6 +51291,28 @@
  "w:1548220": [
   "tahun berikutnya",
   "tahun mendatang"
+ ],
+ "w:1548370": [
+  "mohon",
+  "pinta",
+  "minta tolong",
+  "meminta tolong",
+  "pesan tempat",
+  "mempercayai",
+  "bergantung",
+  "andalkan",
+  "menyerahkan",
+  "percayakan"
+ ],
+ "w:1548390": [
+  "pegangan",
+  "tempat bergantung",
+  "pertolongan",
+  "bantuan",
+  "tumpuan",
+  "harapan",
+  "bisa diandalkan",
+  "kepercayaan"
  ],
  "w:1548550": [
   "gugur",
@@ -45631,6 +51368,22 @@
   "pemenangan tender",
   "penawaran menang"
  ],
+ "w:1549120": [
+  "menyalahgunakan",
+  "salah guna",
+  "pemborosan",
+  "penyelewengan",
+  "penggunaan sembarangan"
+ ],
+ "w:1549130": [
+  "berjejal",
+  "berjejalan",
+  "tidak teratur",
+  "semrawut",
+  "berdiri berjejal",
+  "terlalu banyak calon",
+  "banyak kandidat"
+ ],
  "w:1549460": [
   "faedah",
   "guna",
@@ -45638,6 +51391,15 @@
   "profit",
   "kelebihan",
   "kemaslahatan"
+ ],
+ "w:1549470": [
+  "untung",
+  "profit",
+  "kegunaan",
+  "maslahat",
+  "kepentingan umum",
+  "berkat",
+  "karunia"
  ],
  "w:1549600": [
   "rente"
@@ -45684,6 +51446,34 @@
   "justifikasi",
   "argumentasi",
   "maksud"
+ ],
+ "w:1550190": [
+  "sisi belakang",
+  "sisi lain",
+  "rahasia",
+  "tersembunyi",
+  "dalam",
+  "lapisan",
+  "bawah"
+ ],
+ "w:1550260": [
+  "sogokan",
+  "uang sogok",
+  "dana ilegal",
+  "uang haram",
+  "uang gelap",
+  "sogok"
+ ],
+ "w:1550410": [
+  "sisi balik",
+  "bagian belakang",
+  "belakang",
+  "sisi lain",
+  "balik",
+  "kebalikan",
+  "sebalik",
+  "di balik layar",
+  "bagian dalam"
  ],
  "w:1550770": [
   "lingkungan",
@@ -45758,6 +51548,35 @@
   "perspektif",
   "opini"
  ],
+ "w:1551790": [
+  "luar biasa",
+  "mengagumkan",
+  "gagah",
+  "terhormat",
+  "mulia",
+  "baik sekali",
+  "keren",
+  "patut"
+ ],
+ "w:1551950": [
+  "singkat",
+  "disingkat",
+  "menyingkat",
+  "penyingkatan",
+  "dihilangkan",
+  "ringkasan",
+  "ikhtisar",
+  "taktik"
+ ],
+ "w:1552010": [
+  "sederhana",
+  "ringkas",
+  "tak resmi",
+  "tidak formal",
+  "singkat",
+  "sederhana saja",
+  "praktis"
+ ],
  "w:1552120": [
   "mengucurkan",
   "menumpahkan",
@@ -45801,6 +51620,33 @@
   "pengudaraan",
   "jalur distribusi"
  ],
+ "w:1552530": [
+  "es terapung",
+  "es apung",
+  "gunung es",
+  "bongkah es"
+ ],
+ "w:1552740": [
+  "kuliah di luar negeri",
+  "sekolah di luar negeri",
+  "studi ke luar negeri",
+  "belajar ke luar negeri",
+  "kuliah ke luar negeri",
+  "sekolah ke luar negeri",
+  "studi luar negeri",
+  "belajar luar negeri",
+  "pertukaran pelajar"
+ ],
+ "w:1552750": [
+  "pelajar asing",
+  "siswa asing",
+  "mahasiswa luar negeri",
+  "mahasiswa internasional",
+  "pelajar internasional",
+  "mahasiswa pertukaran",
+  "siswa pertukaran",
+  "siswa luar negeri"
+ ],
  "w:1553120": [
   "wisata",
   "perjalanan jauh",
@@ -45827,6 +51673,11 @@
   "pesawat udara penumpang",
   "pesawat komersial",
   "kapal terbang penumpang"
+ ],
+ "w:1553160": [
+  "pasport",
+  "pas",
+  "dokumen perjalanan"
  ],
  "w:1553170": [
   "melancong",
@@ -45886,6 +51737,26 @@
   "pengurusan",
   "mengelola",
   "menyelesaikan"
+ ],
+ "w:1554470": [
+  "metode pengobatan",
+  "cara pengobatan",
+  "penyembuhan",
+  "perawatan",
+  "metode terapi",
+  "obat"
+ ],
+ "w:1554480": [
+  "perawatan",
+  "pemulihan kesehatan",
+  "penyembuhan",
+  "rawat inap",
+  "istirahat",
+  "dirawat",
+  "berobat",
+  "rehabilitasi",
+  "masa pemulihan",
+  "pengobatan"
  ],
  "w:1554640": [
   "banyaknya",
@@ -45990,6 +51861,14 @@
   "ordo",
   "serupa"
  ],
+ "w:1556100": [
+  "mirip",
+  "serupa",
+  "sama",
+  "persamaan",
+  "analog",
+  "kemiripan bentuk"
+ ],
  "w:1556150": [
   "instruksi",
   "aba-aba",
@@ -46036,6 +51915,11 @@
   "dingin"
  ],
  "w:1557060": [],
+ "w:1557110": [
+  "lemari pendingin",
+  "refrigerator",
+  "lemari dingin"
+ ],
  "w:1557450": [
   "syukur",
   "rasa terima kasih",
@@ -46161,6 +52045,16 @@
   "rangkaian kekalahan",
   "beruntun kalah"
  ],
+ "w:1559870": [
+  "persatuan",
+  "perhimpunan",
+  "serikat",
+  "persekutuan",
+  "uni",
+  "gabungan",
+  "asosiasi",
+  "koalisi"
+ ],
  "w:1559960": [
   "persatuan",
   "persekutuan",
@@ -46253,6 +52147,11 @@
   "rumah jompo",
   "rumah perawatan lansia"
  ],
+ "w:1561290": [
+  "heksagonal",
+  "enam sudut",
+  "bersegi enam"
+ ],
  "w:1561590": [
   "rekaman",
   "rekaman audio",
@@ -46338,6 +52237,14 @@
   "trendi",
   "tren"
  ],
+ "w:1562800": [
+  "teluk kecil"
+ ],
+ "w:1562810": [
+  "pantai",
+  "pesisir",
+  "teluk"
+ ],
  "w:1576060": [
   "dua tahun yang lalu",
   "tahun sebelum tahun kemarin",
@@ -46354,6 +52261,12 @@
   "permanen",
   "selama-lamanya"
  ],
+ "w:1576560": [
+  "faedah",
+  "kegunaan",
+  "profit",
+  "untung"
+ ],
  "w:1576630": [
   "garam meja",
   "nacl",
@@ -46367,6 +52280,9 @@
   "kepahitan",
   "cuek",
   "tidak peduli"
+ ],
+ "w:1576760": [
+  "kekuningan"
  ],
  "w:1576900": [
   "kebisingan",
@@ -46396,6 +52312,11 @@
   "ayo",
   "mari",
   "tidak apa-apa"
+ ],
+ "w:1577300": [
+  "mulut sungai",
+  "kuala",
+  "estuari"
  ],
  "w:1577330": [
   "kebun bunga",
@@ -46430,6 +52351,16 @@
   "tidak ada",
   "meliputi"
  ],
+ "w:1578080": [
+  "keasyikan",
+  "kegembiraan",
+  "keseruan",
+  "rasa senang",
+  "senang",
+  "ketertarikan",
+  "gairah",
+  "keriangan"
+ ],
  "w:1578150": [],
  "w:1578330": [
   "lab",
@@ -46461,6 +52392,16 @@
   "mabuk",
   "jalan"
  ],
+ "w:1578880": [
+  "wangi",
+  "harum semerbak",
+  "gurih",
+  "aroma panggang",
+  "beraroma",
+  "sedap baunya",
+  "menggiurkan",
+  "lezat"
+ ],
  "w:1579090": [
   "dahulu dan sekarang",
   "sekarang dan dulu",
@@ -46484,6 +52425,14 @@
   "dua perempuan bersaudara",
   "saudari sekandung",
   "saudara kandung perempuan"
+ ],
+ "w:1579510": [
+  "berlaku",
+  "memberlakukan",
+  "menerapkan",
+  "melaksanakan",
+  "menjalankan",
+  "implementasi"
  ],
  "w:1579640": [
   "festival tanabata",
@@ -46523,6 +52472,14 @@
   "beban pikiran",
   "beban mental",
   "beban hidup"
+ ],
+ "w:1579980": [
+  "duplikat",
+  "berulang",
+  "rangkap",
+  "ganda",
+  "pengulangan ganda",
+  "dobel"
  ],
  "w:1580350": [
   "dewan tinggi",
@@ -46614,14 +52571,33 @@
   "asing",
   "orang tidak dikenal"
  ],
+ "w:1581490": [
+  "sungai raya",
+  "sungai yang besar",
+  "epos",
+  "kolosal"
+ ],
  "w:1581590": [
   "kanyon"
+ ],
+ "w:1581630": [
+  "ongkos",
+  "berharga"
  ],
  "w:1581710": [
   "siang",
   "pada siang hari",
   "di siang hari",
   "siang bolong"
+ ],
+ "w:1581730": [
+  "tuangkan",
+  "menuang",
+  "siram",
+  "curahkan",
+  "mengalir",
+  "bermuara",
+  "menuangi"
  ],
  "w:1581780": [
   "sarapan pagi",
@@ -46690,6 +52666,15 @@
   "menjual diri",
   "melacur"
  ],
+ "w:1582200": [
+  "di jalan",
+  "sedang di jalan",
+  "di tengah",
+  "di tengah perjalanan",
+  "di sela",
+  "sedang",
+  "pertengahan"
+ ],
  "w:1582310": [
   "intelek",
   "kecerdasan",
@@ -46707,6 +52692,13 @@
  "w:1582600": [
   "baratdaya",
   "arah barat daya"
+ ],
+ "w:1582630": [
+  "samudra antartika",
+  "samudera selatan",
+  "samudera antarktika",
+  "lautan antarktika",
+  "samudra kutub selatan"
  ],
  "w:1582650": [
   "minggu kedua",
@@ -46733,6 +52725,12 @@
   "gerbang masuk",
   "akses masuk"
  ],
+ "w:1583000": [
+  "phd",
+  "dr",
+  "expo",
+  "eksposisi"
+ ],
  "w:1583090": [],
  "w:1583095": [
   "8",
@@ -46749,6 +52747,25 @@
   "diluncurkan",
   "perintisan"
  ],
+ "w:1583320": [
+  "tisu wajah",
+  "sapu tangan kertas",
+  "tisu hidung",
+  "kertas lap hidung",
+  "tissue"
+ ],
+ "w:1583350": [
+  "napas",
+  "nafas hidung",
+  "hembusan napas",
+  "dengus",
+  "dengusan",
+  "napas lewat hidung",
+  "suasana hati seseorang",
+  "gairah",
+  "antusiasme",
+  "kegembiraan"
+ ],
  "w:1583470": [
   "item",
   "artikel",
@@ -46758,6 +52775,13 @@
   "persediaan",
   "genit",
   "rayu"
+ ],
+ "w:1583640": [
+  "suami dan istri",
+  "pasutri",
+  "pasangan",
+  "pasangan menikah",
+  "suami isteri"
  ],
  "w:1583680": [
   "ksatria",
@@ -46783,6 +52807,11 @@
   "surat resmi",
   "arsip resmi",
   "kertas"
+ ],
+ "w:1583870": [
+  "rerata",
+  "seimbang",
+  "mean"
  ],
  "w:1584060": [
   "membungkuskan",
@@ -46867,11 +52896,31 @@
   "madzhab",
   "aliran pemikiran"
  ],
+ "w:1584990": [
+  "kimono musim panas",
+  "kimono katun",
+  "kimono",
+  "jubah mandi"
+ ],
  "w:1585040": [
   "musim semi depan",
   "musim semi berikutnya",
   "musim semi yang akan datang",
   "musim semi tahun berikutnya"
+ ],
+ "w:1585190": [
+  "rumah sakit",
+  "tempat pemulihan",
+  "rumah peristirahatan",
+  "panti rawat",
+  "klinik",
+  "tempat penyembuhan",
+  "rumah perawatan"
+ ],
+ "w:1585230": [
+  "umpamanya",
+  "lazim",
+  "biasa"
  ],
  "w:1585310": [],
  "w:1585315": [
@@ -46880,6 +52929,18 @@
   "jam enam",
   "pukul 6",
   "jam 6"
+ ],
+ "w:1585650": [
+  "kardus",
+  "dos",
+  "boks",
+  "kotak kardus",
+  "peti kemas",
+  "bungkus",
+  "wadah",
+  "gerbong kereta",
+  "kemas",
+  "karton"
  ],
  "w:1586060": [
   "kode sandi",
@@ -46954,12 +53015,39 @@
   "gagasan",
   "pikiran"
  ],
+ "w:1587300": [
+  "sakit",
+  "kesakitan",
+  "nyeri badan",
+  "pegal",
+  "linu",
+  "kesedihan",
+  "luka",
+  "aus",
+  "keausan barang",
+  "busuk",
+  "kebusukan",
+  "kepedihan"
+ ],
  "w:1587310": [
   "jabatan",
   "pangkat",
   "tempat",
   "kondisi",
   "keadaan"
+ ],
+ "w:1587690": [
+  "dorongan",
+  "minat",
+  "gairah",
+  "antusiasme",
+  "ambisi",
+  "tekad",
+  "keinginan",
+  "niat",
+  "kehendak",
+  "keinginan kuat",
+  "kemauan keras"
  ],
  "w:1588120": [
   "menyanyikan",
@@ -46991,6 +53079,17 @@
   "menyorotkan",
   "menjatuhkan bayangan"
  ],
+ "w:1588450": [
+  "dasar",
+  "landasan",
+  "pendukung",
+  "penunjang",
+  "pembuktian",
+  "konfirmasi",
+  "pengukuhan",
+  "bukti pendukung",
+  "sokongan"
+ ],
  "w:1588500": [
   "omset",
   "pemasukan",
@@ -47013,6 +53112,29 @@
   "muatan",
   "pengangkut"
  ],
+ "w:1588660": [
+  "jenius",
+  "bakat",
+  "berbakat",
+  "orang pintar",
+  "kecemerlangan",
+  "anak berbakat",
+  "talenta"
+ ],
+ "w:1588730": [
+  "seleksi",
+  "dipilih",
+  "pemilihan",
+  "memilah",
+  "pilah"
+ ],
+ "w:1588790": [
+  "melindungi",
+  "mendukung",
+  "membantu",
+  "pertolongan",
+  "lindungan"
+ ],
  "w:1588880": [
   "gede",
   "jumbo",
@@ -47024,6 +53146,13 @@
   "berharga",
   "tua",
   "matang"
+ ],
+ "w:1588990": [
+  "laut lepas",
+  "lepas laut",
+  "perairan lepas pantai",
+  "tengah laut",
+  "lepas"
  ],
  "w:1589060": [
   "mengerjakan",
@@ -47077,6 +53206,18 @@
   "cinta",
   "ingat"
  ],
+ "w:1589500": [
+  "turun dari",
+  "keluar dari kendaraan",
+  "mundur dari",
+  "berhenti dari",
+  "menuruni gunung",
+  "turun gunung",
+  "melepaskan",
+  "lengser",
+  "diturunkan",
+  "terbit"
+ ],
  "w:1589590": [
   "selesai",
   "berakhir",
@@ -47112,6 +53253,15 @@
   "balai serbaguna",
   "pusat pertemuan"
  ],
+ "w:1589670": [
+  "memborong",
+  "pemborongan",
+  "penimbunan",
+  "aksi borong barang",
+  "monopoli pasar",
+  "menimbun",
+  "panic buying"
+ ],
  "w:1589730": [
   "belanjaan",
   "barang belanja",
@@ -47130,8 +53280,27 @@
   "harum semerbak",
   "kewangian"
  ],
+ "w:1589830": [
+  "wangi",
+  "berbau harum",
+  "beraroma",
+  "semerbak",
+  "harum semerbak",
+  "mewangi",
+  "mengharum"
+ ],
+ "w:1589840": [
+  "petugas jaga",
+  "pejabat",
+  "bagian",
+  "urusan"
+ ],
  "w:1589900": [
   "waktu musim panas"
+ ],
+ "w:1590145": [
+  "bayang",
+  "refleksi"
  ],
  "w:1590240": [
   "pinjaman",
@@ -47183,6 +53352,11 @@
   "menyeberangi",
   "satu sama lain"
  ],
+ "w:1590760": [
+  "bantaran sungai",
+  "pinggir sungai",
+  "dasar sungai"
+ ],
  "w:1590770": [
   "substitusi",
   "sulih",
@@ -47196,6 +53370,16 @@
   "porsi tambahan",
   "isi lagi",
   "program berikutnya"
+ ],
+ "w:1590860": [
+  "mengaudit",
+  "memeriksa",
+  "pengawasan",
+  "auditing",
+  "pemeriksaan keuangan",
+  "periksa",
+  "audit keuangan",
+  "pengecekan"
  ],
  "w:1591100": [
   "ampuh",
@@ -47228,6 +53412,12 @@
   "memahami",
   "sepakat",
   "menyetujui"
+ ],
+ "w:1591160": [
+  "tanda-tanda",
+  "isyarat",
+  "indikasi",
+  "petunjuk"
  ],
  "w:1591210": [
   "patokan",
@@ -47272,6 +53462,13 @@
   "senjata andalan",
   "as"
  ],
+ "w:1592050": [
+  "imitasi",
+  "kuasi",
+  "pura-pura",
+  "dicurigai",
+  "kepalsuan"
+ ],
  "w:1592250": [
   "pemerintah",
   "tanah kelahiran",
@@ -47305,6 +53502,13 @@
   "kesopanan",
   "kepatutan",
   "wibawa"
+ ],
+ "w:1592510": [
+  "kerumunan orang",
+  "gerombolan",
+  "orang ramai",
+  "rakyat banyak",
+  "publik"
  ],
  "w:1592600": [
   "cap",
@@ -47365,6 +53569,20 @@
   "biri-biri muda",
   "domba kecil"
  ],
+ "w:1593410": [
+  "sesak",
+  "penuh",
+  "ramai sekali",
+  "berjejal",
+  "sibuk",
+  "masuk"
+ ],
+ "w:1593570": [
+  "mengenal",
+  "kenal",
+  "seperti yang anda ketahui",
+  "sudah tahu"
+ ],
  "w:1593610": [
   "lima cincin",
   "cincin lima",
@@ -47379,6 +53597,16 @@
   "mencari ke segala penjuru",
   "mencari ke seluruh penjuru",
   "mencari di segala tempat"
+ ],
+ "w:1593670": [
+  "cari-cari",
+  "mencari-cari",
+  "memburu",
+  "berburu",
+  "geledah",
+  "menelusuri",
+  "merogoh-rogoh",
+  "mengorek"
  ],
  "w:1594060": [
   "kegembiraan",
@@ -47484,6 +53712,12 @@
   "setidak-tidaknya",
   "paling kurang"
  ],
+ "w:1596180": [
+  "pandangan picik",
+  "pikiran dangkal",
+  "pendapat saya",
+  "pandangan saya"
+ ],
  "w:1596210": [
   "terdepan",
   "barisan depan",
@@ -47493,6 +53727,24 @@
   "kepala",
   "garda terdepan"
  ],
+ "w:1596240": [
+  "eksklusif",
+  "pribadi",
+  "khusus untuk",
+  "hanya untuk",
+  "milik pribadi",
+  "pemakaian khusus"
+ ],
+ "w:1596330": [
+  "gejala",
+  "indikasi",
+  "tanda-tanda",
+  "firasat buruk",
+  "isyarat",
+  "pertanda buruk",
+  "petunjuk",
+  "perlambang"
+ ],
  "w:1596380": [
   "kombinasi",
   "penyatuan",
@@ -47501,6 +53753,10 @@
   "keseluruhan",
   "campuran",
   "terintegrasi"
+ ],
+ "w:1596430": [
+  "buyut",
+  "cucu dari cucu"
  ],
  "w:1596570": [
   "terbuka",
@@ -47531,6 +53787,15 @@
   "seingat saya",
   "setahu saya",
   "kalau tak salah"
+ ],
+ "w:1596950": [
+  "tempur",
+  "pertarungan",
+  "pergulatan",
+  "peperangan",
+  "pertikaian",
+  "berkelahi",
+  "bertarung"
  ],
  "w:1597040": [
   "tegak",
@@ -47572,6 +53837,26 @@
   "film singkat",
   "puisi singkat",
   "karya pendek"
+ ],
+ "w:1597540": [
+  "inti utama",
+  "pusat inti",
+  "nukleus",
+  "kernel",
+  "poros",
+  "jantung",
+  "sentral",
+  "sentra",
+  "tulang punggung",
+  "pokok"
+ ],
+ "w:1597620": [
+  "tanda-tanda",
+  "simtom",
+  "indikator",
+  "alamat",
+  "isyarat",
+  "firasat"
  ],
  "w:1597890": [
   "bikin",
@@ -47637,6 +53922,19 @@
   "pegangan tangan",
   "pemegang"
  ],
+ "w:1598800": [
+  "lengkap",
+  "beres",
+  "selaras"
+ ],
+ "w:1598820": [
+  "hentikan",
+  "menahan diri",
+  "membatasi diri",
+  "menginapkan",
+  "menyimpan",
+  "membiarkan"
+ ],
  "w:1599120": [
   "jual beli",
   "niaga",
@@ -47661,6 +53959,23 @@
   "menyerap",
   "membiarkan masuk"
  ],
+ "w:1599290": [
+  "sekutu",
+  "bersekutu",
+  "perserikatan",
+  "persatuan",
+  "uni",
+  "koalisi",
+  "pakta",
+  "beraliansi",
+  "federasi",
+  "serikat"
+ ],
+ "w:1599400": [
+  "baik kembali",
+  "sehat kembali",
+  "kembali normal"
+ ],
  "w:1599430": [
   "kandungan",
   "muatan",
@@ -47668,9 +53983,48 @@
   "dalaman",
   "mata pedang"
  ],
+ "w:1599620": [
+  "umum",
+  "standar",
+  "normal",
+  "lumrah",
+  "setara",
+  "sama",
+  "sederet",
+  "deret",
+  "kelas standar"
+ ],
+ "w:1599640": [
+  "pohon peneduh",
+  "jalan berpohon",
+  "pepohonan",
+  "barisan pohon",
+  "pohon jalan",
+  "jajaran pohon",
+  "pohon"
+ ],
+ "w:1600030": [
+  "harga naik",
+  "naik harga",
+  "menaikkan harga",
+  "kenaikan",
+  "kenaikan upah",
+  "naik gaji",
+  "menaikkan gaji"
+ ],
  "w:1600160": [
   "tarif",
   "ongkos"
+ ],
+ "w:1600170": [
+  "kisaran harga",
+  "rentang",
+  "jangkauan harga",
+  "selisih harga",
+  "fluktuasi",
+  "naik turun harga",
+  "margin harga",
+  "pergerakan harga"
  ],
  "w:1600260": [
   "membiarkan",
@@ -47714,7 +54068,31 @@
   "tingkatkan",
   "perluas"
  ],
+ "w:1600300": [
+  "tumbuh",
+  "kenaikan",
+  "peningkatan",
+  "kemajuan",
+  "meregangkan badan",
+  "peregangan",
+  "geliat",
+  "regangan",
+  "panjang",
+  "memanjang",
+  "daya rentang"
+ ],
  "w:1600430": [],
+ "w:1600720": [
+  "keras",
+  "deras",
+  "berat",
+  "parah"
+ ],
+ "w:1600730": [
+  "bahtera nuh",
+  "kapal nuh",
+  "perahu nuh"
+ ],
  "w:1600780": [
   "seperti diduga",
   "sesuai perkiraan",
@@ -47757,6 +54135,17 @@
   "mempercepat waktu",
   "mempercepat langkah"
  ],
+ "w:1601100": [
+  "gonjang-ganjing",
+  "kerusuhan",
+  "pergolakan",
+  "masalah",
+  "huru-hara",
+  "kehebohan",
+  "suka duka",
+  "naik turun",
+  "ombak"
+ ],
  "w:1601350": [
   "sorak",
   "sorakan",
@@ -47767,6 +54156,15 @@
   "pasrah",
   "panjang umur",
   "kejayaan abadi"
+ ],
+ "w:1601550": [
+  "tukar",
+  "menukar",
+  "tukar-menukar",
+  "imbalan",
+  "sebagai gantinya",
+  "konversi",
+  "ganti"
  ],
  "w:1601890": [
   "terdesak",
@@ -47837,6 +54235,19 @@
   "ibu ayah",
   "ortu"
  ],
+ "w:1602800": [
+  "kapal laut",
+  "sampan",
+  "kapal kecil"
+ ],
+ "w:1603140": [
+  "divisi",
+  "seksi",
+  "unit",
+  "posisi",
+  "tempat tugas",
+  "biro"
+ ],
  "w:1603240": [
   "suntingan",
   "penyusunan",
@@ -47848,6 +54259,21 @@
   "tombak panjang",
   "gagang busur",
   "kereta hias"
+ ],
+ "w:1603460": [
+  "pembantu",
+  "wakil",
+  "ajudan",
+  "pendamping",
+  "mendampingi",
+  "penasehat"
+ ],
+ "w:1603500": [
+  "menjamin",
+  "jamin",
+  "penjamin",
+  "memastikan",
+  "menanggung"
  ],
  "w:1603510": [
   "mengangin-anginkan",
@@ -47915,6 +54341,13 @@
   "tengah-tengah",
   "sentral"
  ],
+ "w:1604480": [
+  "estimasi",
+  "ekspektasi",
+  "potensi",
+  "proyeksi",
+  "rencana"
+ ],
  "w:1604510": [
   "akhir bulan",
   "hari akhir bulan",
@@ -47932,6 +54365,18 @@
   "pandangan ke depan",
   "visi",
   "pandangan jauh"
+ ],
+ "w:1604690": [
+  "besuk",
+  "jenguk",
+  "kunjungan orang sakit",
+  "simpati",
+  "bingkisan",
+  "oleh-oleh",
+  "kartu ucapan cepat sembuh",
+  "tengok",
+  "ucapan simpati",
+  "menengok"
  ],
  "w:1604740": [
   "etnis",
@@ -47983,6 +54428,19 @@
   "minta",
   "tawar"
  ],
+ "w:1605140": [
+  "daftar",
+  "mendaftar",
+  "lamaran",
+  "melamar",
+  "pengajuan",
+  "mengajukan",
+  "aplikasi",
+  "langganan",
+  "tantangan",
+  "usulan",
+  "registrasi"
+ ],
  "w:1605270": [
   "berdasar",
   "berdasar pada",
@@ -48012,6 +54470,16 @@
   "berhenti",
   "pensiun",
   "mengundurkan diri dari jabatan"
+ ],
+ "w:1605680": [
+  "pos surat",
+  "jasa pos",
+  "pelayanan pos",
+  "surat-menyurat",
+  "paket pos",
+  "surat pos",
+  "kiriman",
+  "perposan"
  ],
  "w:1605810": [
   "khalayak",
@@ -48168,6 +54636,16 @@
   "mengejar-ngejar",
   "menyusul"
  ],
+ "w:1609030": [
+  "ceroboh",
+  "gegabah",
+  "tolol",
+  "konyol",
+  "tidak berpikir panjang",
+  "berpikiran pendek",
+  "dungu",
+  "bebal"
+ ],
  "w:1609050": [
   "rapat",
   "himpunan",
@@ -48175,6 +54653,21 @@
   "kerumunan",
   "perhimpunan",
   "kumpul"
+ ],
+ "w:1609060": [
+  "panggilan",
+  "himbauan",
+  "permohonan",
+  "anjuran",
+  "menyerukan",
+  "mengimbau"
+ ],
+ "w:1609070": [
+  "manis",
+  "hidangan manis",
+  "makanan manis",
+  "dessert",
+  "kudapan manis"
  ],
  "w:1609450": [
   "berani",
@@ -48188,6 +54681,9 @@
   "dengan yakin",
   "nekad",
   "dengan nekad"
+ ],
+ "w:1609560": [
+  "jaya"
  ],
  "w:1609630": [
   "kering",
@@ -48205,6 +54701,11 @@
   "secara ekonomi",
   "dari segi ekonomi",
   "bersifat ekonomi"
+ ],
+ "w:1609860": [
+  "keasinan",
+  "asin sekali",
+  "masin"
  ],
  "w:1610200": [
   "multifungsi",
@@ -48237,6 +54738,21 @@
   "isyarat",
   "indikasi",
   "penampakan"
+ ],
+ "w:1610750": [
+  "potong kuku",
+  "alat potong kuku"
+ ],
+ "w:1610970": [
+  "wajah sedih",
+  "muka sedih",
+  "raut wajah menangis",
+  "wajah berlinang air mata"
+ ],
+ "w:1611060": [
+  "jepang dan korea",
+  "jepang-korea selatan",
+  "hubungan jepang-korea"
  ],
  "w:1611200": [
   "mula",
@@ -48282,6 +54798,11 @@
   "hasil seri",
   "imbang"
  ],
+ "w:1612130": [
+  "gelas teh",
+  "cangkir",
+  "mangkuk teh"
+ ],
  "w:1612230": [
   "membuat senang",
   "membuat bahagia",
@@ -48298,14 +54819,35 @@
   "sepanjang jalan",
   "jalanan"
  ],
+ "w:1613100": [
+  "demonstran",
+  "pendemo",
+  "pengunjuk rasa",
+  "massa demo",
+  "massa aksi",
+  "barisan demonstran",
+  "rombongan demonstran"
+ ],
  "w:1613280": [
   "baju"
+ ],
+ "w:1613410": [
+  "menyerahkan",
+  "serah terima",
+  "pengalihan",
+  "penyerahan barang",
+  "pengantaran",
+  "ekstradisi tahanan"
  ],
  "w:1613540": [
   "kabinet oposisi",
   "kabinet alternatif",
   "kabinet paralel",
   "kabinet tandingan"
+ ],
+ "w:1613570": [
+  "gaya renang",
+  "cara berenang"
  ],
  "w:1613600": [
   "kurs mata uang yen",
@@ -48360,6 +54902,13 @@
   "terbitan partai",
   "koran partai",
   "organ partai"
+ ],
+ "w:1614710": [
+  "menang berbalik",
+  "kemenangan comeback",
+  "menang comeback",
+  "kemenangan balik",
+  "bangkit dan menang"
  ],
  "w:1614770": [
   "langkah lambat",
@@ -48452,6 +55001,18 @@
   "tempat pemukul",
   "giliran bat"
  ],
+ "w:1623810": [
+  "devon",
+  "masa devon",
+  "zaman devonian"
+ ],
+ "w:1625500": [
+  "pengerahan pasukan",
+  "mengirim pasukan",
+  "pengiriman tentara",
+  "pengiriman militer",
+  "penempatan pasukan"
+ ],
  "w:1628120": [
   "daun hijau",
   "daun segar",
@@ -48484,6 +55045,16 @@
   "lapangan balap kuda",
   "tempat pacuan kuda"
  ],
+ "w:1630420": [
+  "serangan udara",
+  "pemboman udara",
+  "bom udara",
+  "pengeboman",
+  "pemboman",
+  "mengebom",
+  "membom",
+  "serbuan udara"
+ ],
  "w:1630470": [
   "lagu kebangsaan jepang",
   "lagu kebangsaan",
@@ -48492,6 +55063,14 @@
   "masa kekuasaan kaisar",
   "masa pemerintahan",
   "zaman pemerintahan kaisar"
+ ],
+ "w:1630560": [
+  "laba operasional",
+  "keuntungan biasa",
+  "laba berjalan",
+  "pendapatan biasa",
+  "laba rutin",
+  "keuntungan berjalan"
  ],
  "w:1630600": [
   "pesta seni",
@@ -48511,6 +55090,18 @@
   "departemen pembangunan",
   "kementrian konstruksi",
   "kementrian pembangunan"
+ ],
+ "w:1630930": [
+  "laba turun",
+  "keuntungan menurun",
+  "penurunan keuntungan",
+  "berkurangnya laba",
+  "berkurangnya keuntungan"
+ ],
+ "w:1630950": [
+  "tertangkap tangan",
+  "kepergok",
+  "tangkap tangan"
  ],
  "w:1631190": [
   "pernyataan dalam dengar pendapat",
@@ -48652,6 +55243,24 @@
   "penyembunyian pinjaman macet",
   "penyembunyian kredit bermasalah"
  ],
+ "w:1637350": [
+  "korea",
+  "korsel"
+ ],
+ "w:1638020": [
+  "kejahatan",
+  "semua kejahatan",
+  "aneka kejahatan",
+  "segala keburukan"
+ ],
+ "w:1639860": [
+  "sedikit",
+  "kecil-kecilan",
+  "terbatas",
+  "tipis",
+  "kain kecil",
+  "kain sempit"
+ ],
  "w:1640590": [
   "perintis",
   "pionir",
@@ -48663,6 +55272,28 @@
   "pencetus pertama",
   "pemukim pertama",
   "penemu"
+ ],
+ "w:1641170": [
+  "ragu",
+  "ragu-ragu",
+  "bimbang",
+  "bingung",
+  "kegamangan",
+  "kebimbangan hati",
+  "keragu-raguan",
+  "delusi"
+ ],
+ "w:1641400": [
+  "teluk mexico"
+ ],
+ "w:1641530": [
+  "kacau",
+  "kerusuhan",
+  "ketidakteraturan",
+  "keributan",
+  "kekusutan",
+  "kekacauan pikiran",
+  "kegaduhan"
  ],
  "w:1642900": [
   "penggilapan",
@@ -48728,6 +55359,13 @@
   "keluaran",
   "akibat"
  ],
+ "w:1646170": [
+  "rekor",
+  "catatan pertandingan",
+  "skor",
+  "rekam jejak",
+  "catatan militer"
+ ],
  "w:1646560": [
   "garis meridian",
   "bujur"
@@ -48767,6 +55405,9 @@
   "anjungan",
   "jembatan"
  ],
+ "w:1650500": [
+  "cucu sulung"
+ ],
  "w:1652350": [
   "kota kyoto",
   "prefektur kyoto"
@@ -48779,6 +55420,19 @@
   "pusat pemerintahan negara bagian",
   "pusat pemerintahan provinsi",
   "kota utama provinsi"
+ ],
+ "w:1653880": [
+  "kapolsek",
+  "kapolres",
+  "kepala kantor polisi",
+  "kepala"
+ ],
+ "w:1653890": [
+  "karyawan",
+  "staf kantor",
+  "anggota staf",
+  "pegawai",
+  "personel"
  ],
  "w:1654870": [
   "bola kencang",
@@ -48805,6 +55459,10 @@
   "penginapan",
   "stasiun peristirahatan"
  ],
+ "w:1657120": [
+  "kedalaman",
+  "kedalaman laut"
+ ],
  "w:1657460": [
   "kuil provinsi",
   "kuil negara",
@@ -48812,6 +55470,14 @@
   "kuil yang didukung negara",
   "kuil zaman nara",
   "kuil resmi negara"
+ ],
+ "w:1657500": [
+  "asuransi kesehatan",
+  "bpjs kesehatan"
+ ],
+ "w:1657550": [
+  "museum negara",
+  "museum nasional jepang"
  ],
  "w:1657590": [
   "musim sekarang",
@@ -48844,12 +55510,23 @@
   "tahun akademik sebelumnya",
   "tahun anggaran sebelumnya"
  ],
+ "w:1657910": [
+  "cetak",
+  "hasil cetakan",
+  "mencetak",
+  "percetakan"
+ ],
  "w:1658040": [
   "lereng selatan",
   "sisi selatan",
   "selatan gunung",
   "daerah sanyo",
   "kawasan sanyo"
+ ],
+ "w:1658090": [
+  "setuju",
+  "dukungan penuh",
+  "sokongan"
  ],
  "w:1658330": [
   "menyokong",
@@ -48863,6 +55540,20 @@
  "w:1658480": [
   "lewat setengah",
   "setengah jam lewat"
+ ],
+ "w:1658600": [
+  "mesin penjual otomatis",
+  "penjualan mobil otomatis",
+  "dealer mobil"
+ ],
+ "w:1658750": [
+  "survei",
+  "survey",
+  "investigasi",
+  "penyelidikan",
+  "pencarian fakta",
+  "survei lapangan",
+  "penelitian lapangan"
  ],
  "w:1658760": [
   "adik kandung",
@@ -48939,6 +55630,14 @@
   "cairan amniotik",
   "air amniotik"
  ],
+ "w:1662520": [
+  "pos",
+  "layanan pos",
+  "administrasi pos",
+  "pelayanan pos",
+  "perposan",
+  "pos dan telekomunikasi"
+ ],
  "w:1663330": [
   "tebas bakar",
   "pertanian tebas bakar",
@@ -48954,6 +55653,18 @@
   "sekolah tradisional",
   "sekolah rakyat",
   "sekolah agama kuil"
+ ],
+ "w:1672140": [
+  "buta",
+  "tanpa kritik",
+  "tanpa berpikir kritis",
+  "asal percaya"
+ ],
+ "w:1674130": [
+  "tiket pacuan kuda",
+  "karcis taruhan",
+  "tiket taruhan",
+  "taruhan kuda"
  ],
  "w:1674290": [
   "lapangan pacuan kuda",
@@ -48996,11 +55707,30 @@
   "anggaran suplemen",
   "suplemen anggaran"
  ],
+ "w:1691130": [
+  "saling mengalah",
+  "jalan tengah",
+  "titik temu",
+  "berkompromi",
+  "konsensi"
+ ],
  "w:1691370": [
   "negara independen",
   "negara berdaulat",
   "negara mandiri",
   "negara bebas"
+ ],
+ "w:1692720": [
+  "kotak pemungutan suara",
+  "kotak suara pemilu"
+ ],
+ "w:1693370": [
+  "genggaman terbalik",
+  "memanfaatkan kelemahan lawan",
+  "membalikkan situasi",
+  "tipu daya",
+  "trik curang",
+  "kuncian"
  ],
  "w:1698120": [
   "waktu musim dingin",
@@ -49010,10 +55740,33 @@
   "periode musim dingin",
   "bulan-bulan musim dingin"
  ],
+ "w:1700610": [
+  "anak dan cucu",
+  "generasi mendatang"
+ ],
+ "w:1703820": [
+  "smk",
+  "sekolah vokasi",
+  "akademi",
+  "politeknik",
+  "sekolah keahlian",
+  "kursus keterampilan"
+ ],
  "w:1709230": [
   "beberapa puluh ribu",
   "puluh ribuan",
   "berpuluh-puluh ribu"
+ ],
+ "w:1710250": [
+  "badan pertahanan",
+  "lembaga pertahanan jepang",
+  "kementerian pertahanan"
+ ],
+ "w:1710710": [
+  "ke eropa",
+  "lawatan ke eropa",
+  "perjalanan ke eropa",
+  "mengunjungi eropa"
  ],
  "w:1713980": [
   "berlawanan",
@@ -49022,6 +55775,16 @@
   "berbeda",
   "berbeda tajam",
   "sangat berbeda"
+ ],
+ "w:1717270": [
+  "tembok tanah",
+  "dinding tanah",
+  "pagar tembok"
+ ],
+ "w:1718110": [
+  "pantai danau",
+  "tepian danau",
+  "tepi telaga"
  ],
  "w:1721330": [
   "terakhir",
@@ -49067,6 +55830,24 @@
   "deputi gubernur",
   "letnan gubernur",
   "wagub"
+ ],
+ "w:1742400": [
+  "ultrasonografi",
+  "usg",
+  "ultrasonic",
+  "gelombang suara ultra"
+ ],
+ "w:1742430": [
+  "antarpartai",
+  "lintas fraksi",
+  "bipartisan",
+  "nonpartai",
+  "gabungan partai"
+ ],
+ "w:1742540": [
+  "superkonduktor",
+  "superkonduksi",
+  "superconductivity"
  ],
  "w:1749070": [
   "bersama",
@@ -49134,6 +55915,16 @@
   "istirahat pemulihan",
   "mengistirahatkan diri"
  ],
+ "w:1751200": [
+  "psikis",
+  "psikologis",
+  "batin",
+  "secara mental",
+  "rohani",
+  "rohaniah",
+  "emosi",
+  "jiwa"
+ ],
  "w:1755220": [
   "kota yamagata",
   "prefektur yamagata",
@@ -49154,6 +55945,13 @@
   "musim panas lebih dingin",
   "musim panas di bawah normal",
   "musim panas di bawah rata-rata"
+ ],
+ "w:1758880": [
+  "merendah",
+  "rendah hati",
+  "low profile",
+  "sikap rendah hati",
+  "bersikap merendah"
  ],
  "w:1758930": [
   "menyentuh dasar",
@@ -49235,6 +56033,12 @@
   "fotovoltaik",
   "modul surya"
  ],
+ "w:1789140": [
+  "penyidikan khusus",
+  "investigasi spesial",
+  "satuan investigasi khusus",
+  "tim khusus"
+ ],
  "w:1794400": [
   "busur panah",
   "olahraga panah",
@@ -49262,6 +56066,17 @@
   "soal ini",
   "perihal ini"
  ],
+ "w:1823290": [
+  "penyelidikan",
+  "investigasi lapangan",
+  "menanyai tetangga",
+  "wawancara saksi",
+  "penyelidikan polisi",
+  "door to door",
+  "penyidikan",
+  "menanyai penduduk",
+  "mencari keterangan"
+ ],
  "w:1824520": [
   "kampanye",
   "kampanye pemilihan umum",
@@ -49278,6 +56093,17 @@
   "jimat keberuntungan",
   "maskot keberuntungan",
   "patung pembawa keberuntungan"
+ ],
+ "w:1828070": [
+  "cenderung melemah",
+  "pasar melemah",
+  "melemah",
+  "tren melemah",
+  "kelesuan pasar"
+ ],
+ "w:1829120": [
+  "pinus merah",
+  "pinus"
  ],
  "w:1831060": [
   "berpatroli",
@@ -49306,6 +56132,16 @@
   "wanita muda",
   "gadis penanam"
  ],
+ "w:1849010": [
+  "mencuci sampai bersih",
+  "cuci bersih",
+  "membersihkan",
+  "menyelidiki",
+  "menyelidiki secara tuntas",
+  "mengusut",
+  "mengusut tuntas",
+  "selesai cuci"
+ ],
  "w:1853530": [
   "benar",
   "nyata",
@@ -49316,6 +56152,22 @@
   "mutlak",
   "benar-benar"
  ],
+ "w:1855190": [
+  "pakaian",
+  "dandan",
+  "berdandan",
+  "kostum",
+  "rias",
+  "riasan",
+  "tampilan",
+  "baju"
+ ],
+ "w:1876000": [
+  "badan pelabuhan",
+  "otoritas pelabuhan dan teluk",
+  "kantor pelabuhan",
+  "administrasi pelabuhan"
+ ],
  "w:1877330": [
   "rinci",
   "detail",
@@ -49325,6 +56177,19 @@
   "dengan detail",
   "halus",
   "kecil"
+ ],
+ "w:1879290": [
+  "rawa",
+  "tanah berawa",
+  "rawa-rawa",
+  "lahan rawa",
+  "paya"
+ ],
+ "w:1879300": [
+  "pinggir rawa",
+  "tepi sungai kecil",
+  "pinggiran rawa",
+  "tepi paya"
  ],
  "w:1888100": [],
  "w:1888690": [
@@ -49412,6 +56277,12 @@
   "kiri dari depan",
   "sebelah kiri dari depan"
  ],
+ "w:1913850": [
+  "tabungan kantor pos",
+  "tabungan",
+  "simpanan pos",
+  "bank pos"
+ ],
  "w:1918840": [
   "putusan",
   "vonis",
@@ -49433,6 +56304,12 @@
   "bukan",
   "tanpa",
   "nir"
+ ],
+ "w:1929820": [
+  "tenun",
+  "anyaman",
+  "menenun",
+  "kain"
  ],
  "w:1944790": [
   "bank jepang",
@@ -49485,6 +56362,12 @@
   "lulusan terbaru",
   "alumni baru"
  ],
+ "w:1954200": [
+  "dua helai",
+  "dua keping",
+  "dua buah",
+  "dua"
+ ],
  "w:1955800": [
   "perigi",
   "sumur gali"
@@ -49528,6 +56411,12 @@
   "tangkapan ikan",
   "hasil laut"
  ],
+ "w:1956150": [
+  "kunyomi",
+  "cara baca jepang",
+  "nasihat",
+  "nasehat"
+ ],
  "w:1956170": [
   "kitab sutra",
   "sutra buddha",
@@ -49550,6 +56439,21 @@
   "teknik",
   "penampilan"
  ],
+ "w:1956310": [
+  "sanjungan",
+  "puji",
+  "memuji",
+  "apresiasi",
+  "penghargaan"
+ ],
+ "w:1956440": [
+  "jendral",
+  "panglima",
+  "kepala",
+  "perwira",
+  "pemimpin pasukan",
+  "jenderal besar"
+ ],
  "w:1956530": [
   "ukuran panjang",
   "dimensi",
@@ -49564,6 +56468,30 @@
   "lekas",
   "segera",
   "secepatnya"
+ ],
+ "w:1956680": [
+  "karangan",
+  "tulisan",
+  "ditulis oleh"
+ ],
+ "w:1956720": [
+  "jalur",
+  "lintasan",
+  "arah",
+  "perjalanan",
+  "cara"
+ ],
+ "w:1956920": [
+  "menari",
+  "tari tradisional",
+  "tarian jepang"
+ ],
+ "w:1956930": [
+  "kompleks",
+  "komposit",
+  "jamak",
+  "ganda campuran",
+  "dobel"
  ],
  "w:1956960": [
   "tiada",
@@ -49604,6 +56532,20 @@
   "dibentang",
   "terpasang"
  ],
+ "w:1999080": [
+  "bursa saham tokyo",
+  "tse",
+  "bursa tokyo",
+  "bursa efek"
+ ],
+ "w:2006200": [
+  "perantara",
+  "lewat",
+  "via",
+  "menghiraukan",
+  "menggubris",
+  "ambil pusing"
+ ],
  "w:2007660": [
   "di satu segi",
   "pada satu sisi",
@@ -49611,6 +56553,27 @@
   "satu sisi",
   "satu pihak",
   "satu segi"
+ ],
+ "w:2008380": [
+  "tangani",
+  "atasi",
+  "urus",
+  "hukum",
+  "vonis",
+  "menjatuhkan vonis"
+ ],
+ "w:2009330": [
+  "tanpa ada",
+  "tidak memakai",
+  "dikurangi",
+  "tidak termasuk",
+  "menghilangkan",
+  "meniadakan",
+  "lewati",
+  "melompati",
+  "berturut",
+  "beruntun",
+  "dilewati"
  ],
  "w:2010500": [
   "guatemala",
@@ -49630,6 +56593,10 @@
   "mutlak",
   "tembaga merah"
  ],
+ "w:2022640": [
+  "penjaga",
+  "urutan"
+ ],
  "w:2037700": [
   "pesawat",
   "kapal terbang",
@@ -49645,10 +56612,25 @@
   "perang",
   "taktik"
  ],
+ "w:2069220": [
+  "asli",
+  "sifat",
+  "diri",
+  "apa adanya",
+  "natural",
+  "sederhana"
+ ],
  "w:2078800": [
   "kota osaka",
   "prefektur osaka",
   "wilayah osaka"
+ ],
+ "w:2080720": [
+  "dua",
+  "dua-duanya",
+  "kedua belah",
+  "kedua sisi",
+  "gerbong"
  ],
  "w:2080900": [
   "riwayat",
@@ -49681,11 +56663,43 @@
   "fam",
   "orang"
  ],
+ "w:2133500": [
+  "banyak pengalaman",
+  "berpengalaman luas",
+  "ahli",
+  "terampil",
+  "piawai"
+ ],
+ "w:2134050": [
+  "penyidik polisi",
+  "detektif",
+  "investigator",
+  "reserse",
+  "agen penyidik"
+ ],
  "w:2136180": [
   "mini",
   "kerdil",
   "imut",
   "mikro"
+ ],
+ "w:2142890": [
+  "aneka ragam",
+  "bermacam-macam",
+  "macam-macam",
+  "berbagai jenis",
+  "banyak jenis",
+  "variatif",
+  "aneka",
+  "berbagai macam"
+ ],
+ "w:2144310": [
+  "jurnal",
+  "jurnal penelitian",
+  "majalah ilmiah",
+  "jurnal perkumpulan ilmiah",
+  "berkala ilmiah",
+  "jurnal akademis"
  ],
  "w:2153730": [
   "kerja",
@@ -49702,6 +56716,9 @@
  "w:2164640": [
   "kota fukuoka",
   "prefektur fukuoka"
+ ],
+ "w:2164650": [
+  "kota kawasaki"
  ],
  "w:2164710": [
   "kota shizuoka",
@@ -49756,6 +56773,10 @@
   "seperti semula",
   "seperti masa lalu"
  ],
+ "w:2770680": [
+  "kota nagasaki",
+  "prefektur nagasaki"
+ ],
  "w:2815550": [
   "spesialis",
   "pakar",
@@ -49764,8 +56785,20 @@
   "prajurit",
   "orang terhormat"
  ],
+ "w:2827768": [
+  "kota nara",
+  "prefektur nara"
+ ],
  "w:2834885": [
   "senja"
+ ],
+ "w:2835063": [
+  "talenta",
+  "jenius",
+  "kepandaian",
+  "kecerdasan",
+  "keahlian",
+  "genius"
  ],
  "w:2835808": [
   "ditinggal wafat",
@@ -49773,6 +56806,13 @@
   "kehilangan keluarga",
   "kehilangan orang tercinta",
   "kehilangan akibat kematian"
+ ],
+ "w:2841455": [
+  "hunian",
+  "domisili",
+  "permukiman",
+  "tempat kediaman",
+  "huni"
  ],
  "w:2846738": [
   "apakah",
@@ -49789,6 +56829,12 @@
   "awal",
   "asal mula",
   "pokok pangkal"
+ ],
+ "w:2857381": [
+  "tak",
+  "nggak",
+  "enggak",
+  "tolak"
  ],
  "w:2860987": [
   "pedang",

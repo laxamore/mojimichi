@@ -27360,6 +27360,15 @@
   "bakeshop",
   "bake shop"
  ],
+ "w:1115120": [
+  "unemployed",
+  "jobless person",
+  "drifter",
+  "idler",
+  "loafer",
+  "freeloader",
+  "day laborer"
+ ],
  "w:1150410": [
   "fondness",
   "adoration",
@@ -27488,11 +27497,43 @@
   "shabby",
   "poor"
  ],
+ "w:1152350": [
+  "evil",
+  "wickedness",
+  "corrupt",
+  "unscrupulous",
+  "vices",
+  "immoral",
+  "depravity",
+  "villainy",
+  "dishonesty",
+  "sin",
+  "iniquity",
+  "malpractice"
+ ],
  "w:1152530": [
   "horrible dream",
   "terrible dream",
   "frightening dream",
   "scary dream"
+ ],
+ "w:1152990": [
+  "masterpiece",
+  "climax",
+  "high point",
+  "overwhelming",
+  "impressive",
+  "amazing"
+ ],
+ "w:1153260": [
+  "overwhelming",
+  "overwhelmed",
+  "dominate",
+  "domination",
+  "be overwhelmed",
+  "outclass",
+  "defeat",
+  "awe"
  ],
  "w:1153270": [
   "overpowering",
@@ -27732,6 +27773,25 @@
   "remaining",
   "continuing",
   "even now"
+ ],
+ "w:1155660": [
+  "as before",
+  "as ever",
+  "even now",
+  "yet",
+  "as always",
+  "as it was",
+  "as usual",
+  "still now"
+ ],
+ "w:1155710": [
+  "ask",
+  "requests",
+  "favor",
+  "favour",
+  "order",
+  "entrust",
+  "rely"
  ],
  "w:1155980": [
   "ring",
@@ -27977,6 +28037,16 @@
   "maintaining",
   "improve"
  ],
+ "w:1158470": [
+  "restoration",
+  "reform",
+  "reforms",
+  "renovation",
+  "modernization",
+  "modernisation",
+  "innovation",
+  "restoration of imperial rule"
+ ],
  "w:1158710": [
   "clothing",
   "apparel",
@@ -28050,6 +28120,15 @@
   "lawbreaking",
   "not legal"
  ],
+ "w:1159040": [
+  "portrait of the deceased",
+  "memorial portrait",
+  "memorial photo",
+  "funeral portrait",
+  "funeral photo",
+  "photo of the deceased",
+  "portrait"
+ ],
  "w:1159220": [
   "bones",
   "bone",
@@ -28067,6 +28146,24 @@
   "inherited property",
   "inherited assets",
   "inherited estate"
+ ],
+ "w:1159420": [
+  "bereaved",
+  "bereaved families",
+  "surviving families",
+  "survivors",
+  "family of the victim",
+  "grieving family",
+  "relatives of the deceased",
+  "surviving relatives"
+ ],
+ "w:1159430": [
+  "dead body",
+  "bodies",
+  "corpses",
+  "cadaver",
+  "mortal remains",
+  "dead"
  ],
  "w:1159500": [
   "genes",
@@ -28285,6 +28382,19 @@
   "one fell swoop",
   "single stroke"
  ],
+ "w:1161960": [
+  "piece of rope",
+  "single rope",
+  "usual method",
+  "ordinary means",
+  "ordinary way",
+  "normal method",
+  "usual way",
+  "straightforward",
+  "simple way",
+  "easy way",
+  "standard method"
+ ],
  "w:1162500": [
   "second",
   "flash",
@@ -28321,6 +28431,19 @@
   "seven days",
   "weeklong",
   "one week's"
+ ],
+ "w:1163400": [
+  "with",
+  "along with",
+  "jointly",
+  "at the same time",
+  "simultaneously",
+  "alike",
+  "as one",
+  "all together",
+  "in company",
+  "combined",
+  "same thing"
  ],
  "w:1163570": [
   "first hearing",
@@ -28417,6 +28540,34 @@
   "one notch",
   "notch",
   "stage"
+ ],
+ "w:1164780": [
+  "one piece",
+  "one portion",
+  "one order",
+  "one block",
+  "one item",
+  "one round",
+  "one match",
+  "one bout",
+  "one job",
+  "well now",
+  "alright then",
+  "right then"
+ ],
+ "w:1165000": [
+  "counter for long narrow things",
+  "counter for long objects",
+  "counter for long things",
+  "long narrow things",
+  "long thin objects",
+  "counter for tools",
+  "counter for guns",
+  "counter for tofu",
+  "counter for knives",
+  "counter for servings",
+  "counter for vehicles",
+  "counter"
  ],
  "w:1165220": [
   "first",
@@ -28535,6 +28686,18 @@
   "copy",
   "set"
  ],
+ "w:1166440": [
+  "devotion",
+  "commitment",
+  "one-sidedness",
+  "single-minded",
+  "single-mindedness",
+  "fixation",
+  "exclusively",
+  "wholehearted devotion",
+  "entirely",
+  "obsession"
+ ],
  "w:1166460": [
   "single step",
   "one pace",
@@ -28558,6 +28721,22 @@
   "tends to",
   "inclined to",
   "continually"
+ ],
+ "w:1166710": [
+  "a sheet",
+  "single sheet",
+  "one piece",
+  "one slice",
+  "one page",
+  "1 sheet"
+ ],
+ "w:1166750": [
+  "monolithic",
+  "united",
+  "solid rock",
+  "single rock",
+  "united front",
+  "slab of rock"
  ],
  "w:1166770": [
   "act",
@@ -28755,6 +28934,23 @@
   "right faction",
   "the right"
  ],
+ "w:1171300": [
+  "outer space",
+  "cosmic"
+ ],
+ "w:1171340": [
+  "outer space",
+  "the cosmos",
+  "deep space",
+  "cosmic space"
+ ],
+ "w:1171400": [
+  "astronauts",
+  "cosmonaut",
+  "spaceman",
+  "space traveler",
+  "space traveller"
+ ],
  "w:1171680": [
   "feathers",
   "plumes",
@@ -28812,6 +29008,12 @@
   "rain volume",
   "rain level",
   "rainfall level"
+ ],
+ "w:1172280": [
+  "quern",
+  "stone mortar",
+  "hand mill",
+  "mortars"
  ],
  "w:1172610": [
   "fate",
@@ -28944,6 +29146,17 @@
   "business activities",
   "selling"
  ],
+ "w:1173660": [
+  "affect",
+  "effects",
+  "impacts",
+  "influences",
+  "be influenced",
+  "be affected",
+  "consequence",
+  "repercussion",
+  "repercussions"
+ ],
  "w:1173710": [
   "show up",
   "show",
@@ -28998,6 +29211,13 @@
   "greatness",
   "glorious",
   "brilliance"
+ ],
+ "w:1173990": [
+  "nutrients",
+  "nutrient",
+  "sustenance",
+  "nutritive value",
+  "food value"
  ],
  "w:1174070": [
   "eternal",
@@ -29085,6 +29305,18 @@
   "english studies",
   "english language"
  ],
+ "w:1174680": [
+  "heroes",
+  "heroic",
+  "champion",
+  "legend",
+  "great man",
+  "heroines",
+  "heroic figure",
+  "great figure",
+  "idol",
+  "eroica"
+ ],
  "w:1174760": [
   "natural satellite",
   "artificial satellite",
@@ -29102,6 +29334,26 @@
   "public health"
  ],
  "w:1174970": [],
+ "w:1174980": [
+  "liquefy",
+  "liquify",
+  "liquefying",
+  "liquefied",
+  "liquidize",
+  "liquidise",
+  "condensation",
+  "condense",
+  "become liquid",
+  "turn into liquid",
+  "liquification"
+ ],
+ "w:1175030": [
+  "liquids",
+  "fluid",
+  "fluids",
+  "liquid substance",
+  "liquid form"
+ ],
  "w:1175140": [
   "station",
   "railroad station",
@@ -29150,6 +29402,19 @@
   "standing sexual position",
   "standing position",
   "carry position"
+ ],
+ "w:1175340": [
+  "overwintering",
+  "overwinter",
+  "winter over",
+  "wintering",
+  "spend the winter",
+  "spending the winter",
+  "survive the winter",
+  "surviving winter",
+  "hibernate",
+  "hibernating",
+  "get through the winter"
  ],
  "w:1175570": [
   "ring",
@@ -29335,6 +29600,34 @@
   "saltiness",
   "salt percentage"
  ],
+ "w:1178940": [
+  "unfair",
+  "nasty",
+  "grimy",
+  "grubby",
+  "sneaky",
+  "dishonest",
+  "sloppy",
+  "crude",
+  "shabby",
+  "miserly",
+  "impure",
+  "cheap"
+ ],
+ "w:1178960": [
+  "dirty",
+  "sully",
+  "taint",
+  "smear",
+  "tarnish",
+  "mess up",
+  "get dirty",
+  "besmirch",
+  "foul",
+  "muddy",
+  "desecrate",
+  "shame"
+ ],
  "w:1179010": [
   "corrupt practice",
   "malpractice",
@@ -29342,6 +29635,19 @@
   "venality",
   "fraud",
   "kickback"
+ ],
+ "w:1179040": [
+  "pollute",
+  "contaminate",
+  "polluted",
+  "contaminated",
+  "contaminating",
+  "polluting",
+  "taint",
+  "defilement",
+  "fouling",
+  "adulteration",
+  "environmental pollution"
  ],
  "w:1179810": [
   "reply",
@@ -29406,6 +29712,13 @@
   "enrollment",
   "enlist"
  ],
+ "w:1180040": [
+  "applicants",
+  "candidate",
+  "entrant",
+  "candidates",
+  "entrants"
+ ],
  "w:1180130": [
   "shove",
   "thrust",
@@ -29417,6 +29730,24 @@
   "nerve",
   "pushiness",
   "perseverance"
+ ],
+ "w:1180340": [
+  "break into",
+  "force one's way in",
+  "burgle",
+  "barge in",
+  "force entry",
+  "trespass",
+  "storm in",
+  "burglarize"
+ ],
+ "w:1180470": [
+  "push down",
+  "press down",
+  "be behind schedule",
+  "pressure",
+  "push forward",
+  "seal"
  ],
  "w:1180570": [
   "lateral",
@@ -29564,6 +29895,13 @@
   "bye",
   "so long"
  ],
+ "w:1183450": [
+  "hot springs",
+  "spa",
+  "thermal spring",
+  "thermal springs",
+  "hot bath"
+ ],
  "w:1183510": [
   "temp",
   "degrees",
@@ -29571,6 +29909,13 @@
   "thermal"
  ],
  "w:1183720": [],
+ "w:1183780": [
+  "acoustic",
+  "sound effects",
+  "acoustical",
+  "sonic",
+  "echo"
+ ],
  "w:1183880": [
   "soundman",
   "sound technician",
@@ -29745,6 +30090,21 @@
   "on a temporary basis",
   "if"
  ],
+ "w:1187570": [
+  "injunction",
+  "preliminary injunction",
+  "interim injunction",
+  "provisional measure",
+  "provisional remedy"
+ ],
+ "w:1188220": [
+  "masks",
+  "facade",
+  "façade",
+  "false face",
+  "masquerade",
+  "front"
+ ],
  "w:1188270": [
   "anything",
   "what do you mean",
@@ -29827,6 +30187,16 @@
   "refinement",
   "finishing",
   "conversion"
+ ],
+ "w:1190580": [
+  "join",
+  "membership",
+  "participate",
+  "affiliate",
+  "become a member",
+  "admission",
+  "enrolment",
+  "enrollment"
  ],
  "w:1190710": [
   "ok",
@@ -30003,6 +30373,17 @@
   "chanteuse",
   "diva"
  ],
+ "w:1193320": [
+  "sing",
+  "songs",
+  "vocals",
+  "vocal",
+  "vocal performance",
+  "singing voice",
+  "vocalization",
+  "vocalisation",
+  "song performance"
+ ],
  "w:1193520": [
   "river",
   "waterway",
@@ -30024,6 +30405,18 @@
   "blazes",
   "inferno",
   "burning"
+ ],
+ "w:1193880": [
+  "fires",
+  "blaze",
+  "burning",
+  "inferno",
+  "fire disaster",
+  "conflagrations",
+  "outbreak of fire",
+  "fire accident",
+  "house fire",
+  "flames"
  ],
  "w:1193910": [
   "volcanic mountain"
@@ -30079,6 +30472,9 @@
   "bed of flowers",
   "flower meadow",
   "flower plot"
+ ],
+ "w:1194890": [
+  "pollens"
  ],
  "w:1195250": [
   "luggage",
@@ -30274,6 +30670,14 @@
   "view",
   "painting surface",
   "surface"
+ ],
+ "w:1197810": [
+  "new year card",
+  "greeting card",
+  "new year's cards",
+  "new year greeting card",
+  "new year postcard",
+  "new years card"
  ],
  "w:1198060": [
   "nursing care",
@@ -30543,6 +30947,28 @@
   "gratifying",
   "welcome"
  ],
+ "w:1200020": [
+  "feat",
+  "achievement",
+  "accomplishment",
+  "great achievement",
+  "remarkable achievement",
+  "exploit",
+  "splendid feat",
+  "triumph"
+ ],
+ "w:1200060": [
+  "clear skies",
+  "cloudless sky",
+  "fine weather",
+  "fair weather",
+  "clear sky",
+  "sunny",
+  "cloudless",
+  "bright weather",
+  "nice weather",
+  "clear"
+ ],
  "w:1200120": [
   "comfy",
   "cosy",
@@ -30756,6 +31182,19 @@
   "subsea",
   "floor of the sea"
  ],
+ "w:1201720": [
+  "beachfront",
+  "coast",
+  "shore",
+  "seacoast",
+  "coastline",
+  "shoreline",
+  "sea shore",
+  "waterfront",
+  "oceanfront",
+  "beaches",
+  "littoral"
+ ],
  "w:1201750": [
   "shore",
   "seacoast",
@@ -30832,6 +31271,15 @@
   "open a port",
   "open the port"
  ],
+ "w:1202710": [
+  "hold",
+  "host",
+  "staging",
+  "convening",
+  "held",
+  "organizing",
+  "organising"
+ ],
  "w:1202760": [
   "begin",
   "commence",
@@ -30886,6 +31334,20 @@
   "liberalisation",
   "openness"
  ],
+ "w:1202960": [
+  "open",
+  "kickoff",
+  "opening ceremony",
+  "launch",
+  "begin",
+  "commence",
+  "commencement",
+  "curtain raising",
+  "curtain rise",
+  "rise of the curtain",
+  "season opener",
+  "opening day"
+ ],
  "w:1203020": [
   "level",
   "stairway",
@@ -30928,6 +31390,16 @@
   "sea shell",
   "shell fish"
  ],
+ "w:1203250": [
+  "outdoors",
+  "outside of",
+  "out",
+  "outer",
+  "external",
+  "open air",
+  "elsewhere",
+  "outdoor"
+ ],
  "w:1203260": [
   "elsewhere",
   "also",
@@ -30941,6 +31413,22 @@
   "others",
   "somebody else",
   "other people"
+ ],
+ "w:1203270": [
+  "disconnect",
+  "unbutton",
+  "step away",
+  "take out"
+ ],
+ "w:1203310": [
+  "come off",
+  "come loose",
+  "be out of place",
+  "miss",
+  "be wrong",
+  "deviate",
+  "come undone",
+  "be dislocated"
  ],
  "w:1203380": [
   "surgical department",
@@ -30974,6 +31462,14 @@
   "sales",
   "door-to-door sales",
   "door-to-door selling"
+ ],
+ "w:1203620": [
+  "foreign countries",
+  "abroad",
+  "overseas",
+  "foreign nation",
+  "foreign land",
+  "foreign"
  ],
  "w:1203940": [
   "minister of foreign affairs",
@@ -31162,6 +31658,21 @@
   "fuel for nuclear reactors",
   "atomic fuels"
  ],
+ "w:1205680": [
+  "nuclear armament",
+  "nuclear-armed",
+  "arm with nuclear weapons",
+  "nuclear weapons"
+ ],
+ "w:1205700": [
+  "nuclear weapons",
+  "nukes",
+  "nuke",
+  "nuclear arms",
+  "atomic weapon",
+  "atomic weapons",
+  "nuclear bomb"
+ ],
  "w:1205830": [
   "assured",
   "guaranteed",
@@ -31248,6 +31759,17 @@
   "cabinet conference",
   "ministerial meeting"
  ],
+ "w:1206310": [
+  "cabinet minister",
+  "ministers",
+  "minister",
+  "cabinet member",
+  "cabinet members",
+  "members of the cabinet",
+  "cabinet officials",
+  "government ministers",
+  "cabinet official"
+ ],
  "w:1206470": [
   "reformation",
   "renovation",
@@ -31322,6 +31844,10 @@
   "liberal studies",
   "academic arts",
   "scholarship"
+ ],
+ "w:1206730": [
+  "schools",
+  "schoolhouse"
  ],
  "w:1206820": [
   "studying",
@@ -31570,6 +32096,11 @@
   "print",
   "issuing"
  ],
+ "w:1211140": [
+  "scroll",
+  "reel",
+  "coil"
+ ],
  "w:1211150": [
   "roll",
   "wrap",
@@ -31584,6 +32115,23 @@
   "pull into",
   "absorb"
  ],
+ "w:1211200": [
+  "wrap",
+  "roll up",
+  "wind up",
+  "twist",
+  "curl",
+  "wrap around",
+  "tie",
+  "encircle",
+  "spiral"
+ ],
+ "w:1211250": [
+  "end of the book",
+  "back of the book",
+  "end of a volume",
+  "back of a book"
+ ],
  "w:1211490": [
   "complete",
   "completing",
@@ -31597,6 +32145,39 @@
   "fully",
   "absolute",
   "flawless"
+ ],
+ "w:1211630": [
+  "complete",
+  "completed",
+  "finish",
+  "finished",
+  "done",
+  "end",
+  "accomplishment",
+  "perfect tense",
+  "termination"
+ ],
+ "w:1211860": [
+  "bureaucrats",
+  "officials",
+  "government officials",
+  "civil servant",
+  "civil servants",
+  "official",
+  "officialdom",
+  "public servant",
+  "bureaucratic",
+  "technocrat",
+  "administrator",
+  "state official"
+ ],
+ "w:1212050": [
+  "interfere",
+  "intervene",
+  "meddle",
+  "intrusion",
+  "intervening",
+  "interfering"
  ],
  "w:1212110": [
   "secretary",
@@ -31670,6 +32251,32 @@
   "sentiments",
   "heart"
  ],
+ "w:1212440": [
+  "tactile sensation",
+  "sense of touch",
+  "sensations",
+  "impressions",
+  "textures",
+  "sense",
+  "reaction",
+  "response",
+  "hunch",
+  "tactile feel"
+ ],
+ "w:1212470": [
+  "infect",
+  "infected",
+  "infections",
+  "get infected",
+  "be infected",
+  "contracting",
+  "catch",
+  "transmission",
+  "contamination",
+  "influenced",
+  "be influenced",
+  "contagious"
+ ],
  "w:1212480": [
   "impression",
   "thought",
@@ -31683,6 +32290,52 @@
   "opinions",
   "views",
   "comments"
+ ],
+ "w:1212660": [
+  "familiarity",
+  "getting used to",
+  "being accustomed",
+  "accustomed",
+  "used to",
+  "skill",
+  "practise"
+ ],
+ "w:1212670": [
+  "be used to",
+  "get accustomed to",
+  "become accustomed",
+  "used to",
+  "accustomed",
+  "become skilled",
+  "get used",
+  "be accustomed"
+ ],
+ "w:1212680": [
+  "custom",
+  "practice",
+  "convention",
+  "usage",
+  "tradition",
+  "common practice",
+  "routine",
+  "precedent"
+ ],
+ "w:1212700": [
+  "practice",
+  "customs",
+  "tradition",
+  "habit",
+  "usage",
+  "conventions",
+  "customary practice"
+ ],
+ "w:1212750": [
+  "customs",
+  "usage",
+  "tradition",
+  "practise",
+  "conventions",
+  "routine"
  ],
  "w:1212780": [
   "airing",
@@ -31831,6 +32484,15 @@
   "artificial sweeteners",
   "sweetening agents"
  ],
+ "w:1213610": [
+  "captivity",
+  "detention",
+  "confine",
+  "imprison",
+  "lock up",
+  "held captive",
+  "abduction"
+ ],
  "w:1213650": [
   "company auditor",
   "statutory auditor",
@@ -31843,6 +32505,26 @@
   "audit officer",
   "inspecting officer"
  ],
+ "w:1213660": [
+  "inspectors",
+  "inspect",
+  "monitoring",
+  "supervision",
+  "surveillance",
+  "audit",
+  "investigation",
+  "inspector general"
+ ],
+ "w:1213680": [
+  "watch",
+  "monitor",
+  "guard",
+  "oversight",
+  "patrol"
+ ],
+ "w:1213720": [
+  "supervise"
+ ],
  "w:1213770": [
   "care for",
   "nurse",
@@ -31850,6 +32532,54 @@
   "watch over",
   "tend",
   "mind"
+ ],
+ "w:1213780": [
+  "overlook",
+  "turn a blind eye",
+  "ignore",
+  "ignoring",
+  "disregard",
+  "let pass",
+  "letting pass",
+  "connive",
+  "condone",
+  "pass over",
+  "miss",
+  "neglect"
+ ],
+ "w:1213810": [
+  "care",
+  "caregiving",
+  "caring",
+  "tend",
+  "look after",
+  "care for",
+  "nursing care",
+  "tending"
+ ],
+ "w:1213870": [
+  "female nurse",
+  "nurses",
+  "nursing sister"
+ ],
+ "w:1213990": [
+  "signs",
+  "signpost",
+  "shop sign"
+ ],
+ "w:1214030": [
+  "nurse",
+  "nursing care",
+  "care for the sick",
+  "caring for the sick",
+  "look after",
+  "looking after",
+  "taking care of",
+  "care for",
+  "tend",
+  "tending",
+  "caregiving",
+  "care"
  ],
  "w:1214190": [
   "jurisdiction",
@@ -31881,6 +32611,30 @@
   "executive",
   "management staff",
   "managerial staff"
+ ],
+ "w:1214270": [
+  "simplicity",
+  "convenient",
+  "basic",
+  "handy",
+  "quick",
+  "makeshift"
+ ],
+ "w:1214300": [
+  "simplicity",
+  "frugal",
+  "austere",
+  "unadorned",
+  "spartan",
+  "humble",
+  "plainness"
+ ],
+ "w:1214330": [
+  "simplicity",
+  "easiness",
+  "straightforward",
+  "short",
+  "effortless"
  ],
  "w:1214770": [
   "view",
@@ -31934,6 +32688,23 @@
   "vantage point",
   "frame of reference",
   "way of looking"
+ ],
+ "w:1215230": [
+  "during",
+  "while",
+  "meantime",
+  "in between",
+  "amongst"
+ ],
+ "w:1215240": [
+  "interval",
+  "gap",
+  "break",
+  "while",
+  "moment",
+  "rest",
+  "spare time",
+  "timing"
  ],
  "w:1215320": [
   "fault",
@@ -32032,6 +32803,16 @@
   "relatedness",
   "tie-in",
   "relevancy"
+ ],
+ "w:1216170": [
+  "korea",
+  "rok",
+  "south korean",
+  "korean"
+ ],
+ "w:1216180": [
+  "korean language",
+  "south korean language"
  ],
  "w:1216240": [
   "head",
@@ -32564,6 +33345,20 @@
   "go back home",
   "come home"
  ],
+ "w:1221420": [
+  "belong",
+  "belong to",
+  "affiliation",
+  "membership",
+  "attribute",
+  "attributable",
+  "vesting",
+  "ownership",
+  "return to",
+  "revert",
+  "reverting",
+  "be attributed"
+ ],
  "w:1221520": [
   "soul",
   "psyche",
@@ -32600,6 +33395,20 @@
   "free and easy",
   "easiness",
   "comfort"
+ ],
+ "w:1222140": [
+  "thoughtfulness",
+  "considerateness",
+  "care",
+  "caring",
+  "attentiveness",
+  "anxiety",
+  "apprehension",
+  "concern for others",
+  "mindfulness",
+  "kindness",
+  "regard",
+  "attention"
  ],
  "w:1222170": [
   "clime",
@@ -32647,6 +33456,20 @@
   "limited",
   "few"
  ],
+ "w:1222930": [
+  "before christ",
+  "before the common era"
+ ],
+ "w:1222940": [
+  "travel journal",
+  "travel writing",
+  "travel diary",
+  "travel account",
+  "travel book",
+  "travelog",
+  "travel sketch",
+  "itinerary"
+ ],
  "w:1223010": [
   "rule",
   "limitation",
@@ -32679,6 +33502,24 @@
   "normality",
   "mandatory routine",
   "required routine"
+ ],
+ "w:1223090": [
+  "size",
+  "extent",
+  "magnitude",
+  "dimension",
+  "dimensions",
+  "range",
+  "proportions",
+  "scale of operations",
+  "breadth"
+ ],
+ "w:1223120": [
+  "regulation",
+  "self-discipline",
+  "rule",
+  "orderliness",
+  "code"
  ],
  "w:1223140": [
   "write",
@@ -32793,6 +33634,14 @@
   "ensue",
   "result",
   "be caused"
+ ],
+ "w:1223840": [
+  "indict",
+  "prosecute",
+  "charge",
+  "charges",
+  "be indicted",
+  "accusation"
  ],
  "w:1223850": [
   "draft",
@@ -32976,6 +33825,34 @@
   "talk",
   "exchange of views"
  ],
+ "w:1226310": [
+  "good sign",
+  "auspicious sign",
+  "lucky sign",
+  "favorable sign",
+  "favourable sign",
+  "auspicious omen",
+  "good portent",
+  "happy omen",
+  "propitious sign",
+  "good luck",
+  "sign of good luck",
+  "omen"
+ ],
+ "w:1226320": [
+  "happy news",
+  "glad tidings",
+  "good tidings",
+  "great news",
+  "welcome news",
+  "joyful news",
+  "favorable news",
+  "favourable news",
+  "fortunate news",
+  "good report",
+  "good word",
+  "positive news"
+ ],
  "w:1226630": [
   "patron",
   "buyer",
@@ -33123,6 +34000,20 @@
   "rival",
   "turn to",
   "call for"
+ ],
+ "w:1228260": [
+  "breathe",
+  "draw in",
+  "suck in"
+ ],
+ "w:1228330": [
+  "absorb",
+  "absorbing",
+  "soak up",
+  "take in",
+  "assimilation",
+  "merger",
+  "uptake"
  ],
  "w:1228450": [
   "court",
@@ -33534,6 +34425,50 @@
   "occupancy",
   "inhabiting"
  ],
+ "w:1231950": [
+  "large sum",
+  "huge amount",
+  "enormous amount",
+  "vast sum",
+  "large amount",
+  "fortune",
+  "huge sum of money"
+ ],
+ "w:1232030": [
+  "macro",
+  "big-picture",
+  "global",
+  "overall",
+  "large-scale",
+  "broad-based"
+ ],
+ "w:1232090": [
+  "giants",
+  "titan",
+  "colossus",
+  "giant of a man"
+ ],
+ "w:1232170": [
+  "giant body",
+  "big body",
+  "large body",
+  "massive body",
+  "great bulk",
+  "bulk",
+  "huge frame",
+  "massive frame"
+ ],
+ "w:1232180": [
+  "giant",
+  "massive",
+  "colossal",
+  "immense",
+  "vast",
+  "mammoth",
+  "tremendous",
+  "large",
+  "big"
+ ],
  "w:1232870": [
   "let",
   "authorize",
@@ -33719,6 +34654,16 @@
   "co-prosper",
   "mutual benefit"
  ],
+ "w:1234400": [
+  "co-sponsorship",
+  "cosponsor",
+  "co-sponsor",
+  "co-host",
+  "cohost",
+  "co-hosting",
+  "jointly host",
+  "joint organization"
+ ],
  "w:1234550": [
   "communist political party",
   "communist organization",
@@ -33887,6 +34832,19 @@
   "pressure",
   "obligation"
  ],
+ "w:1236660": [
+  "dread",
+  "worry",
+  "apprehension"
+ ],
+ "w:1236690": [
+  "scary",
+  "fearful",
+  "horrible",
+  "awful",
+  "frightful",
+  "fearsome"
+ ],
  "w:1236900": [
   "educate",
   "train",
@@ -33996,6 +34954,57 @@
   "liaison",
   "middleman"
  ],
+ "w:1237820": [
+  "thorax",
+  "chests",
+  "chest area",
+  "emotions",
+  "feeling",
+  "inner feelings",
+  "soul",
+  "heart and mind",
+  "bosoms",
+  "breast area"
+ ],
+ "w:1237870": [
+  "bosom",
+  "neckline",
+  "upper chest",
+  "front of chest",
+  "décolletage",
+  "decolletage",
+  "collar area",
+  "chest area",
+  "pit of stomach",
+  "epigastric region"
+ ],
+ "w:1237950": [
+  "heart",
+  "mind",
+  "feelings",
+  "inner thoughts",
+  "thoughts",
+  "intentions",
+  "true feelings",
+  "innermost feelings",
+  "inner feelings",
+  "bosom",
+  "state of mind",
+  "heart of hearts"
+ ],
+ "w:1237980": [
+  "thorax",
+  "chest area",
+  "chest region",
+  "thoracic region",
+  "thoracic",
+  "breast area",
+  "bust",
+  "bosom",
+  "chest cavity",
+  "pectoral region",
+  "upper chest"
+ ],
  "w:1238260": [
   "show biz",
   "showbiz",
@@ -34007,6 +35016,23 @@
   "event",
   "entertainment",
   "theatre"
+ ],
+ "w:1238410": [
+  "interests",
+  "interested",
+  "fascination"
+ ],
+ "w:1238610": [
+  "echo",
+  "ring",
+  "ring out",
+  "resonate",
+  "sound",
+  "affect",
+  "impress",
+  "echo through",
+  "be echoed",
+  "resound through"
  ],
  "w:1239380": [
   "sector",
@@ -34281,6 +35307,53 @@
   "connection",
   "insider"
  ],
+ "w:1241810": [
+  "muscles",
+  "muscular",
+  "musculature",
+  "muscle tissue",
+  "brawn"
+ ],
+ "w:1241850": [
+  "urgent",
+  "emergency situation",
+  "pressing",
+  "crisis",
+  "immediate",
+  "exigency",
+  "emergencies",
+  "urgently",
+  "critical",
+  "acute"
+ ],
+ "w:1241880": [
+  "nervous",
+  "tense",
+  "tenseness",
+  "be nervous",
+  "get nervous",
+  "nerves",
+  "jitters",
+  "anxiety",
+  "pressure",
+  "stressed",
+  "friction",
+  "muscle tension"
+ ],
+ "w:1241910": [
+  "close",
+  "tight",
+  "closely",
+  "tight-knit",
+  "close-knit",
+  "intimate",
+  "compact",
+  "dense",
+  "firm",
+  "rigorous",
+  "tightness",
+  "close relationship"
+ ],
  "w:1242130": [
   "nearby",
   "close by",
@@ -34352,6 +35425,13 @@
  "w:1243040": [
   "metals",
   "metallic"
+ ],
+ "w:1243290": [
+  "banking",
+  "lending",
+  "money market",
+  "finances",
+  "money circulation"
  ],
  "w:1243300": [
   "bank",
@@ -34568,6 +35648,18 @@
   "practical",
   "real"
  ],
+ "w:1245280": [
+  "vacant",
+  "hollow",
+  "void",
+  "vacancy",
+  "blank"
+ ],
+ "w:1245290": [
+  "skies",
+  "heaven",
+  "firmament"
+ ],
  "w:1245470": [
   "feeling",
   "vibe",
@@ -34603,6 +35695,16 @@
   "blank field"
  ],
  "w:1246850": [],
+ "w:1246860": [
+  "rakes",
+  "garden rake",
+  "leaf rake",
+  "lucky rake",
+  "decorative rake",
+  "pitchfork",
+  "forks",
+  "hand rake"
+ ],
  "w:1247250": [
   "king",
   "lord"
@@ -34618,6 +35720,15 @@
   "emperor",
   "lord",
   "potentate"
+ ],
+ "w:1247320": [
+  "reign",
+  "rule",
+  "dominate",
+  "domination",
+  "reign over",
+  "rule over",
+  "control"
  ],
  "w:1247410": [
   "instructions",
@@ -34723,6 +35834,20 @@
   "soldiers",
   "military troops"
  ],
+ "w:1249230": [
+  "counties",
+  "districts",
+  "rural district",
+  "shire"
+ ],
+ "w:1249250": [
+  "rural district",
+  "rural area",
+  "county",
+  "countryside",
+  "rural areas",
+  "district"
+ ],
  "w:1249370": [
   "section chief",
   "unit chief",
@@ -34734,6 +35859,20 @@
   "section manager",
   "chief"
  ],
+ "w:1249420": [
+  "slope",
+  "tip over",
+  "devote",
+  "dedicate",
+  "focus on",
+  "put into",
+  "pour",
+  "waste",
+  "drain",
+  "bring to ruin",
+  "drink up",
+  "cant"
+ ],
  "w:1249470": [
   "leaning",
   "disposition",
@@ -34743,6 +35882,20 @@
   "tide",
   "drift",
   "direction"
+ ],
+ "w:1249550": [
+  "devote",
+  "devotion",
+  "dedicate",
+  "dedication",
+  "concentrate",
+  "concentration",
+  "focus",
+  "focusing",
+  "pour into",
+  "commit",
+  "commitment",
+  "apply oneself"
  ],
  "w:1249900": [
   "big brother",
@@ -34847,6 +36000,20 @@
   "bounty",
   "gift"
  ],
+ "w:1250480": [
+  "bestow",
+  "grant",
+  "give charity",
+  "give alms",
+  "have mercy on",
+  "favor",
+  "favour",
+  "donate",
+  "provide",
+  "bless with",
+  "show pity",
+  "show kindness"
+ ],
  "w:1250700": [
   "respect",
   "venerate",
@@ -34855,6 +36022,48 @@
   "admire",
   "pay respect to",
   "pay homage to"
+ ],
+ "w:1250720": [
+  "reverence",
+  "esteem",
+  "regard",
+  "deference",
+  "homage",
+  "veneration",
+  "admiration",
+  "respects",
+  "respectfulness",
+  "tribute",
+  "honoring",
+  "honouring"
+ ],
+ "w:1250730": [
+  "avoid",
+  "avoidance",
+  "shun",
+  "keep away from",
+  "steer clear of",
+  "keep at a distance",
+  "stay away from",
+  "shy away",
+  "keep one's distance",
+  "keep away",
+  "dislike",
+  "intentionally walk"
+ ],
+ "w:1250800": [
+  "respect for the elderly",
+  "respect for elders",
+  "respect for the old",
+  "respecting the elderly",
+  "respecting the aged",
+  "honoring the elderly",
+  "honouring the elderly",
+  "reverence for the aged",
+  "respect for old people",
+  "respect for seniors",
+  "respect the aged",
+  "elder respect"
  ],
  "w:1250820": [
   "landscape",
@@ -35129,6 +36338,11 @@
   "spry",
   "quick"
  ],
+ "w:1252600": [
+  "agile",
+  "brisk",
+  "lively"
+ ],
  "w:1252680": [
   "mitigation",
   "alleviation",
@@ -35145,6 +36359,20 @@
   "minor injuries",
   "minor wounds",
   "slight wound"
+ ],
+ "w:1252830": [
+  "frivolity",
+  "flippancy",
+  "shallowness",
+  "superficiality",
+  "fickle",
+  "flighty",
+  "glib",
+  "thoughtless",
+  "insincerity",
+  "silly",
+  "giddy",
+  "empty compliments"
  ],
  "w:1253060": [
   "fine art",
@@ -35182,6 +36410,12 @@
   "see in",
   "welcome in"
  ],
+ "w:1253230": [
+  "interceptor",
+  "shoot down",
+  "repel",
+  "repulse"
+ ],
  "w:1253310": [
   "dramas",
   "plays",
@@ -35205,6 +36439,15 @@
   "drama troupe",
   "theatrical group",
   "drama company"
+ ],
+ "w:1253570": [
+  "shoot at",
+  "gun down",
+  "fire at",
+  "fire a gun",
+  "open fire",
+  "gunshot",
+  "shooting"
  ],
  "w:1253640": [
   "intensify",
@@ -35330,6 +36573,13 @@
   "ruling",
   "choice"
  ],
+ "w:1254480": [
+  "holes",
+  "gaps",
+  "pits",
+  "burrows",
+  "crater"
+ ],
  "w:1254670": [
   "fasten",
   "knot",
@@ -35372,6 +36622,15 @@
   "finish",
   "denouement",
   "at the end"
+ ],
+ "w:1254790": [
+  "marry",
+  "wedding",
+  "get married",
+  "married",
+  "matrimony",
+  "wedlock",
+  "marrying"
  ],
  "w:1254810": [
   "wedding ceremony",
@@ -35433,6 +36692,17 @@
   "birth"
  ],
  "w:1255110": [],
+ "w:1255120": [
+  "bloods",
+  "bodily fluid"
+ ],
+ "w:1255150": [
+  "blood types",
+  "blood groups",
+  "abo blood type",
+  "blood typing",
+  "abo type"
+ ],
  "w:1255180": [
   "blood vessels",
   "vascular",
@@ -35687,6 +36957,25 @@
   "alms",
   "gift",
   "subscription"
+ ],
+ "w:1258430": [
+  "donating blood",
+  "donate blood",
+  "blood donor",
+  "giving blood",
+  "give blood",
+  "blood drive",
+  "blood donations"
+ ],
+ "w:1258500": [
+  "meal plan",
+  "menus",
+  "meal planning",
+  "dishes",
+  "lineup",
+  "plan",
+  "arrangements",
+  "agenda"
  ],
  "w:1258520": [
   "studying",
@@ -35993,6 +37282,13 @@
   "normally",
   "by and large"
  ],
+ "w:1262220": [
+  "atom bomb",
+  "nuclear bomb",
+  "atomic bombs",
+  "atom bombs",
+  "nuke"
+ ],
  "w:1262240": [
   "nuclear plant",
   "nuclear power station",
@@ -36006,6 +37302,21 @@
   "crude",
   "crude petroleum",
   "petroleum"
+ ],
+ "w:1262570": [
+  "harsh",
+  "strictness",
+  "austere",
+  "stringent",
+  "exacting",
+  "disciplined"
+ ],
+ "w:1262660": [
+  "strictly",
+  "tight",
+  "heavy",
+  "close",
+  "careful"
  ],
  "w:1262830": [
   "rigorous",
@@ -36071,6 +37382,25 @@
   "remission",
   "exemption",
   "mitigation"
+ ],
+ "w:1263360": [
+  "wellspring",
+  "headwaters",
+  "spring"
+ ],
+ "w:1263380": [
+  "fountainhead",
+  "spring",
+  "headspring",
+  "wellhead",
+  "fountain",
+  "root",
+  "origins",
+  "sources",
+  "springs",
+  "roots",
+  "provenance",
+  "fount"
  ],
  "w:1263400": [
   "entry",
@@ -36243,6 +37573,20 @@
   "language learning",
   "parlance"
  ],
+ "w:1264560": [
+  "choice of words",
+  "word choice",
+  "language use",
+  "use of language",
+  "way of speaking",
+  "phrasing",
+  "diction",
+  "manner of speaking",
+  "speech style",
+  "usage",
+  "vocabulary",
+  "speaking style"
+ ],
  "w:1264640": [
   "restrain",
   "curb",
@@ -36368,6 +37712,12 @@
   "ancient age",
   "old days"
  ],
+ "w:1265860": [
+  "classical",
+  "classical literature",
+  "classic work",
+  "classical work"
+ ],
  "w:1266440": [
   "call over",
   "send for",
@@ -36391,6 +37741,23 @@
   "accord",
   "sympathy",
   "acting together"
+ ],
+ "w:1266470": [
+  "breath",
+  "breathe",
+  "respire",
+  "rhythm",
+  "timing",
+  "pause"
+ ],
+ "w:1266480": [
+  "respiratory organ",
+  "respiratory system",
+  "respirator",
+  "respiratory tract",
+  "lungs",
+  "breathing apparatus",
+  "respiratory"
  ],
  "w:1266560": [
   "solidification",
@@ -36483,6 +37850,14 @@
   "fatherland",
   "native country"
  ],
+ "w:1267180": [
+  "out of order",
+  "broken",
+  "malfunction",
+  "broken down",
+  "defect",
+  "glitch"
+ ],
  "w:1267190": [
   "dead person",
   "deceased person",
@@ -36502,6 +37877,18 @@
   "lake's water",
   "lakewaters",
   "water from a lake"
+ ],
+ "w:1267860": [
+  "employ",
+  "hiring",
+  "employing",
+  "employed",
+  "jobs",
+  "job",
+  "engagement",
+  "recruitment",
+  "staffing",
+  "work"
  ],
  "w:1268060": [],
  "w:1268070": [
@@ -36528,6 +37915,54 @@
   "parity",
   "equal",
   "even"
+ ],
+ "w:1268770": [
+  "mutual",
+  "both",
+  "both sides",
+  "reciprocal",
+  "mutually"
+ ],
+ "w:1268780": [
+  "each other",
+  "one another",
+  "with one another",
+  "mutual"
+ ],
+ "w:1268820": [
+  "equally matched",
+  "evenly",
+  "balanced",
+  "neck and neck",
+  "tie",
+  "tied",
+  "level",
+  "even match",
+  "equal footing",
+  "on a par",
+  "on equal terms",
+  "even-matched"
+ ],
+ "w:1268830": [
+  "compatibility",
+  "interchangeable",
+  "interchangeability",
+  "exchange",
+  "exchangeable",
+  "swap",
+  "transpose",
+  "mutual exchange",
+  "convertible",
+  "interchanging"
+ ],
+ "w:1268970": [
+  "year of the horse",
+  "noon",
+  "midday"
+ ],
+ "w:1268990": [
+  "in the afternoon",
+  "afternoons"
  ],
  "w:1269060": [
   "forenoon",
@@ -36629,6 +38064,13 @@
   "lunch",
   "breakfast"
  ],
+ "w:1270820": [
+  "contact",
+  "notice",
+  "notification",
+  "get in touch",
+  "word"
+ ],
  "w:1270910": [
   "expression",
   "phrase",
@@ -36652,6 +38094,48 @@
   "demonstrate",
   "reveal",
   "express"
+ ],
+ "w:1271290": [
+  "errors",
+  "mistakes",
+  "fault",
+  "blunder",
+  "inaccuracy",
+  "misstep",
+  "wrong",
+  "incorrect",
+  "faults",
+  "typo",
+  "oversight",
+  "bugs"
+ ],
+ "w:1271310": [
+  "misunderstand",
+  "misunderstood",
+  "misconception",
+  "misapprehension",
+  "misinterpretation",
+  "misinterpret",
+  "misreading",
+  "misread",
+  "mistaken idea",
+  "misconstrue",
+  "misjudgment",
+  "wrong impression"
+ ],
+ "w:1271320": [
+  "error",
+  "margin of error",
+  "error margin",
+  "inaccuracy",
+  "variance",
+  "variation",
+  "disparity",
+  "differences",
+  "deviations",
+  "imprecision",
+  "tolerance",
+  "errors"
  ],
  "w:1271340": [
   "misjudgment",
@@ -36695,6 +38179,40 @@
   "conversion",
   "convert",
   "reciprocation"
+ ],
+ "w:1271920": [
+  "orchestra",
+  "symphony",
+  "philharmonic",
+  "philharmonic orchestra",
+  "symphony orchestras"
+ ],
+ "w:1271930": [
+  "symphonies",
+  "symphonic piece"
+ ],
+ "w:1271940": [
+  "alternately",
+  "alternation",
+  "by turns",
+  "in turns",
+  "taking turns",
+  "in alternation",
+  "turn by turn",
+  "one after the other",
+  "interchangeably",
+  "alternate with each other"
+ ],
+ "w:1272110": [
+  "negotiation",
+  "negotiate",
+  "bargain",
+  "talk",
+  "discussion",
+  "deal",
+  "dealing",
+  "relation",
+  "contact"
  ],
  "w:1272280": [
   "transport",
@@ -37222,16 +38740,65 @@
   "market square",
   "promenade"
  ],
+ "w:1278860": [
+  "object",
+  "protests",
+  "objections",
+  "complaint",
+  "complain",
+  "protesting",
+  "remonstrance",
+  "demonstration",
+  "opposition",
+  "dissent",
+  "outcry",
+  "remonstrate"
+ ],
  "w:1278940": [
   "antibiotics",
   "antibiotic drug",
   "antibacterial",
   "antimicrobial"
  ],
+ "w:1278950": [
+  "fight",
+  "fighting",
+  "feuding",
+  "battle",
+  "clash",
+  "war",
+  "gang war",
+  "quarrel",
+  "dissension",
+  "struggles",
+  "conflicts",
+  "confrontation"
+ ],
  "w:1278960": [
   "antibodies",
   "immunoglobulin",
   "immune body"
+ ],
+ "w:1279120": [
+  "attacking",
+  "offensive",
+  "onslaught",
+  "raid",
+  "charge",
+  "aggression"
+ ],
+ "w:1279170": [
+  "attacks",
+  "offense",
+  "offence",
+  "attacking",
+  "aggression",
+  "strike",
+  "charge",
+  "criticize",
+  "criticise",
+  "assaults",
+  "denounce"
  ],
  "w:1279240": [
   "offense",
@@ -37249,6 +38816,35 @@
   "offence and defense",
   "defense and offense",
   "defence and offence"
+ ],
+ "w:1279290": [
+  "grow late",
+  "be late",
+  "deepen"
+ ],
+ "w:1279340": [
+  "renew",
+  "extend",
+  "revise",
+  "update",
+  "contract renewal",
+  "amendment",
+  "novation"
+ ],
+ "w:1279370": [
+  "renew",
+  "updating",
+  "upgrade",
+  "refresh",
+  "breaking a record",
+  "new record",
+  "reload",
+  "updated"
+ ],
+ "w:1279390": [
+  "rehabilitate",
+  "reform",
+  "reorganisation"
  ],
  "w:1279580": [
   "school code",
@@ -37336,6 +38932,42 @@
   "setting up",
   "assembling"
  ],
+ "w:1279860": [
+  "cove",
+  "inlets",
+  "bays",
+  "creek",
+  "estuary",
+  "gulf",
+  "small bay",
+  "arm of the sea"
+ ],
+ "w:1279870": [
+  "old tokyo",
+  "edo period",
+  "edo era",
+  "edo city"
+ ],
+ "w:1279880": [
+  "native of edo",
+  "native of tokyo",
+  "edo native",
+  "child of edo",
+  "born and bred in tokyo",
+  "person from edo",
+  "tokyo-born",
+  "old tokyo native",
+  "edo person"
+ ],
+ "w:1279890": [
+  "edo era",
+  "tokugawa period",
+  "tokugawa era",
+  "edo age",
+  "edo times",
+  "edo",
+  "tokugawa shogunate period"
+ ],
  "w:1279990": [
   "haven",
   "seaport",
@@ -37352,6 +38984,23 @@
   "harbor area",
   "harbour area",
   "dockyard"
+ ],
+ "w:1280380": [
+  "palace",
+  "emperor's palace",
+  "imperial palace of japan"
+ ],
+ "w:1280420": [
+  "imperial family",
+  "royal family",
+  "royal household",
+  "imperial house"
+ ],
+ "w:1280460": [
+  "prince",
+  "heir to the throne",
+  "heir apparent",
+  "crown princes"
  ],
  "w:1281000": [
   "belief",
@@ -37426,6 +39075,16 @@
   "aeroplane",
   "plane",
   "flying machine"
+ ],
+ "w:1281750": [
+  "thorough",
+  "attentive",
+  "scrupulous",
+  "careful",
+  "meticulous",
+  "complete",
+  "prudent",
+  "well-attended"
  ],
  "w:1281860": [
   "administrative reforms",
@@ -37571,6 +39230,33 @@
   "cologne",
   "eau de toilette",
   "toilet water"
+ ],
+ "w:1283190": [
+  "costly",
+  "pricey",
+  "dear",
+  "lofty",
+  "towering",
+  "elevated",
+  "tall and high",
+  "loudly"
+ ],
+ "w:1283220": [
+  "grow",
+  "heighten",
+  "mount",
+  "build up",
+  "get stronger",
+  "escalate",
+  "be heightened"
+ ],
+ "w:1283240": [
+  "heighten",
+  "increase",
+  "improve",
+  "elevate",
+  "strengthen",
+  "intensify"
  ],
  "w:1283280": [
   "high heat",
@@ -37907,6 +39593,13 @@
   "inside the country",
   "intrastate"
  ],
+ "w:1287020": [
+  "national treasures",
+  "national asset",
+  "national heritage",
+  "country's treasure",
+  "nation's treasure"
+ ],
  "w:1287030": [
   "defense",
   "defence",
@@ -38002,6 +39695,13 @@
   "losing mark",
   "defeat"
  ],
+ "w:1288550": [
+  "bones",
+  "framework",
+  "hard work",
+  "skeleton",
+  "rib"
+ ],
  "w:1288570": [
   "bone structure",
   "skeletal frame",
@@ -38023,6 +39723,39 @@
   "main idea",
   "heart",
   "crux"
+ ],
+ "w:1288640": [
+  "fracture",
+  "broken bone",
+  "break a bone",
+  "fractured",
+  "break",
+  "broken",
+  "fracture a bone",
+  "fractures",
+  "bone break"
+ ],
+ "w:1288730": [
+  "boneless",
+  "deboned",
+  "watered down",
+  "water down",
+  "emasculated",
+  "weakened",
+  "weaken",
+  "toothless",
+  "fillet"
+ ],
+ "w:1288850": [
+  "present",
+  "right now",
+  "currently",
+  "nowadays",
+  "at present",
+  "presently",
+  "this moment",
+  "these days",
+  "today"
  ],
  "w:1289060": [
   "this coming summer",
@@ -38147,6 +39880,14 @@
   "mainstay",
   "fundamental",
   "principle"
+ ],
+ "w:1290160": [
+  "root cause",
+  "roots",
+  "fountainhead",
+  "basis",
+  "foundation",
+  "origins"
  ],
  "w:1290260": [
   "base",
@@ -38294,6 +40035,39 @@
   "probe",
   "check"
  ],
+ "w:1291500": [
+  "sands",
+  "grains of sand",
+  "grain of sand",
+  "sandy",
+  "silt",
+  "fine sand"
+ ],
+ "w:1291620": [
+  "beach",
+  "sandy shore",
+  "sandy beaches",
+  "sand beach",
+  "seashore",
+  "shore",
+  "strand",
+  "beachfront",
+  "sandy coast",
+  "seaside"
+ ],
+ "w:1291660": [
+  "pebble",
+  "stones",
+  "shingle",
+  "crushed stone",
+  "grit",
+  "rubble",
+  "small stones",
+  "kid",
+  "kids",
+  "children",
+  "brat"
+ ],
  "w:1291770": [
   "chair",
   "location",
@@ -38319,6 +40093,24 @@
   "theater company proprietor",
   "theatre company proprietor",
   "manager"
+ ],
+ "w:1292140": [
+  "gathering",
+  "festivity",
+  "occasion",
+  "party",
+  "celebration",
+  "meeting"
+ ],
+ "w:1292160": [
+  "host",
+  "hold an event",
+  "throw",
+  "organize",
+  "organise",
+  "stage",
+  "hold a party",
+  "throw a party"
  ],
  "w:1292300": [
   "anew",
@@ -38491,6 +40283,14 @@
   "beginning stage",
   "earliest"
  ],
+ "w:1294110": [
+  "peak",
+  "peak season",
+  "high season",
+  "zenith",
+  "glory days",
+  "peak period"
+ ],
  "w:1294160": [
   "best",
   "one's best",
@@ -38613,6 +40413,14 @@
   "budget revenue",
   "yearly revenue"
  ],
+ "w:1295000": [
+  "end-of-year gift",
+  "oseibo",
+  "year-end present",
+  "year's end",
+  "christmas gift",
+  "winter gift"
+ ],
  "w:1295070": [
   "be done",
   "be over",
@@ -38620,6 +40428,32 @@
   "be finished",
   "settle",
   "get by"
+ ],
+ "w:1295080": [
+  "bad luck",
+  "woe",
+  "catastrophe",
+  "disasters",
+  "calamities",
+  "curse",
+  "evil",
+  "harm",
+  "affliction",
+  "mischief",
+  "troubles",
+  "misfortunes"
+ ],
+ "w:1295100": [
+  "disasters",
+  "natural disaster",
+  "catastrophe",
+  "calamities",
+  "hazard",
+  "accident",
+  "damage",
+  "tragedy",
+  "misfortunes",
+  "catastrophes"
  ],
  "w:1295250": [
   "venerate",
@@ -38632,6 +40466,14 @@
   "idolize",
   "pray to",
   "worship as a god"
+ ],
+ "w:1295300": [
+  "festivals",
+  "celebration",
+  "fete",
+  "gala",
+  "fiesta",
+  "ritual"
  ],
  "w:1295510": [
   "narrow",
@@ -38807,6 +40649,15 @@
   "industry",
   "commercial world",
   "business scene"
+ ],
+ "w:1296810": [
+  "financial resources",
+  "funds",
+  "revenue source",
+  "source of revenue",
+  "funding source",
+  "funding",
+  "revenue"
  ],
  "w:1296820": [
   "wealth",
@@ -39133,12 +40984,27 @@
   "three years old"
  ],
  "w:1300440": [],
+ "w:1300990": [
+  "strike out",
+  "strikeouts",
+  "struck out",
+  "three strikes",
+  "k"
+ ],
  "w:1301000": [
   "three persons",
   "3 people",
   "3 persons",
   "three individuals",
   "trio"
+ ],
+ "w:1301680": [
+  "three sheets",
+  "three pieces",
+  "3 sheets",
+  "fillet",
+  "three-piece filleting",
+  "three-piece fillet"
  ],
  "w:1301880": [
   "third bag",
@@ -39170,6 +41036,14 @@
   "entrants",
   "players",
   "competitors"
+ ],
+ "w:1302130": [
+  "new year's visit to the imperial palace",
+  "palace visit",
+  "imperial palace visit",
+  "congratulatory visit",
+  "new year palace visit",
+  "visit to the palace"
  ],
  "w:1302280": [
   "consult",
@@ -39659,6 +41533,16 @@
   "urban streets",
   "municipal area"
  ],
+ "w:1308210": [
+  "city area",
+  "downtown",
+  "town",
+  "city center",
+  "city centre",
+  "streets",
+  "urban district",
+  "city streets"
+ ],
  "w:1308230": [
   "market condition",
   "market situation",
@@ -39833,6 +41717,16 @@
   "designated",
   "specified"
  ],
+ "w:1309940": [
+  "point out",
+  "indication",
+  "remark",
+  "indicate",
+  "mention",
+  "comment",
+  "observation",
+  "note"
+ ],
  "w:1309950": [
   "teaching",
   "training",
@@ -39924,6 +41818,20 @@
   "prop",
   "buttress"
  ],
+ "w:1310190": [
+  "problem",
+  "trouble",
+  "hindrances",
+  "obstacles",
+  "hitch",
+  "snag",
+  "obstruction",
+  "difficulties",
+  "impediments",
+  "interference",
+  "hurdle",
+  "issue"
+ ],
  "w:1310220": [
   "pillar",
   "post",
@@ -39994,6 +41902,14 @@
   "nursing home",
   "orphanage",
   "children's home"
+ ],
+ "w:1310620": [
+  "halt",
+  "stopped",
+  "stopping",
+  "perch",
+  "pause",
+  "come to rest"
  ],
  "w:1310720": [
   "demise",
@@ -40221,6 +42137,19 @@
   "range of vision",
   "outlook on life"
  ],
+ "w:1312190": [
+  "anthology",
+  "poetry collection",
+  "book of poems",
+  "anthology of poems",
+  "poetry book",
+  "book of poetry"
+ ],
+ "w:1312220": [
+  "poets",
+  "poetess",
+  "bard"
+ ],
  "w:1312260": [
   "attempt",
   "give it a try",
@@ -40310,6 +42239,12 @@
   "capital funds",
   "assets",
   "cash"
+ ],
+ "w:1312720": [
+  "resource",
+  "natural resources",
+  "natural resource",
+  "assets"
  ],
  "w:1312750": [
   "asset",
@@ -40422,6 +42357,12 @@
   "context",
   "particulars"
  ],
+ "w:1314210": [
+  "encyclopaedia",
+  "encyclopedias",
+  "dictionary",
+  "reference book"
+ ],
  "w:1314270": [
   "paperwork",
   "administrative work",
@@ -40516,6 +42457,20 @@
   "monastery",
   "religious structure",
   "place of worship"
+ ],
+ "w:1315510": [
+  "hold over",
+  "delay",
+  "roll over",
+  "carry",
+  "push back",
+  "bring forward",
+  "leave for later",
+  "carry into",
+  "shelve",
+  "leave unresolved",
+  "be carried over",
+  "postponed"
  ],
  "w:1315720": [
   "grip",
@@ -40695,6 +42650,20 @@
   "auditory sense",
   "lug"
  ],
+ "w:1317250": [
+  "annoying",
+  "irritating",
+  "unpleasant to the ear",
+  "unpleasant",
+  "hard on the ears",
+  "harsh-sounding",
+  "shrill",
+  "discordant",
+  "strident",
+  "raucous",
+  "disagreeable",
+  "noisy"
+ ],
  "w:1317310": [
   "ent",
   "ear nose and throat",
@@ -40710,6 +42679,16 @@
   "notice",
   "regard"
  ],
+ "w:1317340": [
+  "by oneself",
+  "self",
+  "on one's own",
+  "myself",
+  "yourself",
+  "himself",
+  "herself",
+  "themselves"
+ ],
  "w:1317400": [
   "self protection"
  ],
@@ -40722,6 +42701,18 @@
   "japan self defence force",
   "japanese self defense force",
   "japanese self defence force"
+ ],
+ "w:1317460": [
+  "sense of self",
+  "identity",
+  "selfhood",
+  "self-identity",
+  "oneself",
+  "psyche",
+  "self-awareness",
+  "individuality",
+  "atman",
+  "personality"
  ],
  "w:1317490": [
   "self-knowledge",
@@ -40842,6 +42833,11 @@
   "emancipation",
   "free"
  ],
+ "w:1318860": [
+  "self-regulation",
+  "self-governance",
+  "autonomous"
+ ],
  "w:1318960": [
   "intent to resign",
   "intention of resigning",
@@ -40884,6 +42880,14 @@
   "resignation document",
   "resignation"
  ],
+ "w:1319030": [
+  "sika deer",
+  "stag",
+  "doe",
+  "fawn",
+  "buck",
+  "hind"
+ ],
  "w:1319060": [
   "manner",
   "mode",
@@ -40896,6 +42900,14 @@
   "rules",
   "code",
   "formality"
+ ],
+ "w:1319100": [
+  "ceremonies",
+  "rite",
+  "ritual",
+  "formal ceremony",
+  "celebration",
+  "commemoration"
  ],
  "w:1319210": [
   "7"
@@ -41418,6 +43430,14 @@
   "philosophy",
   "school of thought"
  ],
+ "w:1325450": [
+  "sponsor",
+  "organize",
+  "organise",
+  "host",
+  "auspices",
+  "organization"
+ ],
  "w:1325590": [
   "team captain",
   "skipper",
@@ -41908,6 +43928,24 @@
   "peripherals",
   "area"
  ],
+ "w:1331530": [
+  "take up",
+  "take office",
+  "take a position",
+  "take a seat",
+  "get a job",
+  "study under"
+ ],
+ "w:1331550": [
+  "attending school",
+  "school enrollment",
+  "school enrolment",
+  "schooling",
+  "enrolment",
+  "enrollment",
+  "attend school",
+  "education"
+ ],
  "w:1331590": [
   "starting a job",
   "beginning work",
@@ -41920,6 +43958,30 @@
   "getting a job",
   "finding employment",
   "clocking in"
+ ],
+ "w:1331670": [
+  "employment",
+  "get a job",
+  "find a job",
+  "job hunting",
+  "finding a job",
+  "finding work",
+  "getting employment",
+  "be employed",
+  "find employment",
+  "obtaining employment",
+  "job search"
+ ],
+ "w:1331780": [
+  "taking office",
+  "assumption of office",
+  "appointment",
+  "take office",
+  "assume office",
+  "accession",
+  "take up a post",
+  "induction",
+  "be appointed"
  ],
  "w:1331830": [
   "employment",
@@ -42099,6 +44161,14 @@
   "practise",
   "take lessons"
  ],
+ "w:1333090": [
+  "habits",
+  "customs",
+  "routine",
+  "practise",
+  "usage",
+  "manners"
+ ],
  "w:1333210": [
   "floating bridge",
   "pontoon",
@@ -42242,6 +44312,18 @@
   "abode",
   "lodging"
  ],
+ "w:1334160": [
+  "residential district",
+  "residential neighborhood",
+  "residential neighbourhood",
+  "residential zone",
+  "housing area",
+  "residential quarter",
+  "suburb",
+  "neighborhood",
+  "neighbourhood",
+  "residential street"
+ ],
  "w:1334210": [
   "inhabitants",
   "residents",
@@ -42270,6 +44352,50 @@
  "w:1334890": [],
  "w:1335050": [],
  "w:1335180": [],
+ "w:1335210": [
+  "comply",
+  "conform",
+  "submit",
+  "yield",
+  "comply with"
+ ],
+ "w:1335250": [
+  "employees",
+  "workers",
+  "staff",
+  "staff member",
+  "personnel",
+  "workman",
+  "laborer",
+  "labourer"
+ ],
+ "w:1335260": [
+  "serve in the military",
+  "go to war",
+  "serving in war",
+  "war service",
+  "front-line service",
+  "campaign",
+  "war"
+ ],
+ "w:1335320": [
+  "engage in",
+  "be engaged in",
+  "work in",
+  "pursue",
+  "be involved in",
+  "participate in",
+  "be employed in",
+  "engagement"
+ ],
+ "w:1335400": [
+  "until now",
+  "hitherto",
+  "previous",
+  "customary",
+  "previously",
+  "heretofore"
+ ],
  "w:1335830": [
   "layer",
   "overlay",
@@ -42384,6 +44510,14 @@
   "wish",
   "pray",
   "hope for"
+ ],
+ "w:1337410": [
+  "celebrate",
+  "congratulate",
+  "congratulation",
+  "festivity",
+  "jubilation",
+  "felicitation"
  ],
  "w:1337460": [
   "congratulatory speech",
@@ -42530,6 +44664,15 @@
   "turn up",
   "turning up"
  ],
+ "w:1339650": [
+  "start late",
+  "late start",
+  "fall behind",
+  "be late",
+  "get off to a slow start",
+  "lag behind",
+  "start slowly"
+ ],
  "w:1339660": [
   "business travel",
   "work trip",
@@ -42648,6 +44791,28 @@
   "readying",
   "prepping",
   "provisioning"
+ ],
+ "w:1341860": [
+  "net gain",
+  "net earnings",
+  "profit",
+  "net",
+  "net proceeds"
+ ],
+ "w:1341880": [
+  "24-karat gold",
+  "24-carat gold",
+  "gold"
+ ],
+ "w:1341910": [
+  "naivety",
+  "naive",
+  "innocent",
+  "pure-hearted",
+  "pure",
+  "purity",
+  "sincerity",
+  "naïveté"
  ],
  "w:1342220": [
   "sequence",
@@ -42854,9 +45019,36 @@
   "sultry weather",
   "sweltering heat"
  ],
+ "w:1343610": [
+  "strings",
+  "cords",
+  "straps",
+  "thread",
+  "lace",
+  "laces",
+  "sandal strap",
+  "tie",
+  "band",
+  "rope",
+  "line",
+  "bowstring"
+ ],
  "w:1343640": [
   "sign",
   "signing"
+ ],
+ "w:1343950": [
+  "write down",
+  "writing",
+  "scribble",
+  "jot down",
+  "author"
+ ],
+ "w:1343980": [
+  "letters",
+  "missive",
+  "written message",
+  "communication"
  ],
  "w:1344000": [
   "clerks",
@@ -43043,6 +45235,9 @@
   "performer",
   "thespian"
  ],
+ "w:1345450": [
+  "courtesan"
+ ],
  "w:1345630": [
   "except for",
   "excluding",
@@ -43081,6 +45276,17 @@
   "wounded people",
   "victim",
   "injury victim"
+ ],
+ "w:1346090": [
+  "winning record",
+  "more wins than losses",
+  "lead",
+  "go-ahead",
+  "going ahead",
+  "pulling ahead",
+  "positive record",
+  "winning balance",
+  "majority of wins"
  ],
  "w:1346230": [
   "win or lose",
@@ -43154,6 +45360,20 @@
   "products",
   "supplies"
  ],
+ "w:1347490": [
+  "intone",
+  "say",
+  "repeat",
+  "utter",
+  "invoke",
+  "claim",
+  "assert",
+  "put forward",
+  "propose",
+  "champion",
+  "espouse",
+  "declare"
+ ],
  "w:1347680": [
   "commander",
   "military commander",
@@ -43195,6 +45415,14 @@
   "primary",
   "grammar school",
   "junior school"
+ ],
+ "w:1347920": [
+  "small",
+  "minor",
+  "on a small scale",
+  "small size",
+  "modest",
+  "limited"
  ],
  "w:1348030": [
   "spending cash",
@@ -43278,6 +45506,12 @@
   "red beans"
  ],
  "w:1348630": [],
+ "w:1348650": [
+  "flour",
+  "plain flour",
+  "all-purpose flour",
+  "wheat powder"
+ ],
  "w:1348870": [
   "a tad",
   "a touch",
@@ -43401,6 +45635,24 @@
   "advance",
   "upgrading"
  ],
+ "w:1349750": [
+  "move up",
+  "moving up",
+  "rank up",
+  "promotion in grade",
+  "promoted"
+ ],
+ "w:1349760": [
+  "pay raise",
+  "pay rise",
+  "salary increase",
+  "raise",
+  "wage increase",
+  "pay increase",
+  "salary rise",
+  "wage raise",
+  "promotion"
+ ],
  "w:1349780": [
   "promote",
   "rise",
@@ -43469,6 +45721,26 @@
   "location",
   "position"
  ],
+ "w:1350260": [
+  "informed sources",
+  "sources",
+  "well-informed sources",
+  "informed circle",
+  "insiders",
+  "insider sources",
+  "reliable sources",
+  "inside sources",
+  "source"
+ ],
+ "w:1350270": [
+  "sterilize",
+  "disinfect",
+  "sterilise",
+  "disinfecting",
+  "sterilizing",
+  "sanitization",
+  "sanitize"
+ ],
  "w:1350290": [
   "use",
   "usage",
@@ -43500,6 +45772,14 @@
   "consumption duty",
   "consumer tax",
   "indirect tax"
+ ],
+ "w:1350420": [
+  "liaison",
+  "external affairs",
+  "pr",
+  "external relations",
+  "negotiations",
+  "outreach"
  ],
  "w:1350600": [
   "scorch",
@@ -43621,6 +45901,33 @@
   "beam",
   "cheerful face",
   "grinning face"
+ ],
+ "w:1351430": [
+  "introduce",
+  "introducing",
+  "introductions",
+  "present",
+  "presenting",
+  "refer",
+  "recommend",
+  "recommendation",
+  "showcasing",
+  "feature",
+  "profile",
+  "overview"
+ ],
+ "w:1351440": [
+  "referrer",
+  "person who introduces",
+  "go-between",
+  "intermediary",
+  "sponsor",
+  "recommender",
+  "referee",
+  "reference",
+  "middleman",
+  "introducers",
+  "presenter"
  ],
  "w:1351580": [
   "confirmation",
@@ -43794,6 +46101,13 @@
   "movie showing",
   "presentation"
  ],
+ "w:1352660": [
+  "joetsu",
+  "jōetsu",
+  "joetsu region",
+  "joetsu area",
+  "joetsu district"
+ ],
  "w:1352930": [
   "advanced",
   "higher level",
@@ -43816,6 +46130,26 @@
   "executive",
   "director",
   "person above"
+ ],
+ "w:1353450": [
+  "rise",
+  "ascent",
+  "increase",
+  "climb",
+  "ascend",
+  "go up",
+  "elevation",
+  "upturn",
+  "upswing",
+  "surge",
+  "ascension",
+  "rise up"
+ ],
+ "w:1353460": [
+  "rising air current",
+  "upward air current",
+  "upswing",
+  "updraught"
  ],
  "w:1353990": [
   "high rice paddy",
@@ -44151,6 +46485,34 @@
   "annoy",
   "be bad for"
  ],
+ "w:1357990": [
+  "touch upon",
+  "handle",
+  "contact",
+  "come into contact",
+  "brush against",
+  "encounter",
+  "refer",
+  "breach",
+  "break",
+  "announce",
+  "publicise",
+  "publicize"
+ ],
+ "w:1358080": [
+  "inspire",
+  "inspired",
+  "trigger",
+  "spark",
+  "provoke",
+  "stimulation",
+  "stimulus",
+  "touch off",
+  "set off",
+  "prompt",
+  "be inspired",
+  "contact explosion"
+ ],
  "w:1358280": [
   "consume",
   "have",
@@ -44200,6 +46562,11 @@
   "nourishment",
   "eatables"
  ],
+ "w:1358660": [
+  "hunger",
+  "desire for food",
+  "appetites"
+ ],
  "w:1358670": [
   "provisions",
   "foodstuff",
@@ -44209,6 +46576,24 @@
   "victuals",
   "edibles",
   "food supply"
+ ],
+ "w:1358810": [
+  "stretch",
+  "extension"
+ ],
+ "w:1358870": [
+  "grow longer",
+  "grow taller",
+  "get longer",
+  "progress"
+ ],
+ "w:1358930": [
+  "rate of growth",
+  "growth",
+  "rate of increase",
+  "increase rate",
+  "growth ratio",
+  "elongation"
  ],
  "w:1359240": [
   "signals",
@@ -44236,6 +46621,42 @@
   "credence",
   "credibility",
   "trustworthiness"
+ ],
+ "w:1359730": [
+  "rely on",
+  "trust in",
+  "depend on",
+  "dependence",
+  "credence",
+  "believe in",
+  "reliability",
+  "relying"
+ ],
+ "w:1360360": [
+  "deliberations",
+  "debate",
+  "deliberate",
+  "examination",
+  "review",
+  "discuss",
+  "consider"
+ ],
+ "w:1360380": [
+  "judgement",
+  "judgment",
+  "screening",
+  "evaluation",
+  "assessment",
+  "audit",
+  "judge"
+ ],
+ "w:1360410": [
+  "officiating",
+  "ruling",
+  "adjudication",
+  "the last judgment",
+  "last judgement",
+  "arbitration"
  ],
  "w:1360470": [
   "hearing",
@@ -44268,6 +46689,11 @@
   "inner feelings",
   "disposition",
   "spirit"
+ ],
+ "w:1360770": [
+  "hearts",
+  "core",
+  "audacity"
  ],
  "w:1360930": [
   "worried",
@@ -44309,6 +46735,35 @@
   "promoting",
   "encouraging",
   "revitalization"
+ ],
+ "w:1361420": [
+  "vibrations",
+  "oscillations",
+  "vibrate",
+  "oscillate",
+  "swinging",
+  "swings",
+  "shaking",
+  "vibrating",
+  "oscillating",
+  "tremor",
+  "shake",
+  "quiver"
+ ],
+ "w:1361480": [
+  "fresh"
+ ],
+ "w:1361490": [
+  "newest",
+  "brand-new",
+  "contemporary"
+ ],
+ "w:1361510": [
+  "anew",
+  "afresh",
+  "newly",
+  "renewed",
+  "fresh start"
  ],
  "w:1361590": [
   "high-speed train",
@@ -44414,6 +46869,11 @@
   "spring greenery",
   "new leaves"
  ],
+ "w:1362470": [
+  "groom",
+  "newlywed husband",
+  "husband"
+ ],
  "w:1362490": [
   "woods",
   "woodland",
@@ -44508,6 +46968,13 @@
   "reporting",
   "declaring",
   "filing a return"
+ ],
+ "w:1363130": [
+  "apply",
+  "applying",
+  "filing",
+  "apply for",
+  "file"
  ],
  "w:1363190": [
   "totally dark",
@@ -44616,6 +47083,17 @@
   "shrine building",
   "sanctuary"
  ],
+ "w:1364830": [
+  "mysterious",
+  "mystical",
+  "mystic",
+  "mysteries",
+  "enigma",
+  "wonder",
+  "marvel",
+  "mysticism",
+  "secrets"
+ ],
  "w:1365040": [
   "mom and dad",
   "dad and mom",
@@ -44719,6 +47197,22 @@
   "around oneself",
   "one's vicinity"
  ],
+ "w:1365850": [
+  "pungent",
+  "hard",
+  "spiced"
+ ],
+ "w:1365930": [
+  "be patient",
+  "endure",
+  "persevere",
+  "bear",
+  "put up with",
+  "tolerance",
+  "forbearance",
+  "stick it out",
+  "hang in there"
+ ],
  "w:1365980": [
   "proceed",
   "go on",
@@ -44810,6 +47304,25 @@
   "waver",
   "rock",
   "wobble"
+ ],
+ "w:1366350": [
+  "epicenter",
+  "epicentre",
+  "seismic center",
+  "earthquake center",
+  "earthquake source",
+  "seismic source",
+  "source"
+ ],
+ "w:1366380": [
+  "earthquake intensity",
+  "quake intensity",
+  "intensity",
+  "seismic scale",
+  "intensity scale",
+  "seismic intensity scale",
+  "intensity of earthquake",
+  "shaking intensity"
  ],
  "w:1366410": [
   "human",
@@ -44910,6 +47423,14 @@
   "hearsay",
   "chatter",
   "talk of the town"
+ ],
+ "w:1367450": [
+  "cpr",
+  "rescue breathing",
+  "mouth-to-mouth",
+  "mouth-to-mouth resuscitation",
+  "artificial breathing",
+  "resuscitation"
  ],
  "w:1367720": [
   "wife",
@@ -45036,6 +47557,12 @@
   "guess",
   "deduction",
   "supposed"
+ ],
+ "w:1371260": [
+  "cold water",
+  "cool water",
+  "fluids",
+  "floods"
  ],
  "w:1371320": [
   "swim"
@@ -45189,6 +47716,18 @@
   "world renowned",
   "of world renown",
   "world level"
+ ],
+ "w:1373990": [
+  "centuries",
+  "age"
+ ],
+ "w:1374000": [
+  "end of the century",
+  "turn of the century",
+  "fin de siecle",
+  "doomsday",
+  "decadence",
+  "post-apocalyptic"
  ],
  "w:1374170": [
   "family unit",
@@ -45593,6 +48132,18 @@
   "redeem",
   "square accounts"
  ],
+ "w:1378360": [
+  "honest poverty",
+  "honorable poverty",
+  "noble poverty",
+  "poor but honest",
+  "poor yet honest",
+  "virtuous poverty",
+  "dignified poverty",
+  "genteel poverty",
+  "simple living",
+  "clean poverty"
+ ],
  "w:1378490": [
   "teethe",
   "germinate",
@@ -45717,6 +48268,34 @@
   "life cover",
   "life policy"
  ],
+ "w:1379640": [
+  "in season",
+  "heyday"
+ ],
+ "w:1379670": [
+  "put in",
+  "insert",
+  "build in",
+  "work in",
+  "fill",
+  "add",
+  "contain",
+  "embody"
+ ],
+ "w:1379750": [
+  "booming"
+ ],
+ "w:1379780": [
+  "well-attended",
+  "big success",
+  "great success",
+  "full house",
+  "crowded",
+  "bustle",
+  "thriving",
+  "flourishing",
+  "success of an event"
+ ],
  "w:1379850": [
   "soul",
   "vitality",
@@ -45747,6 +48326,15 @@
   "core",
   "substance",
   "meaning"
+ ],
+ "w:1380020": [
+  "mental deficiency",
+  "mental disability",
+  "intellectual impairment",
+  "mental handicap",
+  "feeble-minded",
+  "mental weakness",
+  "developmental disability"
  ],
  "w:1380070": [
   "refine",
@@ -45875,6 +48463,13 @@
   "western powers",
   "western society"
  ],
+ "w:1381320": [
+  "bill",
+  "invoice",
+  "claims",
+  "billing request",
+  "request for payment"
+ ],
  "w:1381380": [
   "cyan",
   "blue-green",
@@ -45938,6 +48533,19 @@
   "stop",
   "halt",
   "at rest"
+ ],
+ "w:1382030": [
+  "unison singing",
+  "sing in unison",
+  "chant in unison",
+  "singing together",
+  "unison",
+  "group singing",
+  "sing together",
+  "singing as one",
+  "communal singing",
+  "recite in unison",
+  "reciting in unison"
  ],
  "w:1382130": [
   "taxation system",
@@ -46187,6 +48795,14 @@
   "intimacy",
   "familiarity"
  ],
+ "w:1385450": [
+  "connection",
+  "collision",
+  "make contact",
+  "come into contact",
+  "interaction",
+  "touch base"
+ ],
  "w:1385530": [
   "hospitality",
   "entertaining",
@@ -46397,6 +49013,9 @@
   "despairing",
   "give up hope"
  ],
+ "w:1387010": [
+  "tongues"
+ ],
  "w:1387050": [
   "verbal battle",
   "battle of words",
@@ -46466,6 +49085,18 @@
   "lawyer",
   "elder",
   "senior"
+ ],
+ "w:1388030": [
+  "ancestors",
+  "forebear",
+  "forebears",
+  "forefathers",
+  "progenitor",
+  "ancestry",
+  "forbear",
+  "foremothers",
+  "family ancestors",
+  "ancestral"
  ],
  "w:1388430": [
   "first",
@@ -46555,6 +49186,38 @@
   "seize",
   "monopolize",
   "reserve"
+ ],
+ "w:1389680": [
+  "declare",
+  "proclaim",
+  "announce",
+  "statement",
+  "pronouncement"
+ ],
+ "w:1389700": [
+  "sentence",
+  "verdict",
+  "sentence passed",
+  "pronounce",
+  "declare",
+  "notification",
+  "pass sentence",
+  "judgment"
+ ],
+ "w:1389720": [
+  "declare war",
+  "declaring war",
+  "war declaration"
+ ],
+ "w:1389730": [
+  "promotion",
+  "advertise",
+  "publicize",
+  "publicise",
+  "ad",
+  "ads",
+  "advert",
+  "promote"
  ],
  "w:1389780": [
   "major",
@@ -46648,6 +49311,28 @@
   "planning",
   "scheme",
   "approach"
+ ],
+ "w:1390780": [
+  "springs",
+  "wellspring",
+  "spring water",
+  "fount",
+  "source",
+  "fountains"
+ ],
+ "w:1390790": [
+  "pond",
+  "garden ponds",
+  "ornamental pond",
+  "garden lake",
+  "artificial pond",
+  "miniature pond",
+  "spring",
+  "spring water",
+  "fountains",
+  "water fountain",
+  "fishpond",
+  "pool"
  ],
  "w:1390800": [
   "skin-deep",
@@ -46939,6 +49624,16 @@
   "entire",
   "full"
  ],
+ "w:1395560": [
+  "golden age",
+  "heyday",
+  "prime",
+  "peak",
+  "zenith",
+  "glory days",
+  "height of popularity",
+  "pinnacle"
+ ],
  "w:1395660": [
   "all",
   "entire",
@@ -47012,6 +49707,13 @@
   "sight",
   "end"
  ],
+ "w:1396560": [
+  "targeting",
+  "snipe",
+  "aimed shot",
+  "picking off",
+  "aimed fire"
+ ],
  "w:1396590": [
   "aim",
   "target",
@@ -47025,6 +49727,51 @@
   "have designs on",
   "intend",
   "plan"
+ ],
+ "w:1396600": [
+  "snipe",
+  "sniper fire",
+  "sniper shot",
+  "sniper shooting"
+ ],
+ "w:1396610": [
+  "snipers",
+  "marksman",
+  "sharpshooters"
+ ],
+ "w:1396800": [
+  "mother country",
+  "home country",
+  "native land",
+  "country",
+  "homeland country"
+ ],
+ "w:1396840": [
+  "grandpa",
+  "granddad",
+  "grandad",
+  "grandfathers",
+  "granddaddy",
+  "grandpapa",
+  "elderly man"
+ ],
+ "w:1396850": [
+  "grandparent",
+  "grandfather and grandmother",
+  "grandmother and grandfather",
+  "grandpa and grandma",
+  "grandma and grandpa",
+  "grandmas and grandpas"
+ ],
+ "w:1396860": [
+  "grandma",
+  "granny",
+  "grandmothers",
+  "gran",
+  "nana",
+  "nan",
+  "grandmama",
+  "grandmom"
  ],
  "w:1397190": [
   "bare face",
@@ -47147,7 +49894,105 @@
   "court complaint",
   "bill of complaint"
  ],
+ "w:1398320": [
+  "launch",
+  "founding",
+  "start",
+  "first issue",
+  "launch of a magazine",
+  "inaugural issue",
+  "establishment"
+ ],
+ "w:1398340": [
+  "founded",
+  "found",
+  "establish",
+  "foundation",
+  "start of business",
+  "starting a business",
+  "inauguration",
+  "establishment of a business"
+ ],
+ "w:1398420": [
+  "creative writing",
+  "creative",
+  "create",
+  "authorship"
+ ],
+ "w:1398540": [
+  "foundation",
+  "establish",
+  "found",
+  "creation",
+  "setting up",
+  "set up",
+  "inauguration"
+ ],
+ "w:1398560": [
+  "create",
+  "creating",
+  "creativity",
+  "making",
+  "creative",
+  "invention",
+  "genesis"
+ ],
+ "w:1398640": [
+  "foundation",
+  "found",
+  "establish",
+  "creation",
+  "setting up",
+  "set up",
+  "inauguration"
+ ],
+ "w:1398670": [
+  "pairs",
+  "couple",
+  "set of two",
+  "brace",
+  "twin",
+  "duo",
+  "both",
+  "double",
+  "dual",
+  "two"
+ ],
  "w:1398750": [],
+ "w:1398840": [
+  "twin",
+  "pair of twins",
+  "twin children",
+  "twin siblings",
+  "twin brothers",
+  "twin sisters",
+  "twin babies"
+ ],
+ "w:1398940": [
+  "both",
+  "each side",
+  "each party",
+  "two sides",
+  "two parties",
+  "both of them",
+  "mutual",
+  "bilateral",
+  "either side",
+  "both party",
+  "both side"
+ ],
+ "w:1399120": [
+  "storage",
+  "storeroom",
+  "depot",
+  "store house",
+  "storage house",
+  "warehouses",
+  "storehouses",
+  "stockroom",
+  "repository",
+  "storage facility"
+ ],
  "w:1399590": [
   "notion",
   "concept",
@@ -47174,6 +50019,31 @@
  "w:1399920": [
   "shave ice",
   "ice cone"
+ ],
+ "w:1399990": [
+  "virtue",
+  "loyalty",
+  "integrity"
+ ],
+ "w:1400010": [
+  "manoeuvre",
+  "master"
+ ],
+ "w:1400020": [
+  "operations",
+  "operate",
+  "running",
+  "production",
+  "working",
+  "business operation",
+  "operating"
+ ],
+ "w:1400050": [
+  "operate",
+  "manipulate",
+  "handle",
+  "control",
+  "operating"
  ],
  "w:1400190": [
   "early",
@@ -47307,6 +50177,9 @@
   "fan vote",
   "fan poll",
   "general elections"
+ ],
+ "w:1401750": [
+  "governors-general"
  ],
  "w:1401810": [
   "pm",
@@ -47505,10 +50378,49 @@
   "swell",
   "grow"
  ],
+ "w:1403470": [
+  "internal organs",
+  "organs",
+  "organ",
+  "entrails",
+  "guts",
+  "innards"
+ ],
+ "w:1403480": [
+  "organ",
+  "organs",
+  "internal organ",
+  "bodily organs"
+ ],
  "w:1403520": [
   "finance minister",
   "minister for finance",
   "minister of the treasury"
+ ],
+ "w:1403550": [
+  "gift",
+  "send",
+  "give a present",
+  "give a gift",
+  "send a gift",
+  "grant",
+  "donate",
+  "offer",
+  "present with",
+  "give as a present"
+ ],
+ "w:1403590": [
+  "gift",
+  "gifting",
+  "giving",
+  "donate",
+  "grant",
+  "bestowal",
+  "present",
+  "presenting",
+  "endowment",
+  "conferment",
+  "donating"
  ],
  "w:1403720": [
   "ship building",
@@ -47573,6 +50485,16 @@
   "land survey",
   "land surveying"
  ],
+ "w:1404630": [
+  "feet",
+  "legs",
+  "paws",
+  "foot and leg",
+  "leg and foot",
+  "transport",
+  "transportation",
+  "walking pace"
+ ],
  "w:1404700": [
   "add up",
   "supplement",
@@ -47581,6 +50503,14 @@
   "handle",
   "deal with",
   "settle"
+ ],
+ "w:1404750": [
+  "suffice",
+  "enough",
+  "sufficient",
+  "be worth",
+  "worth",
+  "worthy"
  ],
  "w:1404950": [
   "stride",
@@ -47774,6 +50704,17 @@
   "whereas",
   "opposite direction"
  ],
+ "w:1407460": [
+  "plenty",
+  "lots",
+  "a great deal",
+  "abundant",
+  "plentiful",
+  "many things",
+  "lots of",
+  "a lot of",
+  "multiple"
+ ],
  "w:1407520": [
   "large sum",
   "large amount",
@@ -47879,6 +50820,15 @@
   "batting roster",
   "offensive lineup"
  ],
+ "w:1408940": [
+  "topple",
+  "bring down",
+  "beat",
+  "down with",
+  "overturn",
+  "overthrowing",
+  "unseat"
+ ],
  "w:1409140": [
   "shape",
   "form",
@@ -47940,6 +50890,14 @@
   "makeup",
   "body structure"
  ],
+ "w:1409580": [
+  "exercise",
+  "exercises",
+  "calisthenics",
+  "gym",
+  "physical training",
+  "workout"
+ ],
  "w:1409800": [
   "towards",
   "parity",
@@ -47974,6 +50932,20 @@
   "far shore",
   "far bank",
   "opposite coast"
+ ],
+ "w:1410020": [
+  "rival",
+  "oppose",
+  "compete",
+  "resist",
+  "counter",
+  "confrontation",
+  "resistance",
+  "contend",
+  "contest",
+  "competing",
+  "challenge",
+  "rivals"
  ],
  "w:1410050": [
   "action",
@@ -48263,6 +51235,20 @@
   "extensive",
   "wide-scale",
   "large-scaled"
+ ],
+ "w:1413490": [
+  "outlines",
+  "overview",
+  "main points",
+  "general outline",
+  "broad outline",
+  "essentials",
+  "synopsis",
+  "main idea",
+  "rough outline",
+  "key points",
+  "framework",
+  "substance"
  ],
  "w:1413530": [
   "large size",
@@ -48657,6 +51643,11 @@
   "module",
   "per"
  ],
+ "w:1417550": [
+  "simplicity",
+  "simplistic",
+  "pure"
+ ],
  "w:1417780": [
   "alone",
   "individual",
@@ -48704,6 +51695,24 @@
   "bond",
   "backing"
  ],
+ "w:1418260": [
+  "search",
+  "grope",
+  "feel around",
+  "fumble",
+  "probe",
+  "spy",
+  "seek"
+ ],
+ "w:1418320": [
+  "exploration",
+  "survey",
+  "explore",
+  "probing",
+  "reconnaissance",
+  "prospecting",
+  "research"
+ ],
  "w:1418480": [
   "char",
   "cinder"
@@ -48746,6 +51755,11 @@
   "vocational college",
   "vocational school",
   "short-term college"
+ ],
+ "w:1418840": [
+  "jump to conclusions",
+  "hasty conclusion",
+  "rash"
  ],
  "w:1419270": [
   "club",
@@ -48819,6 +51833,13 @@
   "standing",
   "rung",
   "layer"
+ ],
+ "w:1419990": [
+  "men",
+  "males",
+  "boy",
+  "manhood",
+  "lover"
  ],
  "w:1420010": [
   "boys",
@@ -48899,6 +51920,18 @@
   "involve",
   "be responsible for",
   "have knowledge of"
+ ],
+ "w:1420530": [
+  "knowledge",
+  "cleverness",
+  "wits",
+  "intellect",
+  "insight",
+  "brains",
+  "ingenuity",
+  "good sense",
+  "smartness",
+  "wise"
  ],
  "w:1420580": [
   "governor",
@@ -49069,6 +52102,41 @@
   "accommodate",
   "set down",
   "keep in mind"
+ ],
+ "w:1421970": [
+  "slowly",
+  "tardy",
+  "belated",
+  "sluggish",
+  "slower",
+  "later"
+ ],
+ "w:1422020": [
+  "being late",
+  "lateness",
+  "delays",
+  "fall behind",
+  "backwardness"
+ ],
+ "w:1422030": [
+  "delays",
+  "lag",
+  "postponement",
+  "deferral",
+  "late",
+  "delayed",
+  "tardiness",
+  "lateness"
+ ],
+ "w:1422050": [
+  "being late",
+  "late",
+  "tardy",
+  "be late",
+  "come late",
+  "late arrival",
+  "arrive late",
+  "show up late"
  ],
  "w:1422140": [
   "put up",
@@ -49332,6 +52400,15 @@
   "mideast",
   "mid east"
  ],
+ "w:1425160": [
+  "addicted",
+  "intoxication",
+  "be poisoned",
+  "dependency",
+  "food poisoning",
+  "toxicosis",
+  "addict"
+ ],
  "w:1425710": [
   "relations",
   "relationships",
@@ -49498,12 +52575,39 @@
   "anxiety",
   "nerves"
  ],
+ "w:1426890": [
+  "stationed",
+  "be stationed",
+  "posted",
+  "posting abroad",
+  "overseas posting",
+  "assignment",
+  "resident",
+  "residing",
+  "expatriate",
+  "expat",
+  "police box",
+  "local police officer"
+ ],
  "w:1426910": [
   "park",
   "car parking",
   "vehicle parking",
   "parking a car",
   "parking a vehicle"
+ ],
+ "w:1426920": [
+  "parking",
+  "parking area",
+  "parking lots",
+  "car parks",
+  "garage",
+  "parking structure",
+  "parking deck",
+  "parking place",
+  "parking spot",
+  "parking space",
+  "parking facility"
  ],
  "w:1426940": [
   "garrison",
@@ -49512,6 +52616,29 @@
   "quartering",
   "encampment",
   "station"
+ ],
+ "w:1426970": [
+  "in japan",
+  "stationed in japan",
+  "based in japan",
+  "posted in japan",
+  "to japan",
+  "japan-based",
+  "living in japan"
+ ],
+ "w:1426980": [
+  "stationed",
+  "station",
+  "be stationed",
+  "deployment",
+  "deploy",
+  "garrisoned",
+  "garrisoning",
+  "military presence",
+  "troops stationed",
+  "posting",
+  "basing",
+  "presence"
  ],
  "w:1427090": [
   "publication",
@@ -49748,6 +52875,20 @@
   "greater than",
   "mega"
  ],
+ "w:1429360": [
+  "transcend",
+  "transcending",
+  "transcendent",
+  "surpass",
+  "go beyond",
+  "rise above",
+  "exceed",
+  "transcendental",
+  "surpassing",
+  "overcome",
+  "beyond",
+  "rising above"
+ ],
  "w:1429410": [
   "overage",
   "overrun",
@@ -49901,6 +53042,19 @@
   "increase in wages",
   "wage raise",
   "wage growth"
+ ],
+ "w:1432030": [
+  "rent",
+  "lease",
+  "rental",
+  "renting",
+  "letting out",
+  "hire out",
+  "let",
+  "for rent",
+  "for lease",
+  "rent out",
+  "lease out"
  ],
  "w:1432330": [
   "drive in",
@@ -50350,6 +53504,11 @@
   "suit",
   "legal proceedings"
  ],
+ "w:1436460": [
+  "admirals",
+  "fleet commander",
+  "naval commander"
+ ],
  "w:1436540": [
   "extent",
   "level",
@@ -50358,6 +53517,41 @@
   "scale",
   "roughly",
   "around"
+ ],
+ "w:1436560": [
+  "closed",
+  "shut",
+  "locked",
+  "tightened",
+  "firm",
+  "tight",
+  "be tight"
+ ],
+ "w:1437060": [
+  "pick off",
+  "harvest",
+  "gather"
+ ],
+ "w:1437070": [
+  "extraction",
+  "excision",
+  "removing",
+  "surgical removal",
+  "extract",
+  "remove",
+  "resection"
+ ],
+ "w:1437080": [
+  "exposure",
+  "expose",
+  "uncover",
+  "crackdown",
+  "bust",
+  "raid",
+  "disclosure",
+  "unmask",
+  "arrest",
+  "detection"
  ],
  "w:1437260": [
   "pertaining to",
@@ -50423,6 +53617,16 @@
   "railway fan",
   "train enthusiast"
  ],
+ "w:1437890": [
+  "steel frames",
+  "steel girders",
+  "steel beams",
+  "steel skeleton",
+  "steel framework",
+  "girder",
+  "iron frame",
+  "steel structure"
+ ],
  "w:1437960": [
   "rail",
   "rail line",
@@ -50440,6 +53644,13 @@
   "cinch",
   "slam dunk",
   "guaranteed winner"
+ ],
+ "w:1438080": [
+  "typical",
+  "example",
+  "typical example",
+  "prototype",
+  "paragon"
  ],
  "w:1438210": [
   "heavens",
@@ -50611,6 +53822,20 @@
   "traditional story",
   "tale"
  ],
+ "w:1442130": [
+  "infectious diseases",
+  "contagious diseases",
+  "contagion",
+  "contagious illness",
+  "infectious illness",
+  "epidemics",
+  "plague",
+  "pestilence",
+  "infection",
+  "communicable illness",
+  "transmittable disease",
+  "outbreak"
+ ],
  "w:1442260": [
   "custom",
   "customs",
@@ -50670,6 +53895,17 @@
   "light bulb",
   "bulb"
  ],
+ "w:1443220": [
+  "power supply",
+  "power source",
+  "power button",
+  "electricity",
+  "power switch",
+  "electric power",
+  "outlet",
+  "electrical outlet",
+  "power outlet"
+ ],
  "w:1443320": [],
  "w:1443530": [
   "commuter train",
@@ -50699,6 +53935,13 @@
   "electric railroad",
   "electric rail line",
   "electric line"
+ ],
+ "w:1443660": [
+  "electric lamp",
+  "light",
+  "lamp",
+  "light bulb",
+  "electric lighting"
  ],
  "w:1443720": [
   "radio waves",
@@ -50899,6 +54142,20 @@
   "power",
   "percentage"
  ],
+ "w:1445190": [
+  "boldness",
+  "daring",
+  "fearlessness",
+  "spirit",
+  "backbone",
+  "mettle",
+  "spunk",
+  "audacity",
+  "valor",
+  "valour",
+  "courageous",
+  "heart"
+ ],
  "w:1445270": [
   "mire",
   "sludge",
@@ -50930,6 +54187,12 @@
  ],
  "w:1445580": [
   "sat"
+ ],
+ "w:1445790": [
+  "fall down",
+  "fall over",
+  "be toppled",
+  "fall ill"
  ],
  "w:1445890": [
   "bankrupt",
@@ -51084,6 +54347,16 @@
   "southeast direction",
   "to the southeast"
  ],
+ "w:1448150": [
+  "east",
+  "eastern country",
+  "eastern countries",
+  "oriental countries",
+  "oriental nation",
+  "far east",
+  "eastern nation",
+  "asian country"
+ ],
  "w:1448160": [
   "northeastern",
   "north eastern",
@@ -51109,6 +54382,15 @@
   "water vapor",
   "water vapour",
   "haze"
+ ],
+ "w:1448730": [
+  "beacon"
+ ],
+ "w:1448760": [
+  "kerosine",
+  "paraffin oil",
+  "heating oil",
+  "coal oil"
  ],
  "w:1448860": [
   "strike",
@@ -51311,6 +54593,20 @@
   "mini",
   "kid"
  ],
+ "w:1450320": [
+  "free",
+  "let escape",
+  "let loose",
+  "let out",
+  "let slip",
+  "miss out on",
+  "miss out",
+  "let go of",
+  "liberate",
+  "fail to get",
+  "lose out on",
+  "let someone escape"
+ ],
  "w:1450330": [
   "run off",
   "bolt",
@@ -51324,6 +54620,47 @@
   "leak",
   "stay ahead",
   "remain in front"
+ ],
+ "w:1450440": [
+  "flee",
+  "get away",
+  "evade",
+  "avoid",
+  "escape from",
+  "run away",
+  "get out of",
+  "elude",
+  "break free",
+  "dodge",
+  "be relieved of",
+  "free oneself"
+ ],
+ "w:1450450": [
+  "running away",
+  "fleeing",
+  "run away",
+  "flee",
+  "getaway",
+  "escaping",
+  "on the run",
+  "breakout",
+  "absconding",
+  "abscond",
+  "fugitive"
+ ],
+ "w:1450470": [
+  "flee",
+  "run away",
+  "escaping",
+  "fugitive",
+  "on the run",
+  "getaway",
+  "desertion",
+  "defection",
+  "absconding",
+  "abscond",
+  "elope",
+  "eloping"
  ],
  "w:1450830": [
   "headscarf",
@@ -51562,6 +54899,18 @@
   "equally",
   "matching"
  ],
+ "w:1453580": [
+  "colleagues",
+  "coworkers",
+  "workmate",
+  "workmates",
+  "fellow worker",
+  "fellow workers",
+  "fellow employee",
+  "associates",
+  "peer",
+  "peers"
+ ],
  "w:1453640": [
   "sanctuary",
   "church",
@@ -51621,6 +54970,20 @@
   "discipline",
   "thoroughfare"
  ],
+ "w:1454170": [
+  "pathway",
+  "roadmap",
+  "routes",
+  "paths",
+  "line of reasoning",
+  "train of thought",
+  "track",
+  "line",
+  "sequence",
+  "trajectory",
+  "rationale",
+  "consistency"
+ ],
  "w:1454180": [
   "equipment",
   "gear",
@@ -51631,6 +54994,18 @@
   "tools",
   "utensils",
   "kit"
+ ],
+ "w:1454240": [
+  "moral",
+  "ethics",
+  "moral values",
+  "moral code",
+  "moral principles",
+  "moral education",
+  "ethic",
+  "virtue",
+  "decency",
+  "right and wrong"
  ],
  "w:1454290": [
   "street",
@@ -51740,6 +55115,24 @@
   "exceptional case",
   "special exception",
   "exception to the rule"
+ ],
+ "w:1455500": [
+  "toxin",
+  "toxic",
+  "poisonous",
+  "toxins",
+  "harmful"
+ ],
+ "w:1455570": [
+  "venomous",
+  "toxic nature"
+ ],
+ "w:1455580": [
+  "venomous tongue",
+  "biting remarks",
+  "sharp-tongued",
+  "barbed tongue",
+  "acid tongue"
  ],
  "w:1455770": [
   "antitrust",
@@ -51868,6 +55261,17 @@
   "surpass",
   "conquer"
  ],
+ "w:1457200": [
+  "be received",
+  "come",
+  "delivered"
+ ],
+ "w:1457210": [
+  "file",
+  "bring",
+  "hand in",
+  "submit"
+ ],
  "w:1457240": [
   "filing",
   "submission",
@@ -51909,6 +55313,20 @@
   "executive",
   "executive branch"
  ],
+ "w:1458510": [
+  "secretly",
+  "confidential",
+  "private",
+  "in secret",
+  "privately",
+  "hidden",
+  "between us",
+  "confidential matter",
+  "private matter",
+  "keep it secret",
+  "on the quiet",
+  "finances"
+ ],
  "w:1458770": [
   "inner side",
   "inside part",
@@ -51938,6 +55356,17 @@
   "string",
   "twine",
   "line"
+ ],
+ "w:1459850": [
+  "jomon period",
+  "jomon",
+  "jomon era",
+  "cord pattern",
+  "cord-marked pattern",
+  "rope pattern",
+  "cord marking",
+  "straw rope pattern",
+  "jomon pottery"
  ],
  "w:1459870": [
   "s"
@@ -52055,6 +55484,11 @@
   "second sack",
   "keystone",
   "second"
+ ],
+ "w:1463330": [
+  "two-bagger",
+  "doubles",
+  "double hit"
  ],
  "w:1463520": [
   "stamp pad",
@@ -52417,6 +55851,23 @@
   "annum",
   "over the hill"
  ],
+ "w:1468240": [
+  "new year greetings",
+  "new year greeting",
+  "new year's greeting",
+  "new year's visit",
+  "new year gift",
+  "happy new year"
+ ],
+ "w:1468250": [
+  "new year card",
+  "new year's cards",
+  "new year greeting card",
+  "new year's greeting card",
+  "new year postcard",
+  "new year's postcard",
+  "new years card"
+ ],
  "w:1468380": [
   "annual",
   "yearly",
@@ -52433,6 +55884,14 @@
   "end of the year",
   "year's end",
   "close of the year"
+ ],
+ "w:1469300": [
+  "age groups",
+  "age demographic",
+  "generation",
+  "age cohort",
+  "age band",
+  "age brackets"
  ],
  "w:1469320": [
   "mind",
@@ -52652,6 +56111,20 @@
   "order",
   "persuasion"
  ],
+ "w:1471130": [
+  "send",
+  "sending",
+  "dispatching",
+  "deploy",
+  "deploying",
+  "despatching",
+  "posting",
+  "temp",
+  "temp worker",
+  "temporary staff",
+  "agency worker",
+  "contract worker"
+ ],
  "w:1471200": [
   "smash"
  ],
@@ -52693,6 +56166,20 @@
   "shogi horse",
   "knight card",
   "courser"
+ ],
+ "w:1472100": [
+  "abolish",
+  "abolishment",
+  "discontinue",
+  "cancel",
+  "cancellation",
+  "scrap",
+  "scrapping",
+  "eliminate",
+  "elimination",
+  "termination",
+  "do away with",
+  "annul"
  ],
  "w:1472150": [
   "abolishment",
@@ -53011,6 +56498,47 @@
   "white birds",
   "white swan"
  ],
+ "w:1475480": [
+  "flimsy",
+  "sheer",
+  "bland",
+  "dilute",
+  "washed out",
+  "faded",
+  "pastel",
+  "scant",
+  "meager",
+  "meagre",
+  "tenuous",
+  "low"
+ ],
+ "w:1475500": [
+  "thin out",
+  "thin down",
+  "diluted",
+  "dilute with water",
+  "attenuate",
+  "lessen",
+  "reduce",
+  "moderate",
+  "mitigate",
+  "weakened",
+  "diluting"
+ ],
+ "w:1475520": [
+  "fade away",
+  "fade out",
+  "become faint",
+  "grow faint",
+  "dim",
+  "dwindle",
+  "diminish",
+  "weaken",
+  "wane",
+  "pale",
+  "grow dim",
+  "become thin"
+ ],
  "w:1475810": [
   "bombardment",
   "air raid",
@@ -53019,6 +56547,24 @@
   "attack",
   "strike",
   "raid"
+ ],
+ "w:1475850": [
+  "laughter",
+  "burst out laughing",
+  "laugh out loud",
+  "roar with laughter",
+  "laugh hard",
+  "big laugh",
+  "hearty laugh",
+  "laughing out loud",
+  "loud laughter"
+ ],
+ "w:1475880": [
+  "firecrackers",
+  "fireworks",
+  "banger",
+  "bangers",
+  "cracker"
  ],
  "w:1475900": [
   "blast",
@@ -53031,6 +56577,15 @@
   "explode",
   "detonate",
   "exploding"
+ ],
+ "w:1475910": [
+  "explode",
+  "detonate",
+  "burst",
+  "blow up",
+  "erupt",
+  "explosive",
+  "boom"
  ],
  "w:1476080": [
   "oats",
@@ -53158,6 +56713,13 @@
   "take revenge",
   "get revenge"
  ],
+ "w:1478190": [
+  "outrun",
+  "draw",
+  "pull",
+  "pluck",
+  "unsheathe"
+ ],
  "w:1478250": [
   "unrivalled",
   "unmatched",
@@ -53171,6 +56733,16 @@
   "standout",
   "supreme",
   "second to none"
+ ],
+ "w:1478300": [
+  "fundamental",
+  "sweeping",
+  "thorough",
+  "drastically",
+  "radically",
+  "root-and-branch",
+  "far-reaching",
+  "thoroughgoing"
  ],
  "w:1478440": [
   "chop",
@@ -53623,6 +57195,60 @@
   "skin-deep",
   "skin and bones"
  ],
+ "w:1483980": [
+  "conceal",
+  "keep secret",
+  "keep hidden",
+  "harbor",
+  "harbour",
+  "hold within",
+  "contain",
+  "possess",
+  "hide away",
+  "bottle up",
+  "hidden",
+  "secrete"
+ ],
+ "w:1484060": [
+  "secretaries",
+  "personal assistant",
+  "assistant",
+  "executive assistant",
+  "private assistant",
+  "secret document",
+  "treasured books",
+  "secret books",
+  "rare book",
+  "precious book",
+  "hidden book"
+ ],
+ "w:1484150": [
+  "secrets",
+  "confidential",
+  "hidden",
+  "classified",
+  "private",
+  "mysteries",
+  "covert",
+  "undisclosed",
+  "enigma",
+  "key",
+  "trick"
+ ],
+ "w:1484180": [
+  "untold story",
+  "inside story",
+  "hidden story",
+  "unknown story",
+  "secret tale",
+  "secret stories",
+  "behind-the-scenes story",
+  "backstory",
+  "untold tale",
+  "story behind",
+  "anecdote",
+  "little-known story"
+ ],
  "w:1484350": [
   "loss",
   "casualty",
@@ -53646,6 +57272,20 @@
   "accused person",
   "criminal defendant",
   "person accused"
+ ],
+ "w:1484440": [
+  "affected by disaster",
+  "disaster-stricken",
+  "stricken",
+  "affected",
+  "suffer damage",
+  "suffer",
+  "be hit",
+  "be affected",
+  "disaster victim",
+  "victims",
+  "damaged",
+  "hit by a disaster"
  ],
  "w:1484540": [
   "bombing",
@@ -53773,6 +57413,15 @@
   "pretty girl",
   "looker",
   "beaut"
+ ],
+ "w:1486600": [
+  "virtues",
+  "goodness",
+  "merit",
+  "good quality",
+  "moral excellence",
+  "good trait",
+  "virtuousness"
  ],
  "w:1486670": [
   "good looks",
@@ -54108,6 +57757,19 @@
   "captured stone",
   "beachfront"
  ],
+ "w:1490720": [
+  "beaches",
+  "seashore",
+  "shore",
+  "seaside",
+  "sea shore",
+  "beachside",
+  "shoreline",
+  "coast",
+  "sandy beach",
+  "strand",
+  "waterfront"
+ ],
  "w:1490740": [
   "impoverished",
   "penniless",
@@ -54121,6 +57783,41 @@
   "insufficient",
   "deficient",
   "limited"
+ ],
+ "w:1490800": [
+  "anemic",
+  "anaemic",
+  "iron deficiency",
+  "blood deficiency",
+  "low blood count",
+  "lack of blood",
+  "lightheadedness",
+  "faintness"
+ ],
+ "w:1490830": [
+  "poor",
+  "poverty-stricken",
+  "impoverishment",
+  "indigence",
+  "privation",
+  "deprivation",
+  "deficiency",
+  "scarcity",
+  "insufficiency",
+  "dearth",
+  "being poor",
+  "need of"
+ ],
+ "w:1490890": [
+  "poverty and wealth",
+  "rich or poor",
+  "wealth gap",
+  "rich and the poor",
+  "riches and poverty",
+  "haves and have-nots",
+  "wealth disparity",
+  "gap between rich and poor",
+  "economic status"
  ],
  "w:1491150": [
   "unease",
@@ -54144,6 +57841,19 @@
   "needed",
   "fundamental",
   "imperative"
+ ],
+ "w:1491910": [
+  "ill-omened",
+  "bad omen",
+  "ill omen",
+  "foreboding",
+  "bad luck",
+  "unfortunate",
+  "evil omen",
+  "portentous",
+  "unpropitious",
+  "jinxed",
+  "ominously"
  ],
  "w:1491950": [
   "downturn",
@@ -54235,6 +57945,19 @@
   "property",
   "immovable property",
   "landed property"
+ ],
+ "w:1494380": [
+  "immoral",
+  "lack of morality",
+  "wickedness",
+  "wrongdoing",
+  "fault",
+  "shortcoming",
+  "failing",
+  "corruption",
+  "vices",
+  "sinfulness",
+  "unworthy"
  ],
  "w:1494700": [
   "dissatisfied",
@@ -54383,6 +58106,62 @@
   "donation",
   "contribution",
   "gift"
+ ],
+ "w:1497110": [
+  "popularisation",
+  "dissemination",
+  "proliferation",
+  "prevalence",
+  "widespread use",
+  "become widespread",
+  "propagation",
+  "penetration"
+ ],
+ "w:1497190": [
+  "typical",
+  "standard"
+ ],
+ "w:1497280": [
+  "ordinary savings",
+  "regular savings account",
+  "demand deposit",
+  "bank account",
+  "checking account",
+  "current account"
+ ],
+ "w:1497360": [
+  "show",
+  "express",
+  "picture",
+  "wear",
+  "remember"
+ ],
+ "w:1497500": [
+  "surface",
+  "rise to the surface",
+  "emerge",
+  "come to the surface",
+  "emergence",
+  "float",
+  "come up",
+  "rise",
+  "climb",
+  "levitation",
+  "resurface"
+ ],
+ "w:1497520": [
+  "woodblock print",
+  "woodblock prints",
+  "japanese woodblock print",
+  "woodcut",
+  "japanese print"
+ ],
+ "w:1497610": [
+  "dad",
+  "my father",
+  "daddy",
+  "papa",
+  "pa"
  ],
  "w:1497630": [
   "parent",
@@ -54705,6 +58484,14 @@
   "rehabilitate",
   "return"
  ],
+ "w:1500750": [
+  "reconstruct",
+  "revive",
+  "restore",
+  "rebuild",
+  "renewal",
+  "rehabilitation"
+ ],
  "w:1500880": [
   "span",
   "extent",
@@ -54783,6 +58570,11 @@
   "replica",
   "facsimile",
   "copying"
+ ],
+ "w:1501620": [
+  "pay attention",
+  "make an effort",
+  "pay for"
  ],
  "w:1501760": [
   "buddha statue",
@@ -54931,6 +58723,28 @@
   "province",
   "territory"
  ],
+ "w:1504370": [
+  "separate",
+  "detach",
+  "split",
+  "isolate",
+  "division",
+  "segregate"
+ ],
+ "w:1504770": [],
+ "w:1504780": [
+  "powdered milk",
+  "dried milk",
+  "formula milk",
+  "dry milk"
+ ],
+ "w:1504880": [
+  "powder",
+  "powdered",
+  "dust",
+  "pulverized",
+  "powdery"
+ ],
  "w:1505080": [
   "message",
   "correspondence",
@@ -54967,6 +58781,20 @@
   "humanities",
   "fine arts",
   "literary"
+ ],
+ "w:1505330": [
+  "references",
+  "reference",
+  "documents",
+  "sources",
+  "texts",
+  "records",
+  "bibliography",
+  "publications",
+  "documentation",
+  "reference materials",
+  "papers",
+  "written materials"
  ],
  "w:1505340": [
   "paperback",
@@ -55107,6 +58935,46 @@
   "coexisting",
   "existing side by side"
  ],
+ "w:1508540": [
+  "close off",
+  "seal",
+  "bar"
+ ],
+ "w:1508550": [
+  "closed",
+  "end"
+ ],
+ "w:1508600": [
+  "closing",
+  "close",
+  "adjournment",
+  "end of a meeting",
+  "close a meeting",
+  "adjourn",
+  "closing ceremony"
+ ],
+ "w:1508730": [
+  "closing",
+  "ending",
+  "conclusion",
+  "closing ceremony",
+  "curtain fall",
+  "final curtain",
+  "finish",
+  "wrap up",
+  "adjournment",
+  "fall of the curtain",
+  "curtain falls",
+  "finale"
+ ],
+ "w:1508750": [
+  "uncooked rice",
+  "raw rice",
+  "husked rice",
+  "rice grain",
+  "rice grains",
+  "grain"
+ ],
  "w:1508900": [
   "united states",
   "united states of america",
@@ -55202,6 +59070,14 @@
   "modification",
   "modify",
   "reformation"
+ ],
+ "w:1511040": [
+  "changes",
+  "modify",
+  "alter",
+  "revise",
+  "amend",
+  "adjustment"
  ],
  "w:1511690": [
   "single hand",
@@ -55590,6 +59466,18 @@
   "financial support",
   "spot"
  ],
+ "w:1514800": [
+  "solicit",
+  "invite",
+  "raise",
+  "collect",
+  "grow stronger",
+  "intensify",
+  "grow",
+  "worsen",
+  "gather",
+  "canvass"
+ ],
  "w:1514810": [
   "fund-raising",
   "fundraiser",
@@ -55614,6 +59502,26 @@
   "call for applications",
   "floatation",
   "capital raising"
+ ],
+ "w:1514930": [
+  "daily life",
+  "way of life",
+  "everyday life",
+  "existence",
+  "living conditions",
+  "subsistence",
+  "household"
+ ],
+ "w:1514940": [
+  "spend time",
+  "earn a living",
+  "spend"
+ ],
+ "w:1514950": [
+  "evening",
+  "twilight",
+  "close of the year",
+  "end of year"
  ],
  "w:1514960": [
   "darken",
@@ -55740,6 +59648,20 @@
   "news report",
   "news reporting"
  ],
+ "w:1516160": [
+  "treasures",
+  "valuables",
+  "jewel",
+  "riches",
+  "precious thing",
+  "gem",
+  "valuable",
+  "prize",
+  "precious object",
+  "wealth",
+  "jewels",
+  "fortune"
+ ],
  "w:1516170": [
   "lottery tickets",
   "ticket",
@@ -55747,11 +59669,47 @@
   "sweepstake",
   "sweepstakes"
  ],
+ "w:1516190": [
+  "trove",
+  "gold mine",
+  "goldmine",
+  "treasure houses",
+  "vault",
+  "treasure chest",
+  "rich supply",
+  "abundance",
+  "wealth",
+  "source",
+  "mine",
+  "storehouse of"
+ ],
  "w:1516220": [
   "gemstone",
   "jewels",
   "gems",
   "precious stones"
+ ],
+ "w:1516300": [
+  "armfuls",
+  "retainer",
+  "employees"
+ ],
+ "w:1516310": [
+  "hold",
+  "carry",
+  "embrace",
+  "hug",
+  "bear",
+  "have on one's hands"
+ ],
+ "w:1516420": [
+  "aspirations",
+  "ambitions",
+  "resolution",
+  "plans",
+  "hope",
+  "goal",
+  "aim"
  ],
  "w:1516530": [
   "cast",
@@ -55886,6 +59844,13 @@
   "precept",
   "canon"
  ],
+ "w:1517480": [
+  "laws",
+  "statute",
+  "statutes",
+  "acts",
+  "legal"
+ ],
  "w:1518070": [
   "call",
   "drop by",
@@ -55953,6 +59918,37 @@
   "abundantly",
   "plentifully"
  ],
+ "w:1518220": [
+  "japanese movie",
+  "japanese films",
+  "japanese movies",
+  "japanese cinema",
+  "domestic film",
+  "domestic movie",
+  "japanese-style painting",
+  "japanese paintings"
+ ],
+ "w:1518230": [
+  "traditional japanese music",
+  "japanese traditional music",
+  "japanese songs",
+  "domestic music",
+  "j-pop",
+  "japanese popular music",
+  "japanese pop"
+ ],
+ "w:1518250": [
+  "japanese",
+  "japanese person",
+  "japanese citizen",
+  "japanese people",
+  "japanese nationals",
+  "countryman",
+  "compatriot",
+  "fellow countrymen",
+  "countrymen",
+  "compatriots"
+ ],
  "w:1518730": [
   "flight",
   "escape",
@@ -55961,6 +59957,48 @@
   "asylum",
   "desertion",
   "refugee"
+ ],
+ "w:1519210": [
+  "leave behind",
+  "leave",
+  "forgot",
+  "forgotten",
+  "forgetting",
+  "lose track of",
+  "neglect",
+  "fail to remember",
+  "not remember",
+  "overlook",
+  "be forgetful",
+  "slip one's mind"
+ ],
+ "w:1519230": [
+  "forgotten item",
+  "lost item",
+  "lost property",
+  "forgotten thing",
+  "something left behind",
+  "item left behind",
+  "forgotten items",
+  "lost articles",
+  "things left behind",
+  "left luggage",
+  "forgotten belongings",
+  "something forgotten"
+ ],
+ "w:1519280": [
+  "end of year party",
+  "year-end celebration",
+  "end of year celebration",
+  "year-end gathering",
+  "year-end dinner",
+  "year-end drinking party",
+  "company year-end party",
+  "office year-end party",
+  "year-end get-together",
+  "end of year gathering",
+  "year-end banquet",
+  "holiday party"
  ],
  "w:1519340": [
   "rampage",
@@ -56070,6 +60108,20 @@
   "shield",
   "protect"
  ],
+ "w:1520360": [
+  "disaster prevention",
+  "disaster readiness",
+  "disaster management",
+  "emergency preparedness",
+  "disaster mitigation",
+  "disaster protection",
+  "disaster preparation",
+  "disaster risk reduction",
+  "disaster control",
+  "prevention of disasters",
+  "disaster safety",
+  "disaster prep"
+ ],
  "w:1520380": [
   "prevent",
   "preventing",
@@ -56092,6 +60144,11 @@
   "security measures",
   "security system",
   "security device"
+ ],
+ "w:1520670": [
+  "northern",
+  "northward",
+  "north side"
  ],
  "w:1520750": [
   "nordic region",
@@ -56265,6 +60322,16 @@
   "counter for fields",
   "counter for rice paddies"
  ],
+ "w:1524630": [
+  "number of sheets",
+  "count",
+  "number of pages",
+  "number of copies",
+  "number of items",
+  "quantity",
+  "sheet count",
+  "page count"
+ ],
  "w:1524650": [
   "per",
   "each and every",
@@ -56303,12 +60370,54 @@
   "once a second",
   "one per second"
  ],
+ "w:1524750": [
+  "curtains",
+  "stage curtain",
+  "drape",
+  "drapes",
+  "scene",
+  "acts",
+  "finish",
+  "ending",
+  "conclusion",
+  "turn",
+  "hanging",
+  "screen"
+ ],
+ "w:1524780": [
+  "dawn",
+  "curtain rise",
+  "curtain raising",
+  "raising of the curtain",
+  "kickoff",
+  "launch",
+  "onset",
+  "outset",
+  "inauguration",
+  "advent",
+  "debut",
+  "commencement"
+ ],
  "w:1524810": [
   "senior division",
   "first division",
   "top rank",
   "top grade",
   "upper division"
+ ],
+ "w:1524830": [
+  "staff officers",
+  "military staff",
+  "general staff",
+  "aide",
+  "aides",
+  "adviser",
+  "advisor",
+  "advisers",
+  "advisors",
+  "staff member",
+  "staff members",
+  "senior aide"
  ],
  "w:1525250": [
   "conclusion",
@@ -56372,6 +60481,21 @@
   "fulfill",
   "fulfil"
  ],
+ "w:1526900": [
+  "expiry",
+  "expire",
+  "end",
+  "completion",
+  "maturity",
+  "expired",
+  "lapse"
+ ],
+ "w:1526910": [
+  "full bases",
+  "loaded bases",
+  "bases full",
+  "full house"
+ ],
  "w:1526960": [
   "savor",
   "savour",
@@ -56413,6 +60537,14 @@
   "sixth lunar month",
   "lunar june"
  ],
+ "w:1527480": [
+  "single",
+  "not married",
+  "unwed",
+  "celibate",
+  "spinster",
+  "bachelor"
+ ],
  "w:1527830": [
   "undetermined",
   "not decided",
@@ -56424,6 +60556,16 @@
   "unconfirmed",
   "open",
   "pending decision"
+ ],
+ "w:1527990": [
+  "outstanding",
+  "arrears",
+  "in arrears",
+  "not paid",
+  "nonpayment",
+  "owing",
+  "due",
+  "payable"
  ],
  "w:1528040": [
   "fewer than",
@@ -56789,6 +60931,33 @@
   "well-defined",
   "certain"
  ],
+ "w:1532660": [
+  "chief",
+  "head",
+  "alliance leader",
+  "leading nation",
+  "hegemon"
+ ],
+ "w:1532670": [
+  "treaty",
+  "compact",
+  "league",
+  "solemn promise",
+  "sworn pact",
+  "vow",
+  "agreement"
+ ],
+ "w:1532680": [
+  "ally",
+  "close friend",
+  "comrade",
+  "staunch friend",
+  "trusted friend",
+  "partner",
+  "comrade-in-arms",
+  "allies",
+  "loyal friend"
+ ],
  "w:1532710": [
   "stray",
   "wander",
@@ -56890,6 +61059,16 @@
   "sack",
   "dismiss"
  ],
+ "w:1533410": [
+  "traces",
+  "vestiges",
+  "remnant",
+  "remnants",
+  "image",
+  "memory",
+  "resemblance",
+  "likeness"
+ ],
  "w:1533500": [
   "surface area",
   "floor area",
@@ -56902,6 +61081,14 @@
   "interviewing",
   "employment interview",
   "meeting"
+ ],
+ "w:1533650": [
+  "models",
+  "scale model",
+  "mock-up",
+  "replica",
+  "miniature",
+  "prototype"
  ],
  "w:1533720": [
   "motif",
@@ -57006,6 +61193,25 @@
   "marker",
   "destination"
  ],
+ "w:1535850": [
+  "send back",
+  "bring back",
+  "undo",
+  "revert"
+ ],
+ "w:1535860": [
+  "returning",
+  "rebound",
+  "comeback",
+  "way back",
+  "coming back",
+  "return value"
+ ],
+ "w:1535880": [
+  "come back",
+  "get back",
+  "go home"
+ ],
  "w:1535930": [
   "questions",
   "queries",
@@ -57108,6 +61314,11 @@
   "minority party",
   "party out of power",
   "opposition bloc"
+ ],
+ "w:1537700": [
+  "man",
+  "fella",
+  "lad"
  ],
  "w:1537760": [
   "arrows",
@@ -57470,6 +61681,10 @@
   "sage",
   "authority figure"
  ],
+ "w:1541550": [
+  "venomous",
+  "harmful"
+ ],
  "w:1541620": [
   "renowned",
   "celebrated",
@@ -57506,6 +61721,20 @@
   "i heard",
   "approach"
  ],
+ "w:1541780": [
+  "origin",
+  "origins",
+  "heritage",
+  "background",
+  "ancestry",
+  "descent",
+  "provenance",
+  "tradition",
+  "bloodline",
+  "illustrious history",
+  "long history",
+  "prestige"
+ ],
  "w:1542070": [
   "fun",
   "playtime",
@@ -57534,6 +61763,15 @@
   "fairground",
   "pleasure ground"
  ],
+ "w:1542220": [
+  "hit-and-run",
+  "guerrilla attack",
+  "guerrilla",
+  "skirmish",
+  "mobile attack",
+  "commando raid",
+  "ss"
+ ],
  "w:1542270": [
   "campaign",
   "campaigning",
@@ -57543,6 +61781,12 @@
   "campaign tour",
   "speech tour",
   "whistle-stop tour"
+ ],
+ "w:1542350": [
+  "ministry of posts",
+  "postal ministry",
+  "post office ministry",
+  "ministry of posts and telecommunication"
  ],
  "w:1542380": [
   "mail",
@@ -57557,12 +61801,56 @@
   "shipping"
  ],
  "w:1542430": [],
+ "w:1542540": [
+  "grandeur",
+  "magnificence",
+  "majesty",
+  "grandiose",
+  "imposing",
+  "stately",
+  "awe-inspiring",
+  "spectacular",
+  "splendid",
+  "vast",
+  "heroic",
+  "grandly"
+ ],
+ "w:1542560": [
+  "eloquent",
+  "articulate",
+  "oratory",
+  "fluent",
+  "rhetoric",
+  "persuasiveness",
+  "silver tongue",
+  "well-spoken",
+  "eloquently",
+  "oratorical",
+  "gift of the gab",
+  "fluent speech"
+ ],
+ "w:1542600": [
+  "finance",
+  "funding",
+  "loans",
+  "lending",
+  "credit",
+  "fund",
+  "lend",
+  "advance"
+ ],
  "w:1542690": [
   "evening newspaper",
   "evening news"
  ],
  "w:1542730": [
   "supper"
+ ],
+ "w:1542770": [
+  "sunset",
+  "nightfall",
+  "sundown",
+  "evening twilight"
  ],
  "w:1542790": [
   "evening",
@@ -57700,6 +61988,24 @@
   "ruling parties and opposition parties",
   "parties in power and opposition",
   "parties in and out of government"
+ ],
+ "w:1544990": [
+  "entrust",
+  "leave in someone's care",
+  "check in",
+  "hand over",
+  "consign",
+  "put in charge",
+  "store",
+  "bank",
+  "trust with"
+ ],
+ "w:1545010": [
+  "deposit",
+  "put in",
+  "bank",
+  "pay in",
+  "deposit money"
  ],
  "w:1545020": [
   "savings",
@@ -57898,6 +62204,14 @@
   "need",
   "call"
  ],
+ "w:1546780": [
+  "call",
+  "call for",
+  "requirement",
+  "requisition",
+  "petition",
+  "postulate"
+ ],
  "w:1546800": [
   "ingredient",
   "constituent",
@@ -57927,6 +62241,13 @@
   "outgoing"
  ],
  "w:1547020": [],
+ "w:1547090": [
+  "nurture",
+  "nourish",
+  "sustain",
+  "keep",
+  "care for"
+ ],
  "w:1547190": [
   "fostering",
   "nurturing",
@@ -57950,6 +62271,34 @@
   "need",
   "want"
  ],
+ "w:1547330": [
+  "want",
+  "desire",
+  "wish for",
+  "wanted",
+  "desirable",
+  "wish",
+  "would like",
+  "i want"
+ ],
+ "w:1547350": [
+  "need",
+  "longing",
+  "desires",
+  "needs",
+  "appetite",
+  "demand"
+ ],
+ "w:1547410": [
+  "craving",
+  "greed",
+  "desires",
+  "longing",
+  "passion",
+  "want",
+  "cupidity",
+  "yearning"
+ ],
  "w:1547450": [
   "bathe",
   "bask",
@@ -57962,6 +62311,40 @@
   "bathing room",
   "bath chamber",
   "tub room"
+ ],
+ "w:1547490": [
+  "next month",
+  "month after",
+  "subsequent month",
+  "following months"
+ ],
+ "w:1547500": [
+  "week after",
+  "subsequent week"
+ ],
+ "w:1547510": [
+  "following day",
+  "the day after",
+  "tomorrow",
+  "next morning"
+ ],
+ "w:1547520": [
+  "next year",
+  "year after",
+  "subsequent year"
+ ],
+ "w:1547710": [
+  "upcoming",
+  "forthcoming",
+  "following"
+ ],
+ "w:1547720": [
+  "coming",
+  "come over",
+  "visit",
+  "show up",
+  "turn up",
+  "get here"
  ],
  "w:1547900": [
   "coming month",
@@ -57998,6 +62381,14 @@
   "backing",
   "resource",
   "help"
+ ],
+ "w:1548520": [
+  "entangle",
+  "tangle",
+  "be entangled",
+  "entwine",
+  "coil around",
+  "intertwine"
  ],
  "w:1548550": [
   "fall down",
@@ -58095,6 +62486,12 @@
   "interest charge",
   "finance charge",
   "borrowing cost"
+ ],
+ "w:1549650": [
+  "interest payments",
+  "payment of interest",
+  "interest",
+  "debt service"
  ],
  "w:1549660": [
   "usage",
@@ -58215,6 +62612,22 @@
   "pet",
   "adopted pet",
   "foster animal"
+ ],
+ "w:1550840": [
+  "separate",
+  "part",
+  "move away",
+  "come apart",
+  "drift away",
+  "be away"
+ ],
+ "w:1550880": [
+  "divorced",
+  "get divorced",
+  "get a divorce",
+  "divorcing",
+  "separation",
+  "marital breakup"
  ],
  "w:1550980": [
   "ground",
@@ -58444,6 +62857,16 @@
   "travelling",
   "tourism"
  ],
+ "w:1553290": [
+  "complete",
+  "finished",
+  "conclusion",
+  "done",
+  "over",
+  "termination",
+  "close",
+  "completed"
+ ],
  "w:1553310": [
   "acknowledgement",
   "acknowledgment",
@@ -58457,6 +62880,20 @@
   "agree",
   "acceptance",
   "permission"
+ ],
+ "w:1553400": [
+  "colleagues",
+  "comrades",
+  "companion",
+  "fellow worker",
+  "fellow workers",
+  "associate",
+  "peer",
+  "workmates",
+  "coworkers",
+  "partner",
+  "fellow",
+  "comrade in arms"
  ],
  "w:1553410": [
   "both houses",
@@ -58567,6 +63004,9 @@
   "realm",
   "jurisdiction"
  ],
+ "w:1554820": [
+  "skill"
+ ],
  "w:1555000": [
   "wrestler",
   "strongman",
@@ -58615,6 +63055,22 @@
   "silviculture",
   "forestry work",
   "forest work"
+ ],
+ "w:1555560": [
+  "confront"
+ ],
+ "w:1555570": [
+  "critical point",
+  "critical state",
+  "threshold",
+  "limit",
+  "border"
+ ],
+ "w:1555610": [
+  "emergency",
+  "ad hoc",
+  "makeshift",
+  "transient"
  ],
  "w:1555710": [
   "band",
@@ -58709,6 +63165,12 @@
   "salute",
   "present",
   "tip"
+ ],
+ "w:1557940": [
+  "years",
+  "years of age",
+  "lifetime",
+  "life span"
  ],
  "w:1558050": [],
  "w:1558160": [
@@ -58838,6 +63300,21 @@
   "alliance",
   "federal"
  ],
+ "w:1559870": [
+  "association",
+  "alliance",
+  "confederation",
+  "leagues"
+ ],
+ "w:1559900": [
+  "get in touch",
+  "notify",
+  "liaison",
+  "reach",
+  "inform",
+  "notice",
+  "correspond"
+ ],
  "w:1559960": [
   "side by side"
  ],
@@ -58933,6 +63410,14 @@
   "assisted living facility",
   "elderly home"
  ],
+ "w:1561150": [
+  "aged",
+  "elderly",
+  "old",
+  "senility",
+  "senescence",
+  "seniority"
+ ],
  "w:1561290": [
   "hexagonal",
   "six-sided",
@@ -59005,6 +63490,12 @@
   "wagyu cattle"
  ],
  "w:1562210": [],
+ "w:1562350": [
+  "say",
+  "talk to",
+  "speak to",
+  "speaking"
+ ],
  "w:1562400": [
   "topics",
   "subjects",
@@ -59031,6 +63522,18 @@
   "gulf shore",
   "gulf side",
   "bay side"
+ ],
+ "w:1575870": [
+  "dependency",
+  "depend",
+  "rely",
+  "dependent",
+  "be dependent",
+  "depend on",
+  "rely on",
+  "depending",
+  "relying",
+  "reliant"
  ],
  "w:1576060": [
   "two years ago"
@@ -59081,6 +63584,12 @@
   "ring",
   "beep"
  ],
+ "w:1577090": [
+  "false name",
+  "assumed name",
+  "fake name",
+  "anonym"
+ ],
  "w:1577100": [
   "gizmo",
   "thingamajig",
@@ -59126,6 +63635,18 @@
   "tubing",
   "air pipe"
  ],
+ "w:1577730": [
+  "donate",
+  "donating",
+  "contribution",
+  "contribute",
+  "donated",
+  "giving",
+  "endowment",
+  "presenting",
+  "bestowal",
+  "make a donation"
+ ],
  "w:1578010": [
   "fishes"
  ],
@@ -59160,6 +63681,18 @@
   "weaken",
   "diminish",
   "favor"
+ ],
+ "w:1578230": [
+  "tilt one's head",
+  "tilt head",
+  "cock one's head",
+  "cock",
+  "tip",
+  "bend",
+  "slope",
+  "incline the head",
+  "tilt the head",
+  "lean to one side"
  ],
  "w:1578330": [
   "lab",
@@ -59231,6 +63764,12 @@
   "enact",
   "enactment"
  ],
+ "w:1579540": [
+  "verse",
+  "poem",
+  "songs and poems",
+  "poetic works"
+ ],
  "w:1579640": [
   "weaver festival",
   "festival of the weaver girl",
@@ -59268,6 +63807,20 @@
   "strain",
   "pressure"
  ],
+ "w:1579960": [
+  "severe injury",
+  "serious injuries",
+  "grave injury",
+  "severe wound",
+  "critical injury",
+  "major injury",
+  "badly hurt",
+  "seriously injured",
+  "seriously wounded",
+  "severely injured",
+  "heavy wound",
+  "grievous injury"
+ ],
  "w:1579980": [
   "duplicate",
   "overlap",
@@ -59277,6 +63830,19 @@
   "duplicating",
   "repetitious",
   "overlay"
+ ],
+ "w:1580260": [
+  "wounds",
+  "injuries",
+  "damage",
+  "blemish",
+  "scratches",
+  "scars",
+  "cuts",
+  "trauma",
+  "mark",
+  "dent",
+  "fault"
  ],
  "w:1580350": [
   "upper chamber",
@@ -59483,6 +64049,21 @@
   "trainee",
   "mentee"
  ],
+ "w:1581990": [
+  "pick off",
+  "pluck off",
+  "nip",
+  "harvest",
+  "gather",
+  "nip in the bud",
+  "snip off"
+ ],
+ "w:1582030": [
+  "emperor",
+  "japanese emperor",
+  "tenno",
+  "mikado"
+ ],
  "w:1582120": [
   "outlet",
   "business",
@@ -59513,6 +64094,11 @@
   "defect",
   "topple"
  ],
+ "w:1582140": [
+  "kindle",
+  "light up",
+  "turn on a light"
+ ],
  "w:1582200": [
   "on the road",
   "along the way",
@@ -59522,6 +64108,12 @@
   "in the course of",
   "during",
   "middle"
+ ],
+ "w:1582290": [
+  "lights",
+  "lamps",
+  "lamplight",
+  "lantern"
  ],
  "w:1582310": [
   "brain",
@@ -59687,6 +64279,24 @@
   "wrap around",
   "present"
  ],
+ "w:1584080": [
+  "treasures",
+  "prized possessions",
+  "precious thing",
+  "valuables",
+  "treasured possession",
+  "treasured items",
+  "precious things",
+  "prize",
+  "jewel",
+  "gem",
+  "keepsake",
+  "heirloom"
+ ],
+ "w:1584090": [
+  "nurture",
+  "carry"
+ ],
  "w:1584180": [
   "northern side",
   "north face",
@@ -59767,6 +64377,13 @@
   "area around",
   "side"
  ],
+ "w:1584800": [
+  "gates",
+  "gateway",
+  "front gate",
+  "school of thought",
+  "sect"
+ ],
  "w:1584990": [
   "summer kimono",
   "cotton kimono",
@@ -59776,11 +64393,27 @@
   "cotton robe",
   "summer robe"
  ],
+ "w:1585000": [
+  "following morning",
+  "morning after",
+  "next day's morning"
+ ],
  "w:1585040": [
   "coming spring",
   "spring of next year",
   "next year's spring",
   "next springtime"
+ ],
+ "w:1585190": [
+  "sanitarium",
+  "sanitorium",
+  "convalescent home",
+  "nursing home",
+  "rest home",
+  "health resort",
+  "hospice",
+  "sanatoria",
+  "sanatoriums"
  ],
  "w:1585230": [
   "sample",
@@ -59845,6 +64478,15 @@
   "warm",
   "be warmed"
  ],
+ "w:1587040": [
+  "tell",
+  "speak",
+  "state",
+  "saying",
+  "be called",
+  "mention",
+  "express"
+ ],
  "w:1587070": [
   "utilize",
   "utilise",
@@ -59896,6 +64538,13 @@
   "rank",
   "class",
   "grade"
+ ],
+ "w:1587690": [
+  "enthusiasm",
+  "willingness",
+  "zeal",
+  "volition",
+  "incentive"
  ],
  "w:1588120": [
   "chant",
@@ -60013,6 +64662,20 @@
   "off the shoreline",
   "at sea"
  ],
+ "w:1589030": [
+  "gifts",
+  "presents",
+  "offering",
+  "token",
+  "gift item"
+ ],
+ "w:1589040": [
+  "late",
+  "delayed",
+  "behind",
+  "overdue",
+  "lag"
+ ],
  "w:1589060": [
   "execute",
   "accomplish",
@@ -60027,6 +64690,11 @@
   "administer",
   "behave"
  ],
+ "w:1589080": [
+  "restrain",
+  "control",
+  "pin"
+ ],
  "w:1589090": [
   "place",
   "set",
@@ -60040,6 +64708,25 @@
   "end",
   "quell",
   "present"
+ ],
+ "w:1589150": [
+  "push out",
+  "pushing out",
+  "bases-loaded walk",
+  "walk-in run",
+  "bearing"
+ ],
+ "w:1589200": [
+  "be afraid",
+  "afraid",
+  "be scared of",
+  "dread",
+  "be frightened of",
+  "be scared",
+  "scared",
+  "frightened",
+  "be fearful of",
+  "fearful"
  ],
  "w:1589320": [
   "idea",
@@ -60134,6 +64821,19 @@
   "things bought",
   "goods purchased"
  ],
+ "w:1589780": [
+  "switch",
+  "swap",
+  "trade",
+  "change over",
+  "swap out",
+  "switch out",
+  "replace with",
+  "exchange for",
+  "refresh",
+  "substitute for",
+  "change out"
+ ],
  "w:1589820": [
   "odor",
   "odour",
@@ -60189,6 +64889,15 @@
   "lease",
   "lend",
   "check out"
+ ],
+ "w:1590325": [
+  "temporary",
+  "makeshift",
+  "provisional",
+  "temporary building",
+  "temporary housing",
+  "hypothesis",
+  "prefabricated"
  ],
  "w:1590480": [
   "looks",
@@ -60311,6 +65020,20 @@
   "foundation",
   "measurement"
  ],
+ "w:1591380": [
+  "diluted",
+  "faint",
+  "scarce",
+  "rare",
+  "rarified",
+  "thinness",
+  "weakness",
+  "lack",
+  "scant",
+  "low",
+  "feeble",
+  "slight"
+ ],
  "w:1591400": [
   "donating",
   "donate",
@@ -60397,6 +65120,13 @@
   "government",
   "kingdom",
   "native country"
+ ],
+ "w:1592270": [
+  "necks",
+  "fired",
+  "sacked",
+  "dismissed",
+  "throat"
  ],
  "w:1592380": [
   "depot",
@@ -60517,6 +65247,20 @@
   "thoroughly",
   "sufficiently"
  ],
+ "w:1593470": [
+  "seasonal clothes change",
+  "change of clothes",
+  "wardrobe change",
+  "changing clothes",
+  "clothing change",
+  "seasonal wardrobe change",
+  "makeover",
+  "overhaul",
+  "refurbishment",
+  "remodeling",
+  "remodelling",
+  "rebranding"
+ ],
  "w:1593570": [
   "know",
   "aware",
@@ -60528,6 +65272,19 @@
  "w:1593610": [
   "olympiad",
   "five rings"
+ ],
+ "w:1593660": [
+  "search around",
+  "hunt around",
+  "look around",
+  "search everywhere",
+  "look everywhere",
+  "look high and low",
+  "hunt",
+  "rummage",
+  "search about",
+  "scour",
+  "search all over"
  ],
  "w:1593670": [
   "scour",
@@ -60583,6 +65340,12 @@
   "quieten",
   "calm"
  ],
+ "w:1594320": [
+  "subcontracting",
+  "subcontractors",
+  "outsourcing",
+  "subcontracted work"
+ ],
  "w:1594370": [
   "forty-ninth day after death",
   "49th day",
@@ -60618,6 +65381,18 @@
   "publishing",
   "book publisher"
  ],
+ "w:1594970": [
+  "invite",
+  "inviting",
+  "summons",
+  "calling",
+  "invitations"
+ ],
+ "w:1594990": [
+  "lights out",
+  "turn off the lights",
+  "switch off the lights"
+ ],
  "w:1595084": [
   "back away",
   "back off",
@@ -60652,6 +65427,11 @@
   "turn of events",
   "case",
   "affair"
+ ],
+ "w:1595270": [
+  "dictionaries",
+  "glossary",
+  "wordbook"
  ],
  "w:1595300": [
   "young",
@@ -60741,6 +65521,20 @@
   "great-grandchildren",
   "great grandkids"
  ],
+ "w:1596450": [
+  "bookbinding",
+  "book binding",
+  "book design",
+  "cover design",
+  "book cover",
+  "book cover design",
+  "cover art",
+  "book jacket",
+  "jacket design",
+  "bind",
+  "binding design",
+  "book layout"
+ ],
  "w:1596570": [
   "honest",
   "open",
@@ -60808,6 +65602,20 @@
   "rise",
   "be standing",
   "go up"
+ ],
+ "w:1597200": [
+  "rely",
+  "depend",
+  "lean on",
+  "resort to",
+  "trust",
+  "be dependent on"
+ ],
+ "w:1597250": [
+  "explore",
+  "exploring",
+  "adventure",
+  "quest"
  ],
  "w:1597300": [
   "short stories",
@@ -60925,6 +65733,16 @@
   "finalized",
   "finalised"
  ],
+ "w:1598810": [
+  "notice",
+  "filing",
+  "application",
+  "form",
+  "declaration",
+  "submission",
+  "notifications",
+  "reports"
+ ],
  "w:1598820": [
   "detain",
   "restrain",
@@ -60958,6 +65776,15 @@
   "absorb",
   "admit",
   "decide"
+ ],
+ "w:1599290": [
+  "confederation",
+  "coalition",
+  "pact",
+  "ally",
+  "allies",
+  "allied",
+  "federation"
  ],
  "w:1599400": [
   "improve",
@@ -61002,6 +65829,20 @@
   "tree-lined avenue",
   "roadside tree"
  ],
+ "w:1599710": [
+  "turf",
+  "territories",
+  "home ground",
+  "patch",
+  "stomping ground",
+  "stamping ground",
+  "area of control",
+  "home range",
+  "cordon",
+  "roping",
+  "marking off",
+  "bailiwick"
+ ],
  "w:1600030": [
   "price hike",
   "hike",
@@ -61030,6 +65871,11 @@
   "price band",
   "price movement"
  ],
+ "w:1600240": [
+  "years old",
+  "years of age",
+  "ages"
+ ],
  "w:1600260": [
   "keep",
   "retain",
@@ -61055,6 +65901,11 @@
   "cheat",
   "include",
   "let join"
+ ],
+ "w:1600290": [
+  "grow",
+  "grow out",
+  "improve"
  ],
  "w:1600300": [
   "increase",
@@ -61098,6 +65949,31 @@
   "in fact",
   "after all",
   "certainly"
+ ],
+ "w:1600820": [
+  "skilfulness",
+  "skillful",
+  "skilful",
+  "skill",
+  "dexterity",
+  "adeptness",
+  "proficiency",
+  "adroitness",
+  "versatility",
+  "competence",
+  "talent",
+  "expertise"
+ ],
+ "w:1600900": [
+  "talking",
+  "speaking",
+  "conversations",
+  "stories",
+  "tales",
+  "talks",
+  "discussion",
+  "rumour",
+  "matter"
  ],
  "w:1600910": [
   "conversation",
@@ -61158,6 +66034,20 @@
   "in exchange",
   "in return"
  ],
+ "w:1601880": [
+  "move",
+  "moving house",
+  "house moving",
+  "relocation",
+  "removal",
+  "relocating",
+  "moving out",
+  "moving in",
+  "house move",
+  "change of address",
+  "changing addresses",
+  "moving home"
+ ],
  "w:1601890": [
   "frenzied",
   "desperation",
@@ -61216,6 +66106,17 @@
   "wretchedness",
   "unfortunate"
  ],
+ "w:1602700": [
+  "attached",
+  "affiliated",
+  "attachment",
+  "affiliation",
+  "accessory",
+  "included",
+  "auxiliary",
+  "annexed",
+  "appendage"
+ ],
  "w:1602710": [
   "mother and father",
   "father and mother",
@@ -61223,6 +66124,20 @@
   "mum and dad",
   "dad and mom",
   "folks"
+ ],
+ "w:1602730": [
+  "seedling",
+  "cotyledon",
+  "seed leaf",
+  "sprouts",
+  "buds",
+  "shoot",
+  "seedlings",
+  "young sprout",
+  "two leaves",
+  "first leaves",
+  "infancy",
+  "beginnings"
  ],
  "w:1602800": [
   "craft",
@@ -61287,6 +66202,14 @@
   "drain away",
   "drink down",
   "gulp down"
+ ],
+ "w:1603860": [
+  "conch",
+  "sea snail",
+  "whelk",
+  "spiral-shelled snail",
+  "snail shell",
+  "gastropod"
  ],
  "w:1603990": [
   "district",
@@ -61434,6 +66357,18 @@
   "spot",
   "position"
  ],
+ "w:1604970": [
+  "crowded",
+  "packed",
+  "jammed",
+  "lined up",
+  "one after another",
+  "crowding",
+  "full of",
+  "chock-full",
+  "busy",
+  "back-to-back"
+ ],
  "w:1605130": [
   "suggestion",
   "petition",
@@ -61475,6 +66410,45 @@
   "clothes drying frame",
   "airer"
  ],
+ "w:1605560": [
+  "boss",
+  "employers",
+  "hirer",
+  "master",
+  "proprietor",
+  "owner",
+  "business owner",
+  "principal",
+  "manager",
+  "patron"
+ ],
+ "w:1605570": [
+  "engage",
+  "recruit",
+  "rent",
+  "sign on",
+  "retain",
+  "contract",
+  "enlist",
+  "take into employment",
+  "put on the payroll",
+  "bring on",
+  "lease"
+ ],
+ "w:1605660": [
+  "gallant figure",
+  "heroic figure",
+  "brave figure",
+  "majestic appearance",
+  "imposing appearance",
+  "impressive figure",
+  "noble figure",
+  "grand figure",
+  "heroic appearance",
+  "majestic sight",
+  "splendid figure",
+  "commanding presence"
+ ],
  "w:1605670": [
   "voluntary retirement",
   "retire",
@@ -61486,6 +66460,12 @@
   "make way",
   "stand down",
   "withdraw"
+ ],
+ "w:1605680": [
+  "postage",
+  "postal",
+  "letters",
+  "mails"
  ],
  "w:1605810": [
   "community",
@@ -61583,6 +66563,14 @@
   "be divided",
   "be separated"
  ],
+ "w:1606620": [
+  "my own",
+  "our own",
+  "own",
+  "mine",
+  "ours",
+  "one's"
+ ],
  "w:1606650": [
   "my house",
   "my home",
@@ -61644,6 +66632,16 @@
   "percentage discount",
   "percent off"
  ],
+ "w:1607040": [
+  "our",
+  "ourselves",
+  "we all",
+  "all of us",
+  "us all",
+  "my",
+  "myself",
+  "you all"
+ ],
  "w:1607310": [
   "counter",
   "bird counter",
@@ -61662,6 +66660,26 @@
   "postwar years",
   "post world war ii",
   "post-wwii"
+ ],
+ "w:1607460": [
+  "bakumatsu",
+  "late edo period",
+  "late edo",
+  "end of edo",
+  "end of edo period",
+  "end of the edo",
+  "end of the shogunate",
+  "end of the tokugawa shogunate",
+  "fall of the shogunate",
+  "late tokugawa period",
+  "last days of the shogunate",
+  "closing days of the shogunate"
+ ],
+ "w:1608050": [
+  "minamoto",
+  "minamoto clan",
+  "genji clan",
+  "hikaru genji"
  ],
  "w:1608090": [
   "shimbashi"
@@ -61774,6 +66792,11 @@
   "multiple",
   "diverse"
  ],
+ "w:1610270": [
+  "ask",
+  "plea",
+  "requests"
+ ],
  "w:1610370": [
   "trade and industry ministry",
   "ministry of trade and industry",
@@ -61808,6 +66831,12 @@
   "tearful expression",
   "weepy face"
  ],
+ "w:1611060": [
+  "japan-korea",
+  "japan-south korea",
+  "japan and korea",
+  "japanese-south korean"
+ ],
  "w:1611200": [
   "outset",
   "commencement",
@@ -61816,6 +66845,11 @@
   "source",
   "root",
   "opening"
+ ],
+ "w:1611280": [
+  "pay",
+  "paying",
+  "sweep"
  ],
  "w:1611460": [
   "prefecture-run",
@@ -61841,6 +66875,20 @@
   "appealing",
   "gratifying",
   "welcome news"
+ ],
+ "w:1611980": [
+  "blessed",
+  "blessed with",
+  "be blessed",
+  "fortunate",
+  "be fortunate",
+  "lucky",
+  "be lucky",
+  "endowed with",
+  "be endowed with",
+  "gifted with",
+  "favored",
+  "favoured"
  ],
  "w:1612060": [
   "have",
@@ -61890,6 +66938,24 @@
   "on the roadway",
   "in the road"
  ],
+ "w:1612520": [
+  "secretly",
+  "in secret",
+  "privately",
+  "hidden",
+  "covert",
+  "stealthy",
+  "quiet",
+  "furtive",
+  "clandestine",
+  "concealed",
+  "sneaky",
+  "confidential"
+ ],
+ "w:1612910": [
+  "nonsensical",
+  "senseless"
+ ],
  "w:1613100": [
   "protesters",
   "demonstration",
@@ -61906,11 +66972,34 @@
   "outfit",
   "garment"
  ],
+ "w:1613340": [
+  "live alone",
+  "live by oneself",
+  "single life",
+  "solo living",
+  "one-person household",
+  "on one's own"
+ ],
  "w:1613410": [
   "handover",
   "transfer",
   "surrender",
   "yielding"
+ ],
+ "w:1613490": [
+  "space program",
+  "space programme",
+  "space research",
+  "space industry"
+ ],
+ "w:1613500": [
+  "space development agency"
+ ],
+ "w:1613540": [
+  "shadow government",
+  "opposition cabinet",
+  "shadow ministry",
+  "shadow cabinets"
  ],
  "w:1613570": [
   "swim"
@@ -61933,6 +67022,14 @@
   "in-home",
   "at home"
  ],
+ "w:1614090": [
+  "counterattack",
+  "fightback",
+  "rebound",
+  "turnaround",
+  "counteroffensive",
+  "rewinding"
+ ],
  "w:1614140": [
   "complete game",
   "pitch a complete game",
@@ -61953,6 +67050,11 @@
   "traditional herbal medicine",
   "chinese herbal medicine",
   "traditional medicine"
+ ],
+ "w:1614270": [
+  "court of summary offenses",
+  "summary courts",
+  "small claims court"
  ],
  "w:1614440": [
   "schedule",
@@ -62039,6 +67141,11 @@
   "fleeting",
   "foolish"
  ],
+ "w:1615490": [
+  "pureness",
+  "purity",
+  "sincere"
+ ],
  "w:1619720": [
   "pitching",
   "mound appearance",
@@ -62083,6 +67190,20 @@
   "seasonable",
   "prompt"
  ],
+ "w:1623500": [
+  "great luck",
+  "great fortune",
+  "excellent fortune",
+  "best luck",
+  "best fortune",
+  "very good luck",
+  "very good fortune",
+  "great blessing",
+  "very lucky",
+  "supreme luck",
+  "greatest luck",
+  "extremely good luck"
+ ],
  "w:1623530": [
   "college graduate",
   "graduate",
@@ -62102,6 +67223,15 @@
   "batter box",
   "time at bat",
   "appearance at bat"
+ ],
+ "w:1623810": [
+  "devonian",
+  "devonian era"
+ ],
+ "w:1624020": [
+  "toxic gas",
+  "poisonous gas",
+  "nerve gas"
  ],
  "w:1624160": [
   "soil and sand",
@@ -62124,6 +67254,20 @@
   "military deployment",
   "deployment",
   "dispatch"
+ ],
+ "w:1625510": [
+  "scrapped bill",
+  "dropped bill",
+  "killed bill",
+  "dead bill",
+  "shelved bill",
+  "abandoned bill",
+  "rejected plan",
+  "rejected proposal",
+  "scrapped plan",
+  "abandoned plan",
+  "discarded plan",
+  "withdrawn bill"
  ],
  "w:1628120": [
   "green leaves",
@@ -62156,6 +67300,22 @@
   "race ground",
   "horse racing course",
   "race course"
+ ],
+ "w:1630390": [
+  "financial markets",
+  "money markets",
+  "capital market",
+  "finance market"
+ ],
+ "w:1630420": [
+  "air raid",
+  "air strike",
+  "bombing",
+  "aerial bombardment",
+  "air raids",
+  "air strikes",
+  "bombardment",
+  "air attack"
  ],
  "w:1630470": [
   "reign",
@@ -62194,6 +67354,30 @@
  ],
  "w:1630720": [
   "construction ministry"
+ ],
+ "w:1630770": [
+  "offering flowers",
+  "laying of flowers",
+  "floral offering",
+  "laying a wreath",
+  "wreath",
+  "flower tribute",
+  "offer flowers",
+  "lay flowers",
+  "placing flowers",
+  "memorial flowers",
+  "floral wreath"
+ ],
+ "w:1630900": [
+  "harshness",
+  "rigor",
+  "rigour",
+  "sternness",
+  "difficulty",
+  "rigidity",
+  "toughness",
+  "hardship",
+  "rigorousness"
  ],
  "w:1630930": [
   "profit decline",
@@ -62272,6 +67456,16 @@
   "firebrand",
   "torch fire"
  ],
+ "w:1632880": [
+  "past",
+  "via",
+  "after",
+  "spanning",
+  "for a period of",
+  "over the course of",
+  "throughout the period",
+  "from over"
+ ],
  "w:1633690": [
   "stratum",
   "flight",
@@ -62281,6 +67475,20 @@
   "case",
   "instance",
   "event"
+ ],
+ "w:1633800": [
+  "running away",
+  "flight",
+  "fleeing",
+  "escaping",
+  "way out",
+  "avoidance",
+  "dodge",
+  "evasiveness",
+  "excuse",
+  "escape route",
+  "flee",
+  "run away"
  ],
  "w:1634040": [
   "question",
@@ -62336,6 +67544,15 @@
   "acquisition",
   "procurement"
  ],
+ "w:1636450": [
+  "connection",
+  "relation",
+  "tangle",
+  "link",
+  "involving",
+  "association",
+  "relevance"
+ ],
  "w:1637130": [
   "selling unwanted stocks",
   "divesting unwanted stocks",
@@ -62346,6 +67563,10 @@
   "concealment of bad loans",
   "bad loan concealment",
   "window dressing"
+ ],
+ "w:1637350": [
+  "korea",
+  "rok"
  ],
  "w:1638020": [
   "all evil",
@@ -62396,6 +67617,12 @@
   "tumult",
   "disruption"
  ],
+ "w:1641890": [
+  "return",
+  "give back",
+  "restoration",
+  "putting back"
+ ],
  "w:1642900": [
   "mixing",
   "blending",
@@ -62440,6 +67667,16 @@
   "old people",
   "senior"
  ],
+ "w:1644490": [
+  "leaving a party",
+  "leave the party",
+  "secession",
+  "defection",
+  "party defection",
+  "quitting the party",
+  "resignation from a party",
+  "leave a party"
+ ],
  "w:1644860": [
   "planting trees",
   "forestation",
@@ -62475,11 +67712,28 @@
   "combat record",
   "performance"
  ],
+ "w:1646200": [
+  "hold",
+  "cargo hold",
+  "ship hold",
+  "ship's cargo hold",
+  "cargo compartment",
+  "hatches",
+  "holds"
+ ],
  "w:1646560": [
   "line of longitude",
   "longitude line",
   "meridian line",
   "longitudinal line"
+ ],
+ "w:1646860": [
+  "myocardial",
+  "cardiac muscles",
+  "heart muscles",
+  "muscle of the heart",
+  "myocardial tissue",
+  "heart tissue"
  ],
  "w:1647350": [
   "tribe",
@@ -62525,6 +67779,20 @@
   "oldest grandchild",
   "first grandkid"
  ],
+ "w:1651560": [
+  "forget",
+  "forget entirely",
+  "forget all about",
+  "put behind",
+  "leave in the past",
+  "forget forever",
+  "be forgotten",
+  "consign to oblivion",
+  "forgotten",
+  "erase from memory",
+  "put out of mind",
+  "forget totally"
+ ],
  "w:1652350": [
   "kyoto city",
   "kyoto prefecture"
@@ -62563,6 +67831,14 @@
   "fast ball",
   "heater"
  ],
+ "w:1655170": [
+  "savings",
+  "deposits",
+  "bank deposits",
+  "bank savings",
+  "savings and deposits",
+  "savings account"
+ ],
  "w:1655260": [
   "spring",
   "springtime",
@@ -62579,6 +67855,31 @@
   "vis-a-vis the us",
   "vis-a-vis america",
   "american"
+ ],
+ "w:1655630": [
+  "rapprochement",
+  "accord",
+  "concord",
+  "amity",
+  "conciliation",
+  "reconcile",
+  "harmonize",
+  "harmonise",
+  "integration"
+ ],
+ "w:1656420": [
+  "day labor",
+  "day labour",
+  "day worker",
+  "day laborers",
+  "day labourers",
+  "daily worker",
+  "daily wage worker",
+  "casual labor",
+  "casual labour",
+  "daily hire",
+  "daily labor",
+  "temporary day work"
  ],
  "w:1656830": [
   "post town",
@@ -62627,6 +67928,15 @@
   "current season",
   "present season"
  ],
+ "w:1657690": [
+  "most favored nation status",
+  "most favoured nation status",
+  "most favored country",
+  "most favoured country",
+  "mfn status",
+  "favored nation",
+  "favoured nation"
+ ],
  "w:1657750": [
   "maximum",
   "greatest",
@@ -62635,6 +67945,12 @@
   "greatest number",
   "maximum number",
   "highest number"
+ ],
+ "w:1657830": [
+  "fiscal investment and loan programme",
+  "fiscal loan program",
+  "fiscal investments and loans",
+  "government investment and loans"
  ],
  "w:1657880": [
   "last autumn",
@@ -62796,6 +68112,20 @@
   "following",
   "after"
  ],
+ "w:1660220": [
+  "introduction letter",
+  "letter of recommendation",
+  "referral letter",
+  "reference letter",
+  "letter of reference",
+  "referral",
+  "recommendation letter",
+  "introductory letter",
+  "letters of introduction",
+  "reference",
+  "letter of referral",
+  "doctor's referral"
+ ],
  "w:1660440": [
   "brochure",
   "leaflet",
@@ -62811,6 +68141,20 @@
   "underlying trend",
   "undercurrents"
  ],
+ "w:1661720": [
+  "moral",
+  "ethics",
+  "integrity",
+  "honesty",
+  "good faith",
+  "honor",
+  "honour",
+  "principles",
+  "moral principles",
+  "moral obligation",
+  "righteousness",
+  "decency"
+ ],
  "w:1662330": [
   "amniotic liquid",
   "waters",
@@ -62818,6 +68162,14 @@
   "amnionic fluid",
   "liquor amnii",
   "amniotic water"
+ ],
+ "w:1662520": [
+  "postal service",
+  "postal administration",
+  "postal services",
+  "post",
+  "mail service",
+  "postal affairs"
  ],
  "w:1663330": [
   "slash-and-burn agriculture",
@@ -62837,11 +68189,33 @@
   "parish school",
   "school in a temple"
  ],
+ "w:1665280": [
+  "complete employment",
+  "total employment",
+  "maximum employment",
+  "zero unemployment",
+  "no unemployment"
+ ],
  "w:1672140": [
   "unquestioning",
   "undiscriminating",
   "indiscriminate",
   "unthinking"
+ ],
+ "w:1672550": [
+  "nonpartisan",
+  "unaffiliated",
+  "independents",
+  "no party affiliation",
+  "no affiliation",
+  "independent candidate",
+  "non-affiliated"
+ ],
+ "w:1673970": [
+  "stage manager",
+  "theater director",
+  "theatre director",
+  "director"
  ],
  "w:1674130": [
   "bet slip",
@@ -62861,6 +68235,18 @@
   "hippodrome",
   "horse track",
   "riding field"
+ ],
+ "w:1675110": [
+  "edo style",
+  "traditional tokyo style",
+  "old tokyo style",
+  "from tokyo bay",
+  "tokyo bay",
+  "tokyo bay style",
+  "edo fashion",
+  "tokyo fashion",
+  "in tokyo style",
+  "tokyo way"
  ],
  "w:1680790": [
   "eight layers",
@@ -62952,6 +68338,12 @@
   "career school",
   "professional training college"
  ],
+ "w:1703980": [
+  "collective negotiation",
+  "group negotiation",
+  "union negotiation",
+  "collective negotiations"
+ ],
  "w:1709230": [
   "several tens of thousands",
   "many thousands",
@@ -63013,6 +68405,43 @@
   "knot in wood",
   "watershed"
  ],
+ "w:1722530": [
+  "forgetful",
+  "forgetting things",
+  "forgetting",
+  "memory loss",
+  "memory lapse",
+  "lapse of memory",
+  "absent-mindedness",
+  "poor memory",
+  "be forgetful",
+  "bad memory",
+  "obliviousness"
+ ],
+ "w:1723760": [
+  "rice storehouse",
+  "granary",
+  "rice warehouse",
+  "rice barn",
+  "rice store",
+  "rice storage",
+  "grain storehouse",
+  "rice granaries",
+  "rice silo"
+ ],
+ "w:1729000": [
+  "breast augmentation",
+  "breast enhancement",
+  "bust enhancement",
+  "breast implants",
+  "large breasts",
+  "big breasts",
+  "large bust",
+  "full bosom",
+  "ample bosom",
+  "full bust",
+  "augmentation"
+ ],
  "w:1731950": [
   "writing and speech",
   "written and spoken language",
@@ -63060,6 +68489,27 @@
   "superconducting",
   "superconductive",
   "superconduction"
+ ],
+ "w:1748420": [
+  "precious sword",
+  "treasure sword",
+  "heirloom sword",
+  "prized sword",
+  "treasured blade",
+  "valuable sword",
+  "famous sword",
+  "trump card",
+  "secret weapon",
+  "family sword"
+ ],
+ "w:1748700": [
+  "swing votes",
+  "floating vote",
+  "floating votes",
+  "undecided vote",
+  "undecided voters",
+  "swing voters",
+  "floating voters"
  ],
  "w:1749070": [
   "combined with",
@@ -63122,9 +68572,25 @@
   "scholarship",
   "lofty rank"
  ],
+ "w:1750950": [
+  "recuperation",
+  "convalescence",
+  "recovery",
+  "recuperate",
+  "rest and recuperation",
+  "convalesce",
+  "relaxation",
+  "recover"
+ ],
  "w:1751200": [
   "psychological",
   "psychic"
+ ],
+ "w:1751490": [
+  "claim right",
+  "right of claim",
+  "right to claim",
+  "claim"
  ],
  "w:1755220": [
   "yamagata city",
@@ -63143,6 +68609,11 @@
   "mountain town",
   "mountainous village",
   "hill village"
+ ],
+ "w:1757120": [
+  "gymnastics",
+  "gymnastic apparatus",
+  "apparatus exercises"
  ],
  "w:1757800": [
   "chilly summer",
@@ -63201,6 +68672,34 @@
   "holding off"
  ],
  "w:1767090": [],
+ "w:1770460": [
+  "joint chiefs of staff",
+  "joint staff",
+  "joint staff conference",
+  "joint staff meeting",
+  "joint chiefs",
+  "integrated staff council",
+  "joint staff board",
+  "joint chiefs of staff council"
+ ],
+ "w:1770890": [
+  "morally",
+  "ethically",
+  "virtuous",
+  "righteous",
+  "principled",
+  "upright",
+  "decent",
+  "morally right"
+ ],
+ "w:1777290": [
+  "fixed deposit",
+  "certificate of deposit",
+  "fixed-term deposit",
+  "cd",
+  "time deposits",
+  "savings deposit"
+ ],
  "w:1777690": [
   "book hoarding",
   "hoarding books",
@@ -63209,12 +68708,30 @@
   "stockpiling unread books",
   "buying books without reading"
  ],
+ "w:1780400": [
+  "modern poems",
+  "modern poem",
+  "modern verse"
+ ],
  "w:1780780": [
   "hopeful",
   "optimistic",
   "wishing",
   "aspirational",
   "desirous"
+ ],
+ "w:1787140": [
+  "major earthquake",
+  "massive earthquake",
+  "huge earthquake",
+  "big earthquake",
+  "earthquake disaster",
+  "great quake",
+  "major quake",
+  "catastrophic earthquake",
+  "devastating earthquake",
+  "severe earthquake",
+  "great earthquake disaster"
  ],
  "w:1787330": [
   "war in the pacific",
@@ -63238,6 +68755,20 @@
   "special investigation unit",
   "special investigation department"
  ],
+ "w:1792360": [
+  "wage cut",
+  "salary cut",
+  "wage reduction",
+  "pay reduction",
+  "salary reduction"
+ ],
+ "w:1793880": [
+  "heart condition",
+  "cardiac disease",
+  "heart ailment",
+  "heart problem",
+  "cardiovascular disease"
+ ],
  "w:1794400": [
   "western bow",
   "western archery",
@@ -63260,6 +68791,21 @@
   "credit cooperative",
   "credit association",
   "cooperative bank"
+ ],
+ "w:1815680": [
+  "waterfront",
+  "beachfront",
+  "by the sea",
+  "coastline",
+  "littoral",
+  "seafront",
+  "bayside"
+ ],
+ "w:1815950": [
+  "space communications",
+  "satellite communication",
+  "satellite communications",
+  "space telecommunications"
  ],
  "w:1822710": [
   "this issue",
@@ -63330,6 +68876,25 @@
   "beat",
   "patrolling"
  ],
+ "w:1837470": [
+  "bring forward",
+  "move forward",
+  "move up",
+  "advance",
+  "accelerate",
+  "frontload",
+  "ahead of schedule",
+  "earlier",
+  "expedite"
+ ],
+ "w:1839920": [
+  "male flowers",
+  "male blossom",
+  "staminate flowers",
+  "stamen flower",
+  "male bloom",
+  "staminate blossom"
+ ],
  "w:1841410": [
   "white dot",
   "white spot",
@@ -63338,6 +68903,20 @@
   "winning",
   "win mark",
   "winning mark"
+ ],
+ "w:1843780": [
+  "chromosomes",
+  "chromosomal"
+ ],
+ "w:1844120": [
+  "seasonal feature",
+  "seasonal tradition",
+  "seasonal event",
+  "sign of the season",
+  "seasonal scene",
+  "seasonal sight",
+  "seasonal poem",
+  "seasonal custom"
  ],
  "w:1844500": [
   "young rice planter",
@@ -63372,6 +68951,24 @@
   "exact",
   "legitimate"
  ],
+ "w:1854060": [
+  "dye",
+  "dyed",
+  "coloring",
+  "colouring",
+  "dyed goods",
+  "dyed fabric",
+  "tinting",
+  "staining",
+  "dyework"
+ ],
+ "w:1855160": [
+  "following spring",
+  "spring after",
+  "next year's spring",
+  "spring of the next year",
+  "subsequent spring"
+ ],
  "w:1855190": [
   "attire",
   "clothing",
@@ -63391,6 +68988,13 @@
   "unintentionally",
   "wrongly",
   "incorrectly"
+ ],
+ "w:1864020": [
+  "buyback",
+  "buy back",
+  "repurchasing",
+  "buying back",
+  "redeem"
  ],
  "w:1876000": [
   "port authority",
@@ -63494,6 +69098,14 @@
   "surplus",
   "residue"
  ],
+ "w:1902520": [
+  "reimbursement",
+  "rebate",
+  "refunds",
+  "pay back",
+  "repay",
+  "reimburse"
+ ],
  "w:1905870": [
   "prefectural police force",
   "prefectural police department",
@@ -63580,6 +69192,19 @@
   "woven material",
   "cloth"
  ],
+ "w:1929950": [
+  "poems"
+ ],
+ "w:1934490": [
+  "foreman",
+  "site supervisor",
+  "site manager",
+  "field supervisor",
+  "construction foreman",
+  "job site supervisor",
+  "overseer",
+  "supervisor"
+ ],
  "w:1938570": [
   "disabled people",
   "disabled individual",
@@ -63593,11 +69218,31 @@
   "japanese central bank",
   "japan's central bank"
  ],
+ "w:1946980": [
+  "legal office",
+  "attorney's office",
+  "lawyer's office",
+  "law practice"
+ ],
  "w:1949190": [
   "others",
   "other people",
   "another",
   "rest"
+ ],
+ "w:1949620": [
+  "introduction",
+  "intro",
+  "blurb",
+  "profile",
+  "description",
+  "bio",
+  "introductory paragraph",
+  "introductory note",
+  "introduction text",
+  "synopsis",
+  "write-up",
+  "overview"
  ],
  "w:1949630": [
   "for lending",
@@ -63609,6 +69254,15 @@
   "hire",
   "for rental",
   "for hire"
+ ],
+ "w:1950540": [
+  "loudspeaker truck",
+  "propaganda truck",
+  "campaign truck",
+  "campaign van",
+  "sound car",
+  "loudspeaker car",
+  "propaganda van"
  ],
  "w:1951150": [
   "as a rule",
@@ -63794,6 +69448,10 @@
   "hurried",
   "premature",
   "ahead of time"
+ ],
+ "w:1956660": [
+  "mid-air",
+  "by heart"
  ],
  "w:1956680": [
   "writing",
@@ -64090,6 +69748,9 @@
   "studies"
  ],
  "w:2162470": [],
+ "w:2164610": [
+  "yokohama city"
+ ],
  "w:2164640": [
   "fukuoka city",
   "fukuoka prefecture"
@@ -64098,9 +69759,16 @@
   "kawasaki city",
   "city of kawasaki"
  ],
+ "w:2164700": [
+  "saitama prefecture",
+  "saitama city"
+ ],
  "w:2164710": [
   "shizuoka city",
   "shizuoka prefecture"
+ ],
+ "w:2164740": [
+  "hamamatsu city"
  ],
  "w:2211960": [
   "background",
@@ -64120,6 +69788,14 @@
   "fatigue",
   "burnout",
   "stamina loss"
+ ],
+ "w:2234500": [
+  "change notification",
+  "change of details form",
+  "change form",
+  "notice of change",
+  "change report",
+  "change of address notification"
  ],
  "w:2410410": [
   "retire",
@@ -64205,11 +69881,41 @@
   "lose a loved one",
   "lose a family member"
  ],
+ "w:2837166": [
+  "natural hot springs",
+  "hot spring",
+  "hot springs",
+  "natural thermal spring",
+  "thermal spring",
+  "natural spa",
+  "natural spring",
+  "natural hot spa",
+  "natural hotspring"
+ ],
  "w:2841455": [
   "home",
   "abode",
   "housing",
   "living quarters"
+ ],
+ "w:2844011": [
+  "state of emergency",
+  "emergency declaration",
+  "declaration of emergency",
+  "state of emergency declaration",
+  "emergency proclamation",
+  "declared state of emergency",
+  "declaring a state of emergency",
+  "declaration of state of emergency",
+  "proclamation of emergency"
+ ],
+ "w:2844997": [
+  "hold",
+  "cuddle",
+  "carry in one's arms",
+  "sit on eggs",
+  "incubate",
+  "hold close"
  ],
  "w:2846738": [
   "lots of",
