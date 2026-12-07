@@ -32,6 +32,8 @@ TAUGHT = re.compile("[(（]([぀-ヿ]+)[)）]")
 PRICES = {
     "claude-opus-5-5": {"input": 4.00, "output": 20.00, "cache_write": 5.00, "cache_read": 0.20},
     "claude-sonnet-5-5": {"input": 2.00, "output": 10.00, "cache_write": 2.50, "cache_read": 0.20},
+    # DeepSeek-V4.1-Flash, peak-hour list price (approximate; off-peak is about half).
+    "deepseek-flash": {"input": 0.30, "output": 1.20, "cache_write": 0.30, "cache_read": 0.03},
 }
 
 OUTPUT_SCHEMA = {

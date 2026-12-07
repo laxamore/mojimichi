@@ -156,3 +156,13 @@ class SchemaTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ExtraAnswersTest(unittest.TestCase):
+    def test_drops_listed_and_ignored_variants(self):
+        from dictbuilder.answers import clean
+
+        item = {"listed": ["sebelumnya", "lebih dulu", "pergi (ke suatu tempat)"]}
+        got = clean(item, ["Sebelum", "sebelumnya", "yang lebih dulu", "pergi", "dahulu", "dahulu", "先", "x" * 41])
+        # "sebelum" differs from a listed meaning only by -nya, which the app already ignores.
+        self.assertEqual(got, ["dahulu"])

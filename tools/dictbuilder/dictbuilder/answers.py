@@ -1,4 +1,4 @@
-"""Draft extra accepted answers for every course item with the Claude API.
+"""Draft extra accepted answers for every course item with an LLM (DeepSeek or Claude).
 
 Learners type meanings from memory, and the listed meanings are a few dictionary glosses: a
 right answer in other words ("sebelum" for 先, "prior" for "previous") would be marked wrong.
@@ -10,8 +10,13 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import re
 import sqlite3
+import threading
+import time
+import urllib.error
+import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -152,12 +157,59 @@ def _params(model: str, effort: str, lang: str, message: str) -> dict:
     }
 
 
+DEEPSEEK_URL = "https://api.deepseek.com/chat/completions"
+JSON_REPLY = (
+    '\nReply with only a JSON object: {"items": [{"key": "<the item key>", "answers": ["..."]}]}, '
+    "one entry per item, in the order given.\n"
+)
+
+
+class OutOfCredit(RuntimeError):
+    """The account has no balance left: no point sending the remaining requests."""
+
+
+def _deepseek(model: str, effort: str, lang: str, message: str, usage: Usage) -> list[dict]:
+    """One request to DeepSeek's OpenAI-style chat API, in JSON mode."""
+    body = json.dumps({
+        "model": model,
+        "messages": [
+            {"role": "system", "content": INSTRUCTIONS.format(language=LANGUAGES[lang]) + JSON_REPLY},
+            {"role": "user", "content": message},
+        ],
+        "response_format": {"type": "json_object"},
+        "reasoning_effort": effort,
+        "max_tokens": 32000,
+    }).encode()
+    headers = {"Authorization": f"Bearer {os.environ['DEEPSEEK_API_KEY']}", "Content-Type": "application/json"}
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(DEEPSEEK_URL, body, headers), timeout=900) as r:
+                data = json.load(r)
+            break
+        except (urllib.error.URLError, TimeoutError) as e:
+            detail = e.read().decode(errors="replace")[:300] if isinstance(e, urllib.error.HTTPError) else ""
+            if isinstance(e, urllib.error.HTTPError) and e.code == 402:
+                raise OutOfCredit(f"DeepSeek: {detail}") from e
+            if isinstance(e, urllib.error.HTTPError) and e.code in (400, 401, 403) or attempt == 3:
+                raise RuntimeError(f"DeepSeek: {e} {detail}") from e
+            time.sleep(10 * (attempt + 1))
+    u = data.get("usage", {})
+    usage.input += u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
+    usage.cache_read += u.get("prompt_cache_hit_tokens", 0)
+    usage.output += u.get("completion_tokens", 0)
+    choice = data["choices"][0]
+    if choice.get("finish_reason") == "length":
+        raise RuntimeError("response hit max_tokens")
+    return json.loads(choice["message"]["content"])["items"]
+
+
 def draft_answers(
     db_path: Path, content_dir: Path, log_path: Path, lang: str, what: str, model: str, effort: str, chunk_size: int, limit: int | None,
 ) -> float:
-    import anthropic
-
-    client = anthropic.Anthropic(max_retries=4)
+    deepseek = model.startswith("deepseek")
+    if not deepseek:
+        import anthropic
+    client = None if deepseek else anthropic.Anthropic(max_retries=4)
     db = sqlite3.connect(db_path)
     out_path = content_dir / "answers" / f"{lang}.json"
     existing = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {}
@@ -171,12 +223,29 @@ def draft_answers(
     by_id = {it["id"]: it for it in items}
     log.info("%s/%s: %d item(s)", lang, what, len(items))
 
-    def one(chunk: list[dict]):
-        message = "\n".join([f"Items ({len(chunk)}):", ""] + [f"- key {it['id']}: {it['brief']}" for it in chunk])
-        with client.messages.stream(**_params(model, effort, lang, message)) as stream:
-            return stream.get_final_message()
-
     usage = Usage()
+    stop = threading.Event()
+
+    def one(chunk: list[dict]) -> list[dict]:
+        if stop.is_set():
+            return []
+        message = "\n".join([f"Items ({len(chunk)}):", ""] + [f"- key {it['id']}: {it['brief']}" for it in chunk])
+        try:
+            if deepseek:
+                return _deepseek(model, effort, lang, message, usage)
+            with client.messages.stream(**_params(model, effort, lang, message)) as stream:
+                reply = stream.get_final_message()
+            usage.add(reply.usage)
+            return _parse_json_text(reply)["items"]
+        except OutOfCredit as e:
+            if not stop.is_set():
+                stop.set()
+                log.error("%s; stopping, rerun to continue where this left off", e)
+            return []
+        except (RuntimeError, json.JSONDecodeError, KeyError, StopIteration) as e:
+            log.warning("%s", e)
+            return []
+
     done: dict[str, list[str]] = {}
     for round_no in range(1, 3):
         pending = [it for it in items if it["key"] not in done]
@@ -184,20 +253,18 @@ def draft_answers(
             break
         chunks = [pending[i : i + chunk_size] for i in range(0, len(pending), chunk_size)]
         log.info("round %d: %d request(s)", round_no, len(chunks))
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            for message in pool.map(one, chunks):
-                usage.add(message.usage)
-                try:
-                    for row in _parse_json_text(message)["items"]:
-                        it = by_id.get(row["key"].strip())
-                        if it:
-                            done[it["key"]] = clean(it, row["answers"])
-                except (RuntimeError, json.JSONDecodeError, KeyError, StopIteration) as e:
-                    log.warning("%s", e)
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for rows in pool.map(one, chunks):
+                for row in rows:
+                    it = by_id.get(str(row.get("key", "")).strip())
+                    if it and isinstance(row.get("answers"), list):
+                        done[it["key"]] = clean(it, row["answers"])
         # Save after each round so an interrupted run keeps what it paid for.
         existing.update(done)
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(json.dumps(existing, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        if stop.is_set():
+            break
 
     missing = [it["key"] for it in items if it["key"] not in done]
     if missing:

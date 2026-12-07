@@ -1,0 +1,5859 @@
+{
+ "c:ノ": [
+  "garis serong",
+  "garis diagonal",
+  "miring",
+  "serong",
+  "diagonal"
+ ],
+ "c:ハ": [
+  "lapan"
+ ],
+ "c:マ": [],
+ "c:ユ": [],
+ "c:ヨ": [
+  "penyapu"
+ ],
+ "c:个": [
+  "manusia",
+  "individu"
+ ],
+ "c:丶": [
+  "noktah",
+  "bintik"
+ ],
+ "c:乃": [
+  "daripada"
+ ],
+ "c:乞": [
+  "minta",
+  "meminta",
+  "mohon",
+  "bermohon",
+  "mengemis",
+  "meminta-minta"
+ ],
+ "c:也": [
+  "pula",
+  "lagi",
+  "serta"
+ ],
+ "c:亅": [
+  "pengait",
+  "kail",
+  "gancu"
+ ],
+ "c:亠": [
+  "penutup",
+  "tudung"
+ ],
+ "c:儿": [
+  "kaki"
+ ],
+ "c:冂": [
+  "kerangka",
+  "rangka",
+  "pigura"
+ ],
+ "c:冖": [
+  "penutup",
+  "tutup"
+ ],
+ "c:冫": [
+  "air beku",
+  "es batu"
+ ],
+ "c:几": [],
+ "c:凵": [
+  "kotak",
+  "wadah terbuka",
+  "kotak tanpa tutup"
+ ],
+ "c:刈": [],
+ "c:初": [
+  "baju",
+  "busana",
+  "sandang"
+ ],
+ "c:勹": [
+  "bungkusan",
+  "pembungkus",
+  "membungkus",
+  "balutan",
+  "membalut"
+ ],
+ "c:勿": [
+  "janganlah",
+  "tidak boleh",
+  "tak boleh",
+  "dilarang"
+ ],
+ "c:匕": [
+  "sudu"
+ ],
+ "c:化": [
+  "manusia",
+  "individu"
+ ],
+ "c:匚": [
+  "kotak sisi",
+  "kotak di samping",
+  "kotak pinggir"
+ ],
+ "c:卜": [
+  "ramal",
+  "meramal",
+  "peramalan",
+  "tenung",
+  "prediksi"
+ ],
+ "c:卩": [
+  "cap",
+  "stempel",
+  "meterai"
+ ],
+ "c:厂": [
+  "cadas",
+  "tebing curam"
+ ],
+ "c:厶": [
+  "privat",
+  "personal",
+  "sendiri"
+ ],
+ "c:囗": [
+  "kurung",
+  "kandang"
+ ],
+ "c:夂": [
+  "musim salju"
+ ],
+ "c:奄": [
+  "sesak napas",
+  "sulit bernapas",
+  "tercekik",
+  "cekik"
+ ],
+ "c:宀": [
+  "bubungan"
+ ],
+ "c:尚": [
+  "mungil",
+  "mini"
+ ],
+ "c:尢": [
+  "timpang"
+ ],
+ "c:尤": [
+  "lumrah",
+  "normal",
+  "biasa",
+  "masuk akal"
+ ],
+ "c:尸": [
+  "jasad",
+  "jenazah"
+ ],
+ "c:屮": [
+  "pucuk",
+  "kecambah",
+  "taruk"
+ ],
+ "c:巛": [
+  "sungai berliku",
+  "sungai berbelok",
+  "sungai bengkok"
+ ],
+ "c:已": [],
+ "c:巴": [
+  "pusar",
+  "putaran",
+  "pusaran air"
+ ],
+ "c:并": [
+  "cula"
+ ],
+ "c:幺": [
+  "benang",
+  "benang kecil"
+ ],
+ "c:广": [
+  "tebing"
+ ],
+ "c:廴": [
+  "langkah lebar",
+  "langkah besar"
+ ],
+ "c:廾": [
+  "kedua tangan",
+  "dua belah tangan"
+ ],
+ "c:弋": [
+  "ritual",
+  "seremoni",
+  "ritus"
+ ],
+ "c:彑": [
+  "jungur babi",
+  "hidung babi"
+ ],
+ "c:彡": [
+  "rambut",
+  "helai",
+  "untaian rambut"
+ ],
+ "c:彳": [
+  "langkah kaki"
+ ],
+ "c:忙": [
+  "jantung"
+ ],
+ "c:戈": [
+  "tombak",
+  "tombak cabang"
+ ],
+ "c:扎": [],
+ "c:攵": [
+  "memukul",
+  "pukulan",
+  "hantam",
+  "menghantam",
+  "gebuk",
+  "menggebuk",
+  "sabet"
+ ],
+ "c:杰": [
+  "nyala",
+  "nyala api"
+ ],
+ "c:歹": [
+  "kematian",
+  "ajal",
+  "mati"
+ ],
+ "c:殳": [
+  "persenjataan"
+ ],
+ "c:毋": [
+  "emak",
+  "mama",
+  "bunda"
+ ],
+ "c:气": [
+  "uap air"
+ ],
+ "c:汁": [],
+ "c:滴": [
+  "akar pohon",
+  "akar tumbuhan",
+  "akar-akaran"
+ ],
+ "c:爻": [
+  "salib",
+  "palang",
+  "persilangan"
+ ],
+ "c:爿": [
+  "belahan kayu",
+  "kayu terbelah",
+  "kayu pecah"
+ ],
+ "c:犯": [
+  "hewan",
+  "satwa"
+ ],
+ "c:瓜": [],
+ "c:疋": [
+  "gulungan",
+  "kain gulungan",
+  "gulung kain"
+ ],
+ "c:疔": [
+  "sakit",
+  "kelainan"
+ ],
+ "c:癶": [
+  "jejak",
+  "tapak kaki",
+  "bekas kaki",
+  "jejak langkah"
+ ],
+ "c:礼": [
+  "mezbah"
+ ],
+ "c:禹": [
+  "tapak",
+  "bekas"
+ ],
+ "c:禾": [
+  "biji-bijian",
+  "serealia",
+  "padi-padian"
+ ],
+ "c:老": [
+  "lanjut usia",
+  "uzur"
+ ],
+ "c:而": [
+  "jenggot",
+  "jambang",
+  "brewok"
+ ],
+ "c:耒": [
+  "luku",
+  "membajak"
+ ],
+ "c:聿": [
+  "berus",
+  "sikat"
+ ],
+ "c:舛": [
+  "tarian"
+ ],
+ "c:艮": [
+  "timurlaut",
+  "arah timur laut"
+ ],
+ "c:艾": [
+  "rerumputan"
+ ],
+ "c:虍": [
+  "macan",
+  "rimau"
+ ],
+ "c:豕": [],
+ "c:豸": [
+  "luwak"
+ ],
+ "c:買": [
+  "jala",
+  "jaring-jaring"
+ ],
+ "c:辰": [
+  "naga zodiak",
+  "shio naga"
+ ],
+ "c:込": [
+  "jalan raya",
+  "jalur",
+  "rute"
+ ],
+ "c:邦": [
+  "kampung",
+  "dusun"
+ ],
+ "c:酉": [
+  "guci",
+  "tempayan",
+  "tempayan sake"
+ ],
+ "c:釆": [
+  "membedakan",
+  "beda",
+  "perbedaan"
+ ],
+ "c:阡": [
+  "perbukitan",
+  "bukit kecil"
+ ],
+ "c:隶": [
+  "menangkap",
+  "tangkapan"
+ ],
+ "c:隹": [
+  "burung",
+  "burung mungil"
+ ],
+ "c:韋": [
+  "kulit",
+  "kulit samak",
+  "kulit tersamak"
+ ],
+ "c:韭": [
+  "bawang daun",
+  "daun bawang"
+ ],
+ "c:頁": [
+  "lembar",
+  "halaman buku"
+ ],
+ "c:髟": [
+  "gondrong",
+  "rambut gondrong"
+ ],
+ "c:鬯": [
+  "rempah-rempah",
+  "bumbu"
+ ],
+ "c:鬲": [
+  "periuk",
+  "belanga",
+  "wajan"
+ ],
+ "c:黍": [
+  "jewawut",
+  "sekoi",
+  "milet"
+ ],
+ "c:｜": [
+  "batang",
+  "tiang",
+  "stik"
+ ],
+ "k:一": [
+  "eka",
+  "esa"
+ ],
+ "k:七": [],
+ "k:万": [
+  "10 ribu",
+  "10rb"
+ ],
+ "k:三": [
+  "tri"
+ ],
+ "k:上": [
+  "bagian atas",
+  "puncak",
+  "meningkat",
+  "terangkat",
+  "mengangkat",
+  "unggul"
+ ],
+ "k:下": [
+  "rendah",
+  "menurunkan",
+  "turunkan",
+  "memberikan",
+  "berikan",
+  "bawahan",
+  "lebih rendah",
+  "inferior"
+ ],
+ "k:不": [
+  "tak",
+  "bukan",
+  "kikuk"
+ ],
+ "k:世": [
+  "angkatan",
+  "bumi",
+  "jagat",
+  "rakyat",
+  "khalayak",
+  "warga"
+ ],
+ "k:両": [
+  "kedua-duanya",
+  "dua-duanya",
+  "kedua belah pihak",
+  "koin kuno jepang",
+  "mata uang kuno jepang"
+ ],
+ "k:中": [
+  "rerata",
+  "lagi",
+  "sentral",
+  "di tengah",
+  "menengah"
+ ],
+ "k:丸": [
+  "bulatan",
+  "bundar",
+  "lingkaran",
+  "sempurna",
+  "purnama",
+  "menggulung",
+  "mengerut",
+  "kapal"
+ ],
+ "k:主": [
+  "bos",
+  "atasan",
+  "juragan",
+  "pemilik",
+  "ketua",
+  "penguasa",
+  "pokok",
+  "induk"
+ ],
+ "k:乗": [
+  "mengendarai",
+  "daya",
+  "tenaga",
+  "kali",
+  "menaikkan",
+  "tumpangan"
+ ],
+ "k:乙": [
+  "terakhir",
+  "tiruan",
+  "salin",
+  "ganjil",
+  "unik",
+  "lucu",
+  "lawak",
+  "pintar",
+  "pandai",
+  "cerdik",
+  "kocak"
+ ],
+ "k:九": [],
+ "k:予": [
+  "dahulu",
+  "dulu",
+  "lebih dahulu",
+  "lebih dulu",
+  "diri saya"
+ ],
+ "k:争": [
+  "saing",
+  "bertanding",
+  "berkelahi",
+  "bertarung",
+  "konflik",
+  "percekcokan",
+  "pertengkaran",
+  "perdebatan",
+  "bersengketa",
+  "beradu",
+  "adu mulut"
+ ],
+ "k:事": [
+  "masalah",
+  "soal",
+  "peristiwa",
+  "kejadian",
+  "keadaan"
+ ],
+ "k:二": [
+  "dwi"
+ ],
+ "k:五": [
+  "panca"
+ ],
+ "k:井": [
+  "perigi",
+  "masyarakat",
+  "kerangka sumur"
+ ],
+ "k:亡": [
+  "mati",
+  "wafat",
+  "tewas",
+  "hancur",
+  "lenyap"
+ ],
+ "k:交": [
+  "campur",
+  "bercampur",
+  "percampuran",
+  "berhubungan",
+  "interaksi",
+  "silang"
+ ],
+ "k:京": [
+  "ibukota",
+  "pusat pemerintahan",
+  "sepuluh kuadriliun"
+ ],
+ "k:人": [
+  "insan",
+  "individu"
+ ],
+ "k:今": [
+  "kini",
+  "saat ini",
+  "masa kini"
+ ],
+ "k:仕": [
+  "bertugas",
+  "bekerja",
+  "mengerjakan",
+  "pegawai",
+  "petugas",
+  "pelayan",
+  "mengurus"
+ ],
+ "k:他": [
+  "lain-lain"
+ ],
+ "k:付": [
+  "lekat",
+  "tempel",
+  "tempelkan",
+  "lampir",
+  "lampirkan",
+  "rujuk",
+  "tambah",
+  "tambahkan",
+  "menyertakan",
+  "mencantumkan",
+  "mengacu",
+  "menyatukan"
+ ],
+ "k:代": [
+  "menggantikan",
+  "penggantian",
+  "pertukaran",
+  "konversi",
+  "zaman",
+  "era",
+  "generasi",
+  "abad",
+  "masa",
+  "biaya",
+  "ongkos",
+  "wakil"
+ ],
+ "k:令": [
+  "dekrit",
+  "aturan",
+  "undang-undang",
+  "instruksi",
+  "arahan",
+  "aba-aba",
+  "suruhan",
+  "titah",
+  "bagus",
+  "elok"
+ ],
+ "k:以": [
+  "lewat",
+  "sebab",
+  "dibanding",
+  "dibandingkan",
+  "daripada",
+  "memakai"
+ ],
+ "k:仲": [
+  "penengah",
+  "mediator",
+  "relasi",
+  "kaitan",
+  "pertemanan",
+  "persahabatan",
+  "teman"
+ ],
+ "k:件": [
+  "masalah",
+  "kejadian",
+  "soal",
+  "barang",
+  "unit"
+ ],
+ "k:任": [
+  "kewajiban",
+  "amanah",
+  "jabatan",
+  "mempercayakan",
+  "menyerahkan",
+  "menugaskan",
+  "melantik"
+ ],
+ "k:休": [
+  "libur",
+  "rehat",
+  "cuti",
+  "liburan",
+  "santai"
+ ],
+ "k:会": [
+  "menemui",
+  "menjumpai",
+  "sidang",
+  "musyawarah",
+  "perhimpunan",
+  "organisasi",
+  "serikat",
+  "perayaan",
+  "resepsi",
+  "interviu",
+  "kumpulan"
+ ],
+ "k:伝": [
+  "legenda",
+  "tradisi",
+  "menelusuri",
+  "mengirim",
+  "mengirimkan",
+  "menyebarkan",
+  "menurunkan",
+  "mewariskan",
+  "memberitakan"
+ ],
+ "k:位": [
+  "kedudukan",
+  "jabatan",
+  "posisi",
+  "derajat",
+  "taraf",
+  "singgasana",
+  "kurang lebih",
+  "lebih kurang",
+  "sejumlah"
+ ],
+ "k:低": [
+  "merendahkan",
+  "menurunkan",
+  "turun",
+  "kerendahan",
+  "sederhana",
+  "tidak sombong"
+ ],
+ "k:住": [
+  "diam",
+  "bermukim",
+  "mukim",
+  "menetap"
+ ],
+ "k:体": [
+  "jasad",
+  "raga",
+  "fisik",
+  "materi",
+  "realita"
+ ],
+ "k:何": [
+  "apakah"
+ ],
+ "k:作": [
+  "membikin",
+  "bikin",
+  "menciptakan",
+  "menghasilkan",
+  "mengerjakan",
+  "menyusun"
+ ],
+ "k:使": [
+  "memakai",
+  "memerintahkan",
+  "suruh",
+  "mengirim",
+  "kirim",
+  "menugaskan",
+  "pesuruh",
+  "ambasador",
+  "delegasi"
+ ],
+ "k:例": [
+  "misal",
+  "teladan",
+  "tradisi",
+  "pemakaian",
+  "ilustrasi",
+  "perumpamaan"
+ ],
+ "k:価": [
+  "biaya",
+  "tarif",
+  "mutu",
+  "manfaat",
+  "kegunaan",
+  "berharga"
+ ],
+ "k:便": [
+  "peluang",
+  "sarana",
+  "pesan",
+  "kabar",
+  "najis"
+ ],
+ "k:係": [
+  "penanggungjawab",
+  "koneksi",
+  "relasi",
+  "keterkaitan",
+  "terkait",
+  "berhubungan",
+  "bertautan",
+  "melibatkan",
+  "kewajiban",
+  "tanggung jawab"
+ ],
+ "k:保": [
+  "lindungi",
+  "jaga",
+  "jamin",
+  "jaminan",
+  "perlindungan",
+  "memelihara",
+  "pelihara",
+  "mengamankan",
+  "menyokong",
+  "menopang",
+  "mengawetkan",
+  "sokong"
+ ],
+ "k:信": [
+  "keyakinan",
+  "yakin",
+  "setia",
+  "loyal",
+  "amanah",
+  "benar",
+  "kejujuran",
+  "fidelitas",
+  "dipercaya"
+ ],
+ "k:個": [
+  "pribadi",
+  "perorangan",
+  "penghitung",
+  "penghitung barang",
+  "satuan",
+  "unit",
+  "buah"
+ ],
+ "k:倍": [
+  "ganda",
+  "dobel",
+  "kali lipat",
+  "berlipat",
+  "lipat ganda"
+ ],
+ "k:候": [
+  "menanti",
+  "mengharap",
+  "menduga",
+  "mengira"
+ ],
+ "k:借": [
+  "mengontrak"
+ ],
+ "k:停": [
+  "henti",
+  "menghentikan",
+  "hentikan",
+  "perhentian",
+  "stop"
+ ],
+ "k:健": [
+  "kuat",
+  "gigih",
+  "kebugaran",
+  "ketekunan"
+ ],
+ "k:側": [
+  "samping",
+  "sebelah",
+  "tepian",
+  "kubu",
+  "faksi",
+  "memihak",
+  "berpihak",
+  "bersandar",
+  "melawan",
+  "sesal",
+  "menyesali",
+  "penyesalan"
+ ],
+ "k:備": [
+  "menyiapkan",
+  "menyediakan",
+  "mempersiapkan",
+  "perlengkapan",
+  "bekal",
+  "sediaan"
+ ],
+ "k:働": [
+  "pekerjaan",
+  "mengerjakan",
+  "tenaga kerja",
+  "buruh",
+  "karyawan"
+ ],
+ "k:億": [
+  "100 juta",
+  "satu ratus juta",
+  "100.000.000",
+  "sepuluh pangkat delapan",
+  "10 pangkat 8"
+ ],
+ "k:元": [
+  "dulu",
+  "mula",
+  "lampau",
+  "mantan",
+  "bekas",
+  "pokok",
+  "akar"
+ ],
+ "k:兄": [
+  "kakak",
+  "mas",
+  "bang",
+  "akang",
+  "kakak lelaki",
+  "kakak pria"
+ ],
+ "k:先": [
+  "dulu",
+  "depan",
+  "lebih dulu",
+  "terlebih dahulu",
+  "keutamaan",
+  "dahulukan",
+  "di muka",
+  "ke depan",
+  "masa mendatang"
+ ],
+ "k:光": [
+  "terang",
+  "kilau",
+  "menyinari"
+ ],
+ "k:免": [
+  "pengecualian",
+  "bebas",
+  "membebaskan",
+  "pemberhentian",
+  "pengampunan",
+  "pelepasan"
+ ],
+ "k:児": [
+  "bocah",
+  "anak kecil",
+  "kanak-kanak",
+  "anak binatang",
+  "balita"
+ ],
+ "k:党": [
+  "golongan",
+  "kubu",
+  "geng",
+  "perkumpulan"
+ ],
+ "k:入": [
+  "memasuki",
+  "menyisipkan",
+  "menyisip",
+  "dimasukkan",
+  "masukkan",
+  "sisip",
+  "masuk ke"
+ ],
+ "k:全": [
+  "keseluruhan",
+  "total",
+  "utuh",
+  "penuh"
+ ],
+ "k:八": [],
+ "k:公": [
+  "pemerintah",
+  "negara",
+  "formal",
+  "terbuka"
+ ],
+ "k:六": [],
+ "k:共": [
+  "bersama-sama",
+  "serta",
+  "dengan",
+  "seluruh",
+  "sama",
+  "bareng",
+  "bareng-bareng",
+  "segenap",
+  "saling"
+ ],
+ "k:兵": [
+  "serdadu",
+  "militer",
+  "perang",
+  "taktik",
+  "kiat",
+  "balatentara"
+ ],
+ "k:具": [
+  "peralatan",
+  "perlengkapan",
+  "punya",
+  "mempunyai",
+  "isi"
+ ],
+ "k:内": [
+  "interior",
+  "internal",
+  "batin",
+  "isi",
+  "tempat tinggal",
+  "hunian"
+ ],
+ "k:円": [
+  "bundar",
+  "bulatan",
+  "bundaran",
+  "uang jepang",
+  "mata uang jepang"
+ ],
+ "k:冊": [
+  "buku",
+  "eksemplar"
+ ],
+ "k:再": [
+  "ulang",
+  "sekali lagi",
+  "mengulang",
+  "berulang"
+ ],
+ "k:写": [
+  "salin",
+  "mencontoh",
+  "meniru",
+  "melukiskan",
+  "menguraikan",
+  "terfoto",
+  "tergambar"
+ ],
+ "k:冬": [
+  "musim salju"
+ ],
+ "k:冷": [
+  "adem",
+  "mendingin",
+  "pendinginan",
+  "kedinginan"
+ ],
+ "k:出": [
+  "pintu keluar",
+  "tinggalkan",
+  "berangkat",
+  "pergi dari",
+  "timbul",
+  "terbit",
+  "tampil",
+  "keluarkan"
+ ],
+ "k:刀": [
+  "parang",
+  "sabel",
+  "bilah",
+  "belati"
+ ],
+ "k:分": [
+  "porsi",
+  "membagi",
+  "pembagian",
+  "mengerti",
+  "paham",
+  "takdir",
+  "tingkat",
+  "bagi",
+  "dibagi",
+  "kuota",
+  "alokasi",
+  "membagikan"
+ ],
+ "k:切": [
+  "mengiris",
+  "iris",
+  "memangkas",
+  "pangkas",
+  "pemotongan",
+  "terpotong",
+  "memutus",
+  "putus"
+ ],
+ "k:列": [
+  "antrian",
+  "jajar",
+  "jajaran",
+  "leretan",
+  "deretan",
+  "lajur",
+  "tingkatan",
+  "kelas",
+  "golongan",
+  "urutan"
+ ],
+ "k:初": [
+  "pertama",
+  "mula",
+  "mula-mula",
+  "dini",
+  "baru",
+  "awal mula",
+  "kali pertama",
+  "pertama-tama"
+ ],
+ "k:判": [
+  "penghakiman",
+  "vonis",
+  "ketetapan",
+  "meterai",
+  "paraf"
+ ],
+ "k:別": [
+  "berbeda",
+  "perbedaan",
+  "khusus",
+  "terutama",
+  "pemisahan",
+  "cabang"
+ ],
+ "k:利": [
+  "untung",
+  "faedah",
+  "kegunaan",
+  "profit",
+  "kemaslahatan",
+  "kebaikan",
+  "guna"
+ ],
+ "k:制": [
+  "peraturan",
+  "kaidah",
+  "tatanan",
+  "tata tertib",
+  "undang-undang",
+  "pembatasan",
+  "pengendalian",
+  "kontrol",
+  "tata"
+ ],
+ "k:前": [
+  "depan",
+  "muka",
+  "di muka",
+  "hadapan"
+ ],
+ "k:副": [
+  "deputi",
+  "pengganti",
+  "tiruan",
+  "replika",
+  "tembusan"
+ ],
+ "k:力": [
+  "daya",
+  "energi",
+  "gaya",
+  "kemampuan",
+  "kekuasaan",
+  "upaya",
+  "usaha",
+  "kokoh",
+  "perkasa"
+ ],
+ "k:加": [
+  "menambahkan",
+  "tambahkan",
+  "bertambah",
+  "meningkatkan",
+  "tambahan",
+  "menggabungkan",
+  "gabung",
+  "memasukkan",
+  "ikut",
+  "masuk"
+ ],
+ "k:助": [
+  "bantuan",
+  "pertolongan",
+  "penyelamatan",
+  "mendukung",
+  "menunjang",
+  "menyantuni",
+  "sokong",
+  "menyokong"
+ ],
+ "k:努": [
+  "kerja keras",
+  "berusaha",
+  "berupaya",
+  "usaha",
+  "upaya",
+  "tekun",
+  "giat",
+  "bersungguh-sungguh",
+  "sekuat tenaga",
+  "semaksimal mungkin"
+ ],
+ "k:労": [
+  "buruh",
+  "pekerja",
+  "usaha",
+  "upah",
+  "berterima kasih",
+  "kesulitan",
+  "bekerja",
+  "imbalan"
+ ],
+ "k:勉": [
+  "tekun",
+  "giat",
+  "mengusahakan",
+  "ikhtiar",
+  "upaya",
+  "memotivasi",
+  "perjuangan",
+  "belajar"
+ ],
+ "k:動": [
+  "menggerakkan",
+  "menggeser",
+  "geser",
+  "menggoyang",
+  "goyang",
+  "guncang",
+  "guncangan",
+  "kacau",
+  "pergerakan",
+  "perubahan",
+  "mengubah",
+  "pindah"
+ ],
+ "k:務": [
+  "pekerjaan",
+  "tanggung jawab",
+  "keharusan",
+  "dinas",
+  "urusan",
+  "jabatan"
+ ],
+ "k:勝": [
+  "memenangkan",
+  "mengalahkan",
+  "mengungguli",
+  "mengatasi",
+  "menaklukkan",
+  "lebih unggul"
+ ],
+ "k:勢": [
+  "daya",
+  "kekuasaan",
+  "kuasa",
+  "tentara",
+  "angkatan",
+  "militer",
+  "semangat",
+  "vitalitas"
+ ],
+ "k:化": [
+  "mengubah",
+  "transformasi",
+  "menipu",
+  "pesona",
+  "mempengaruhi"
+ ],
+ "k:北": [
+  "arah utara",
+  "sebelah utara"
+ ],
+ "k:区": [
+  "kecamatan",
+  "daerah",
+  "kawasan",
+  "zona",
+  "lingkungan",
+  "seksi",
+  "area"
+ ],
+ "k:医": [
+  "tabib",
+  "medis"
+ ],
+ "k:十": [
+  "dasa"
+ ],
+ "k:千": [],
+ "k:午": [
+  "tengah siang",
+  "siang hari",
+  "pukul dua belas",
+  "jam dua belas",
+  "zodiak kuda",
+  "kuda"
+ ],
+ "k:半": [
+  "separo",
+  "sebagian",
+  "bagian",
+  "pertengahan",
+  "ganjil",
+  "seperdua",
+  "paruhan"
+ ],
+ "k:卒": [
+  "tentara",
+  "serdadu",
+  "tamtama",
+  "mati",
+  "wafat",
+  "meninggal dunia",
+  "lulusan",
+  "tamat belajar"
+ ],
+ "k:協": [
+  "kolaborasi",
+  "gotong royong",
+  "saling membantu",
+  "persatuan",
+  "kooperasi",
+  "koperasi",
+  "bersama-sama",
+  "kerja bareng"
+ ],
+ "k:南": [],
+ "k:単": [
+  "simpel",
+  "mudah",
+  "belaka",
+  "cuma",
+  "semata-mata",
+  "saja"
+ ],
+ "k:印": [
+  "meterai",
+  "merek",
+  "merk",
+  "bukti",
+  "kesan",
+  "logo",
+  "cetak",
+  "torehan"
+ ],
+ "k:原": [
+  "liar",
+  "alam",
+  "belantara",
+  "lapangan terbuka"
+ ],
+ "k:去": [
+  "dahulu",
+  "dulu",
+  "lewat",
+  "keluar",
+  "menghapus",
+  "menceraikan",
+  "menjauh",
+  "mengundurkan diri",
+  "masa lalu"
+ ],
+ "k:参": [
+  "bertamu",
+  "melawat",
+  "mampir",
+  "singgah",
+  "kalah",
+  "mati",
+  "meninggal",
+  "wafat",
+  "ikut serta",
+  "berpartisipasi",
+  "kebingungan"
+ ],
+ "k:又": [
+  "selain itu",
+  "sebaliknya",
+  "sementara itu",
+  "lagipula",
+  "pula",
+  "pun",
+  "di samping itu"
+ ],
+ "k:及": [
+  "mencapai",
+  "meraih",
+  "mengakibatkan",
+  "menimbulkan",
+  "melakukan",
+  "mengerjakan",
+  "mengusahakan"
+ ],
+ "k:友": [
+  "kawan",
+  "rekan",
+  "sobat",
+  "mitra"
+ ],
+ "k:反": [
+  "lawan",
+  "melawan",
+  "menentang",
+  "berlawanan",
+  "kebalikan",
+  "terbalik"
+ ],
+ "k:取": [
+  "meraih",
+  "menggapai",
+  "memungut",
+  "mendapatkan",
+  "menerima",
+  "memegang"
+ ],
+ "k:受": [
+  "mendapatkan",
+  "memperoleh",
+  "menanggung",
+  "menderita",
+  "menerima telepon",
+  "mengangkat telepon"
+ ],
+ "k:口": [
+  "lubang",
+  "bukaan",
+  "cangkem"
+ ],
+ "k:古": [
+  "purba",
+  "antik",
+  "usang",
+  "lawas",
+  "jadul",
+  "bekas",
+  "silam"
+ ],
+ "k:可": [
+  "boleh",
+  "mungkin",
+  "izin",
+  "setuju"
+ ],
+ "k:台": [
+  "landasan",
+  "dasar",
+  "penopang",
+  "sandaran",
+  "penghitung",
+  "satuan",
+  "platform"
+ ],
+ "k:史": [
+  "riwayat",
+  "hikayat",
+  "catatan",
+  "babad"
+ ],
+ "k:右": [
+  "sebelah kanan"
+ ],
+ "k:号": [
+  "sebutan",
+  "panggilan",
+  "alias",
+  "angka"
+ ],
+ "k:司": [
+  "pengelola",
+  "manajer",
+  "administrator",
+  "kepala",
+  "mengatur",
+  "menjalankan",
+  "mengendalikan",
+  "memimpin",
+  "mengarahkan",
+  "administrasi",
+  "pemerintahan",
+  "kantor"
+ ],
+ "k:各": [
+  "tiap-tiap",
+  "segala",
+  "masing"
+ ],
+ "k:合": [
+  "gabung",
+  "satukan",
+  "bersatu",
+  "menggabungkan",
+  "mencocokkan",
+  "menyesuaikan",
+  "sepersepuluh"
+ ],
+ "k:同": [
+  "identik",
+  "serupa",
+  "sepadan",
+  "seimbang",
+  "sepakat",
+  "mufakat"
+ ],
+ "k:名": [
+  "termasyhur",
+  "tenar",
+  "masyhur",
+  "terpandang",
+  "populer",
+  "sebutan",
+  "kehormatan",
+  "martabat",
+  "kenamaan"
+ ],
+ "k:向": [
+  "seberang",
+  "menuju",
+  "mendekati",
+  "melawan",
+  "ke arah",
+  "cenderung",
+  "berhadapan"
+ ],
+ "k:君": [
+  "kau",
+  "anda",
+  "bapak",
+  "pak",
+  "majikan",
+  "pemimpin",
+  "kepala",
+  "akhiran nama pria"
+ ],
+ "k:告": [
+  "memberitahu",
+  "memberitahukan",
+  "mengabarkan",
+  "melaporkan",
+  "pemberitahuan",
+  "pengumuman",
+  "menyampaikan"
+ ],
+ "k:周": [
+  "lingkar",
+  "lingkaran",
+  "lintasan",
+  "sekeliling",
+  "babak"
+ ],
+ "k:味": [
+  "merasakan",
+  "mencicipi",
+  "cicipi"
+ ],
+ "k:命": [
+  "kehidupan",
+  "arahan",
+  "komando",
+  "instruksi",
+  "keputusan",
+  "maklumat",
+  "ketentuan",
+  "kodrat",
+  "menunjuk",
+  "melantik"
+ ],
+ "k:和": [
+  "harmonis",
+  "selaras",
+  "rukun",
+  "melembutkan",
+  "menenangkan",
+  "kedamaian",
+  "keharmonisan"
+ ],
+ "k:品": [
+  "produk",
+  "komoditas",
+  "mutu",
+  "kualitas",
+  "kehormatan",
+  "harga diri",
+  "sopan santun",
+  "hidangan",
+  "porsi"
+ ],
+ "k:員": [
+  "staf",
+  "pekerja",
+  "personel",
+  "peserta",
+  "partisipan",
+  "bilangan",
+  "total"
+ ],
+ "k:商": [
+  "dagang",
+  "berniaga",
+  "perniagaan",
+  "niaga",
+  "jual beli",
+  "jualan",
+  "penjual",
+  "niagawan",
+  "bisnis",
+  "usaha"
+ ],
+ "k:問": [
+  "menanyakan",
+  "mempertanyakan",
+  "persoalan",
+  "perkara",
+  "isu",
+  "problema",
+  "kasus"
+ ],
+ "k:営": [
+  "mengelola",
+  "mengurus",
+  "melakukan",
+  "kamp"
+ ],
+ "k:器": [
+  "peralatan",
+  "kontainer",
+  "kepandaian",
+  "kecakapan"
+ ],
+ "k:四": [
+  "catur"
+ ],
+ "k:回": [
+  "memutar",
+  "ronde",
+  "giliran",
+  "berkeliling",
+  "keliling",
+  "penghitung"
+ ],
+ "k:団": [
+  "grup",
+  "organisasi",
+  "kumpulan",
+  "himpunan",
+  "persatuan",
+  "komunitas",
+  "regu"
+ ],
+ "k:図": [
+  "denah",
+  "skema",
+  "diagram",
+  "ilustrasi",
+  "nekat"
+ ],
+ "k:固": [
+  "keras",
+  "padat",
+  "kaku",
+  "teguh",
+  "kokoh",
+  "memadat",
+  "membekukan",
+  "beku",
+  "gumpal",
+  "kental",
+  "mengentalkan",
+  "membatu"
+ ],
+ "k:国": [
+  "tanah air"
+ ],
+ "k:園": [
+  "pelataran",
+  "taman kota",
+  "kebun raya",
+  "halaman rumah",
+  "pekarangan rumah",
+  "kebon",
+  "tegalan"
+ ],
+ "k:土": [
+  "lahan",
+  "darat"
+ ],
+ "k:在": [
+  "keberadaan",
+  "eksis",
+  "terdapat",
+  "terletak",
+  "pinggir kota",
+  "berada di"
+ ],
+ "k:地": [
+  "daratan",
+  "lahan",
+  "darat"
+ ],
+ "k:坂": [
+  "kemiringan",
+  "landaian",
+  "turunan",
+  "perbukitan"
+ ],
+ "k:型": [
+  "bentuk",
+  "pola",
+  "acuan",
+  "ragam",
+  "macam"
+ ],
+ "k:基": [
+  "asas",
+  "pondasi",
+  "landasan",
+  "pokok",
+  "prinsip",
+  "radikal",
+  "basis",
+  "penghitung mesin"
+ ],
+ "k:堂": [
+  "balai",
+  "ruang besar",
+  "balai pertemuan",
+  "ruang pertemuan",
+  "pendopo",
+  "gedung"
+ ],
+ "k:報": [
+  "lapor",
+  "melaporkan",
+  "pemberitaan",
+  "kabar",
+  "warta",
+  "informasi",
+  "hadiah",
+  "upah",
+  "balas",
+  "membalas",
+  "hukuman",
+  "balas jasa"
+ ],
+ "k:場": [
+  "area",
+  "ruang",
+  "lapangan",
+  "medan",
+  "kawasan"
+ ],
+ "k:境": [
+  "kawasan",
+  "lingkungan",
+  "keadaan",
+  "kondisi",
+  "situasi",
+  "lingkup",
+  "tapal batas"
+ ],
+ "k:増": [
+  "tambah",
+  "peningkatan",
+  "meningkat",
+  "memperbanyak",
+  "menaikkan",
+  "memperoleh",
+  "penambahan"
+ ],
+ "k:士": [
+  "tuan",
+  "intelektual",
+  "akademisi",
+  "lulusan",
+  "ksatria",
+  "kesatria",
+  "prajurit"
+ ],
+ "k:声": [
+  "bunyi",
+  "vokal"
+ ],
+ "k:売": [
+  "berjualan",
+  "dijual",
+  "penjualan",
+  "dagang",
+  "berdagang",
+  "jualan"
+ ],
+ "k:変": [
+  "mengubah",
+  "ubah",
+  "ganjil",
+  "tidak umum",
+  "berbeda",
+  "luar biasa",
+  "keanehan",
+  "kelainan",
+  "merubah",
+  "berubah-ubah"
+ ],
+ "k:夏": [
+  "panas"
+ ],
+ "k:夕": [
+  "senja",
+  "menjelang malam"
+ ],
+ "k:外": [
+  "di luar",
+  "eksterior",
+  "luaran",
+  "asing",
+  "luar negeri",
+  "bagian luar"
+ ],
+ "k:多": [
+  "kerap",
+  "acap",
+  "acapkali",
+  "seringkali",
+  "melimpah",
+  "berlimpah",
+  "banyak sekali"
+ ],
+ "k:夜": [
+  "malam hari"
+ ],
+ "k:大": [
+  "gede",
+  "raya",
+  "akbar",
+  "megah"
+ ],
+ "k:天": [
+  "angkasa",
+  "firdaus",
+  "swarga",
+  "kayangan",
+  "imperium"
+ ],
+ "k:太": [
+  "gendut",
+  "montok",
+  "besar"
+ ],
+ "k:夫": [
+  "lelaki",
+  "orang laki-laki",
+  "kaum adam",
+  "adam"
+ ],
+ "k:央": [
+  "sentral",
+  "inti",
+  "pusat kota"
+ ],
+ "k:失": [
+  "rugi",
+  "salah",
+  "keliru"
+ ],
+ "k:女": [
+  "gadis",
+  "cewek",
+  "dara"
+ ],
+ "k:好": [
+  "menyukai",
+  "sukai",
+  "menyenangi",
+  "kesukaan",
+  "kegemaran",
+  "favorit"
+ ],
+ "k:妹": [
+  "adik",
+  "adik wanita",
+  "saudari muda"
+ ],
+ "k:姉": [
+  "kakak",
+  "kakak wanita",
+  "saudari tua"
+ ],
+ "k:始": [
+  "mengawali",
+  "awali",
+  "permulaan",
+  "awal",
+  "dimulai"
+ ],
+ "k:委": [
+  "menitipkan",
+  "memasrahkan",
+  "mencurahkan",
+  "membaktikan",
+  "menyingkirkan"
+ ],
+ "k:子": [
+  "tikus",
+  "shio tikus",
+  "zodiak tikus",
+  "tengah malam",
+  "bocah",
+  "anak kecil"
+ ],
+ "k:字": [
+  "tulisan",
+  "simbol",
+  "teks"
+ ],
+ "k:季": [],
+ "k:学": [
+  "pelajaran",
+  "mempelajari",
+  "pendidikan",
+  "pengetahuan",
+  "studi"
+ ],
+ "k:守": [
+  "penjaga",
+  "penjagaan",
+  "mengawal",
+  "kawal",
+  "mengamankan",
+  "amankan",
+  "membela",
+  "pertahankan",
+  "taat",
+  "menaati",
+  "tunduk"
+ ],
+ "k:安": [
+  "aman",
+  "damai",
+  "tenteram",
+  "tentram",
+  "nyaman",
+  "lega",
+  "senang",
+  "istirahat"
+ ],
+ "k:完": [
+  "selesai",
+  "lengkap",
+  "penutup",
+  "berakhir"
+ ],
+ "k:官": [
+  "pegawai negeri",
+  "aparat",
+  "aparatur",
+  "aparatur negara",
+  "instansi",
+  "pegawai",
+  "penguasa",
+  "badan"
+ ],
+ "k:定": [
+  "tetap",
+  "pasti",
+  "menetap",
+  "ketetapan",
+  "memastikan"
+ ],
+ "k:実": [
+  "nyata",
+  "fakta",
+  "sebenarnya",
+  "benar",
+  "inti"
+ ],
+ "k:客": [
+  "konsumen",
+  "pembeli",
+  "langganan",
+  "nasabah"
+ ],
+ "k:室": [
+  "ruangan",
+  "basemen",
+  "rumah hijau",
+  "kompartemen",
+  "gudang bawah tanah"
+ ],
+ "k:宮": [
+  "kuil",
+  "konstelasi",
+  "puteri",
+  "puri",
+  "bintang",
+  "gugusan bintang",
+  "istana raja",
+  "tempat suci"
+ ],
+ "k:害": [
+  "kerusakan",
+  "rugi",
+  "merugikan"
+ ],
+ "k:家": [
+  "kediaman",
+  "hunian",
+  "seniman",
+  "spesialis",
+  "rumah tangga"
+ ],
+ "k:容": [
+  "wujud",
+  "tampilan",
+  "penampakan",
+  "muka",
+  "paras",
+  "tampang",
+  "mengandung",
+  "berisi",
+  "menyimpan",
+  "mengakomodasi"
+ ],
+ "k:宿": [
+  "losmen",
+  "rumah",
+  "kediaman",
+  "tempat tinggal",
+  "menetap",
+  "mukim",
+  "bunting",
+  "mengandung"
+ ],
+ "k:察": [
+  "mengamati",
+  "memeriksa",
+  "mengerti",
+  "dugaan",
+  "perkiraan"
+ ],
+ "k:寸": [
+  "dimensi",
+  "takaran",
+  "besaran",
+  "mungil",
+  "mini",
+  "segelintir"
+ ],
+ "k:寺": [
+  "vihara",
+  "kuil"
+ ],
+ "k:対": [
+  "melawan",
+  "menghadapi",
+  "imbang",
+  "sama",
+  "perlawanan",
+  "membandingkan"
+ ],
+ "k:導": [
+  "panduan",
+  "petunjuk",
+  "membimbing",
+  "menuntun",
+  "memandu",
+  "mengarahkan",
+  "pimpin",
+  "antar",
+  "menghantar"
+ ],
+ "k:小": [
+  "mini",
+  "mikro",
+  "kerdil",
+  "minor",
+  "segelintir"
+ ],
+ "k:少": [
+  "segelintir",
+  "sedikit sekali",
+  "sebagian kecil"
+ ],
+ "k:局": [
+  "badan",
+  "lembaga",
+  "dinas",
+  "instansi",
+  "kantor cabang",
+  "kantor pos"
+ ],
+ "k:屋": [
+  "kedai",
+  "warung",
+  "penjaja",
+  "hunian",
+  "kediaman",
+  "tempat tinggal"
+ ],
+ "k:山": [
+  "pegunungan"
+ ],
+ "k:岩": [
+  "karang",
+  "cadas",
+  "bebatuan"
+ ],
+ "k:岸": [
+  "pesisir",
+  "tepian",
+  "tepi laut"
+ ],
+ "k:島": [
+  "nusa"
+ ],
+ "k:川": [
+  "batang air"
+ ],
+ "k:州": [
+  "propinsi",
+  "negeri bagian",
+  "daerah",
+  "wilayah",
+  "benua",
+  "wilayah administratif"
+ ],
+ "k:工": [
+  "keahlian",
+  "pertukangan",
+  "teknik",
+  "industri",
+  "pekerjaan",
+  "tukang"
+ ],
+ "k:左": [
+  "sebelah kiri"
+ ],
+ "k:差": [
+  "beda",
+  "ketidaksamaan"
+ ],
+ "k:巾": [
+  "lap",
+  "kain",
+  "gulungan",
+  "luas"
+ ],
+ "k:市": [],
+ "k:希": [
+  "harap",
+  "mengharapkan",
+  "minta",
+  "permohonan",
+  "pinta",
+  "doa",
+  "mendoakan",
+  "encer",
+  "mengencerkan",
+  "langka",
+  "jarang"
+ ],
+ "k:席": [
+  "bangku",
+  "dudukan",
+  "peluang",
+  "lokasi",
+  "posisi",
+  "peristiwa",
+  "alas duduk"
+ ],
+ "k:帯": [
+  "tali pinggang",
+  "kawasan",
+  "area",
+  "teritori",
+  "distrik",
+  "lingkungan",
+  "jalur",
+  "pita",
+  "selendang"
+ ],
+ "k:帰": [
+  "kembali",
+  "sampai",
+  "mengakibatkan",
+  "akibatnya",
+  "kembali ke rumah"
+ ],
+ "k:常": [
+  "selalu",
+  "wajar",
+  "rutin",
+  "konsisten"
+ ],
+ "k:干": [
+  "mengering",
+  "keringkan",
+  "gersang",
+  "tandus",
+  "undur",
+  "berundur",
+  "ikut campur",
+  "turut campur",
+  "intervensi",
+  "mencampuri",
+  "mediasi",
+  "menjadi perantara"
+ ],
+ "k:平": [
+  "seimbang",
+  "setara",
+  "tenang",
+  "tenteram",
+  "perdamaian",
+  "kedamaian"
+ ],
+ "k:年": [
+  "warsa",
+  "taun",
+  "penghitung tahun"
+ ],
+ "k:幸": [
+  "bahagia",
+  "untung",
+  "keberkahan",
+  "kegembiraan",
+  "karunia",
+  "kemujuran",
+  "hoki"
+ ],
+ "k:広": [
+  "lega",
+  "longgar",
+  "meluas"
+ ],
+ "k:底": [
+  "alas",
+  "bawah",
+  "harga minimum",
+  "harga dasar",
+  "macam",
+  "tipe",
+  "golongan"
+ ],
+ "k:店": [
+  "gerai",
+  "kios",
+  "lapak"
+ ],
+ "k:府": [
+  "prefektur",
+  "kantor",
+  "pemerintah",
+  "lembaga perwakilan",
+  "dewan perwakilan",
+  "daerah",
+  "wilayah",
+  "kotamadya",
+  "kotapraja"
+ ],
+ "k:度": [
+  "tingkat",
+  "kadar",
+  "ukuran",
+  "frekuensi",
+  "peristiwa",
+  "kesempatan",
+  "menimbang",
+  "menganggap",
+  "perilaku",
+  "pendirian",
+  "pendapat",
+  "suhu"
+ ],
+ "k:庫": [
+  "tempat penyimpanan",
+  "gudang penyimpanan",
+  "depot"
+ ],
+ "k:庭": [
+  "pekarangan"
+ ],
+ "k:康": [
+  "ketenangan",
+  "tenteram",
+  "damai",
+  "tenang",
+  "sejahtera",
+  "kesejahteraan",
+  "kesehatan",
+  "sehat",
+  "kenyamanan"
+ ],
+ "k:建": [
+  "mendirikan",
+  "konstruksi",
+  "pembangunan"
+ ],
+ "k:式": [
+  "rumus",
+  "formula",
+  "seremoni",
+  "perayaan",
+  "tata cara",
+  "prosedur",
+  "bentuk",
+  "ekspresi",
+  "ungkapan"
+ ],
+ "k:弓": [
+  "busur panah",
+  "busur biola"
+ ],
+ "k:引": [
+  "menyeret",
+  "menghela",
+  "merenggut",
+  "menginstal",
+  "merujuk",
+  "mengacu",
+  "akui",
+  "pasang",
+  "kutip",
+  "sentak"
+ ],
+ "k:弟": [
+  "adik",
+  "adik lelaki",
+  "bakti",
+  "berbakti"
+ ],
+ "k:弱": [
+  "ringkih",
+  "rentan",
+  "payah",
+  "tak kuat",
+  "kurang kuat"
+ ],
+ "k:張": [
+  "merentang",
+  "meregangkan",
+  "membentang",
+  "menghampar",
+  "menyebar",
+  "mendirikan tenda",
+  "memasang tenda",
+  "penghitung"
+ ],
+ "k:強": [
+  "tangguh",
+  "kokoh",
+  "perkasa"
+ ],
+ "k:当": [
+  "terkena",
+  "mengena",
+  "sesuai",
+  "cocok",
+  "layak",
+  "diri sendiri",
+  "sendiri"
+ ],
+ "k:形": [
+  "rupa",
+  "wujud",
+  "figur",
+  "siluet",
+  "penampilan"
+ ],
+ "k:役": [
+  "peran",
+  "fungsi",
+  "layanan",
+  "pekerjaan",
+  "kedudukan",
+  "posisi",
+  "kampanye",
+  "peperangan",
+  "pertempuran",
+  "rodi"
+ ],
+ "k:待": [
+  "menanti",
+  "menantikan",
+  "menunggui",
+  "bergantung",
+  "tergantung",
+  "mengandalkan"
+ ],
+ "k:後": [
+  "setelah",
+  "sesudah",
+  "kelak",
+  "belakangan",
+  "lalu"
+ ],
+ "k:徒": [
+  "jalan kaki",
+  "pejalan kaki",
+  "siswa",
+  "pelajar",
+  "yunior",
+  "kosong",
+  "hampa",
+  "sia-sia",
+  "tidak berguna",
+  "tak berguna",
+  "geng"
+ ],
+ "k:得": [
+  "mendapatkan",
+  "meraih",
+  "keuntungan",
+  "mampu",
+  "sanggup",
+  "boleh"
+ ],
+ "k:復": [
+  "pulih",
+  "pemulihan",
+  "mengembalikan",
+  "kembali",
+  "balik",
+  "lanjut",
+  "melanjut",
+  "meneruskan",
+  "lanjutkan"
+ ],
+ "k:心": [
+  "batin",
+  "kalbu",
+  "nurani",
+  "perasaan",
+  "roh",
+  "mental"
+ ],
+ "k:必": [
+  "tentu",
+  "mesti",
+  "niscaya",
+  "harus",
+  "wajib",
+  "tak terhindarkan",
+  "tidak terhindarkan",
+  "senantiasa",
+  "perlu"
+ ],
+ "k:応": [
+  "balas",
+  "jawaban",
+  "mengaplikasikan",
+  "sahut",
+  "baik",
+  "setuju"
+ ],
+ "k:念": [
+  "perhatian",
+  "ingin",
+  "niat",
+  "maksud",
+  "pemikiran",
+  "kesadaran",
+  "angan",
+  "doa",
+  "cita-cita"
+ ],
+ "k:思": [
+  "memikirkan",
+  "pikirkan",
+  "mengira",
+  "kira",
+  "menganggap",
+  "berpendapat"
+ ],
+ "k:急": [
+  "terjal",
+  "mendesak",
+  "keadaan darurat",
+  "segera"
+ ],
+ "k:性": [
+  "kelamin",
+  "jender",
+  "karakter",
+  "perangai",
+  "tabiat",
+  "kodrat",
+  "hakikat"
+ ],
+ "k:息": [
+  "nafas",
+  "pernafasan",
+  "putera",
+  "anak lelaki",
+  "rehat",
+  "jeda",
+  "akhir",
+  "selesai",
+  "berhenti",
+  "henti"
+ ],
+ "k:悪": [
+  "jelek",
+  "keliru",
+  "dosa",
+  "penjahat",
+  "keburukan",
+  "keji",
+  "bengis",
+  "nakal",
+  "tidak benar"
+ ],
+ "k:悲": [
+  "duka",
+  "berkabung",
+  "pilu",
+  "murung",
+  "susah hati",
+  "meratap",
+  "ratap",
+  "sesal",
+  "menyesali",
+  "menangisi"
+ ],
+ "k:情": [
+  "kondisi",
+  "situasi",
+  "suasana",
+  "hasrat",
+  "belas kasih",
+  "kenyataan"
+ ],
+ "k:想": [
+  "pemikiran",
+  "konsep",
+  "angan",
+  "angan-angan",
+  "pikir",
+  "mengira",
+  "renungan",
+  "pendapat",
+  "opini"
+ ],
+ "k:意": [
+  "maksud",
+  "niat",
+  "kehendak",
+  "hasrat",
+  "perasaan",
+  "jiwa",
+  "minat",
+  "kesukaan",
+  "pendapat",
+  "angan"
+ ],
+ "k:愛": [
+  "sayang",
+  "kasih",
+  "menyayangi",
+  "mencintai",
+  "kecintaan",
+  "kesukaan",
+  "pujaan"
+ ],
+ "k:感": [
+  "rasa",
+  "kesan",
+  "impresi",
+  "sentuhan"
+ ],
+ "k:成": [
+  "memperoleh",
+  "mendapatkan",
+  "terbentuk",
+  "membentuk",
+  "menghasilkan",
+  "berhasil",
+  "sukses",
+  "menyelesaikan",
+  "selesai",
+  "dewasa"
+ ],
+ "k:戦": [
+  "peperangan",
+  "tempur",
+  "pertarungan",
+  "perkelahian",
+  "laga",
+  "kompetisi",
+  "turnamen"
+ ],
+ "k:戸": [],
+ "k:所": [
+  "lokasi",
+  "area",
+  "daerah",
+  "wilayah",
+  "posisi",
+  "titik"
+ ],
+ "k:手": [],
+ "k:打": [
+  "menghantam",
+  "hantam",
+  "memukulkan",
+  "pukulan",
+  "terpukul",
+  "menabrak",
+  "tabrak",
+  "ketuk",
+  "tumbuk",
+  "selusin"
+ ],
+ "k:技": [
+  "keahlian",
+  "kemahiran",
+  "kecakapan",
+  "penampilan",
+  "kehebatan",
+  "profesi"
+ ],
+ "k:投": [
+  "melemparkan",
+  "melontarkan",
+  "lontar",
+  "buang",
+  "tinggalkan",
+  "terjun",
+  "gabung",
+  "investasi",
+  "menanam modal",
+  "menanamkan modal",
+  "menyerah"
+ ],
+ "k:持": [
+  "mempunyai",
+  "menggenggam",
+  "genggam",
+  "menahan",
+  "tahan",
+  "membawa",
+  "mempertahankan",
+  "menguasai"
+ ],
+ "k:指": [
+  "mengarahkan",
+  "menandakan",
+  "menyisipkan",
+  "memainkan",
+  "jari tangan",
+  "menuding"
+ ],
+ "k:挙": [
+  "angkat",
+  "menaikkan",
+  "tingkah laku",
+  "kelakuan",
+  "aksi",
+  "perbuatan",
+  "program",
+  "rancangan",
+  "usaha"
+ ],
+ "k:接": [
+  "sentuh",
+  "bersentuhan",
+  "bersambung",
+  "menghubungkan",
+  "menyambungkan",
+  "menempel",
+  "sambung"
+ ],
+ "k:支": [
+  "ranting",
+  "menyokong",
+  "sokongan",
+  "sokong",
+  "menyangga",
+  "penyangga",
+  "bantuan",
+  "membantu",
+  "menahan"
+ ],
+ "k:改": [
+  "ubah",
+  "perbaikan",
+  "pembaharuan",
+  "memperbaharui",
+  "merombak",
+  "merevisi",
+  "membetulkan",
+  "pemeriksaan",
+  "menginspeksi",
+  "inspeksi",
+  "modifikasi",
+  "revisi"
+ ],
+ "k:放": [
+  "melepas",
+  "terlepas",
+  "mengeluarkan",
+  "mengusir",
+  "mengasingkan",
+  "menembakkan",
+  "menyalakan",
+  "memancar",
+  "pancaran",
+  "kebebasan"
+ ],
+ "k:政": [
+  "pemerintah",
+  "kenegaraan",
+  "tata kelola",
+  "administrasi",
+  "rezim",
+  "kebijakan",
+  "urusan negara",
+  "urusan pemerintahan"
+ ],
+ "k:敗": [
+  "gagal",
+  "kemunduran"
+ ],
+ "k:教": [
+  "mengajarkan",
+  "mengajari",
+  "pengajaran",
+  "keyakinan",
+  "agama",
+  "pendidikan",
+  "mendidik"
+ ],
+ "k:散": [
+  "menyebarkan",
+  "sebar",
+  "tersebar",
+  "menghambur",
+  "hambur",
+  "menghabiskan",
+  "mengeluarkan",
+  "berbelanja",
+  "memencar",
+  "terpencar",
+  "pencar",
+  "menabur"
+ ],
+ "k:数": [
+  "nomor",
+  "hitung",
+  "menghitung",
+  "hitungan",
+  "total",
+  "kuantitas",
+  "nasib",
+  "aturan"
+ ],
+ "k:整": [
+  "mengorganisasi",
+  "mengorganisir",
+  "merapikan",
+  "pengaturan",
+  "penyusunan",
+  "menyesuaikan",
+  "teratur",
+  "rapi",
+  "setelan",
+  "penalaan"
+ ],
+ "k:文": [
+  "teks",
+  "tulisan",
+  "karangan",
+  "rencana",
+  "angka",
+  "motif",
+  "pola"
+ ],
+ "k:斉": [
+  "rapi",
+  "beraturan",
+  "tertib",
+  "setara",
+  "sederajat",
+  "identik",
+  "mirip",
+  "sebangsa",
+  "sepadan"
+ ],
+ "k:斗": [
+  "biduk",
+  "gayung",
+  "takaran"
+ ],
+ "k:料": [
+  "ongkos",
+  "bayaran",
+  "iuran",
+  "material",
+  "materi",
+  "bahan baku"
+ ],
+ "k:斤": [
+  "kampak",
+  "satuan berat",
+  "ukuran berat"
+ ],
+ "k:断": [
+  "melarang",
+  "larang",
+  "keputusan",
+  "putusan",
+  "memutuskan",
+  "memutus",
+  "putus",
+  "menampik",
+  "menghentikan",
+  "memotong"
+ ],
+ "k:新": [
+  "anyar",
+  "terbaru",
+  "terkini",
+  "mutakhir",
+  "modern"
+ ],
+ "k:方": [
+  "cara",
+  "opsi",
+  "metode",
+  "sisi",
+  "pihak"
+ ],
+ "k:旅": [
+  "melancong",
+  "bertamasya",
+  "tamasya",
+  "berlibur",
+  "liburan",
+  "jalan-jalan",
+  "lawatan",
+  "kunjungan",
+  "pelancongan",
+  "perantauan"
+ ],
+ "k:族": [
+  "kaum",
+  "klan",
+  "marga",
+  "etnis"
+ ],
+ "k:日": [
+  "surya",
+  "mentari",
+  "jepun"
+ ],
+ "k:早": [
+  "lekas",
+  "segera",
+  "cepat-cepat"
+ ],
+ "k:明": [
+  "jelas",
+  "benderang",
+  "sinar",
+  "menerangi",
+  "penerangan",
+  "menyala"
+ ],
+ "k:星": [
+  "noda",
+  "bercak"
+ ],
+ "k:映": [
+  "refleksi",
+  "cerminan",
+  "memproyeksikan",
+  "tercermin"
+ ],
+ "k:春": [],
+ "k:昨": [
+  "dahulu",
+  "dulu",
+  "lampau",
+  "masa lalu",
+  "masa lampau",
+  "silam"
+ ],
+ "k:昼": [
+  "siang",
+  "tengah siang",
+  "siang bolong"
+ ],
+ "k:時": [
+  "saat",
+  "masa",
+  "pukul"
+ ],
+ "k:景": [
+  "latar",
+  "gambaran",
+  "pemandangan alam"
+ ],
+ "k:晴": [
+  "terang",
+  "jernih",
+  "cuaca cerah",
+  "cuaca baik"
+ ],
+ "k:暗": [
+  "gelap",
+  "hilang",
+  "suram",
+  "redup",
+  "tak resmi",
+  "informal",
+  "buta"
+ ],
+ "k:曜": [
+  "hari dalam pekan"
+ ],
+ "k:曲": [
+  "melengkung",
+  "menekuk",
+  "belokan",
+  "tikungan",
+  "irama",
+  "nyanyian",
+  "kesalahan"
+ ],
+ "k:書": [
+  "mencatat",
+  "tulisan",
+  "penulisan",
+  "mengarang",
+  "menyurat",
+  "catat"
+ ],
+ "k:最": [
+  "utama",
+  "terutama",
+  "teramat",
+  "sangat",
+  "ekstrim"
+ ],
+ "k:月": [
+  "rembulan",
+  "candra"
+ ],
+ "k:有": [
+  "berada",
+  "terdapat",
+  "eksis",
+  "sekitar",
+  "kurang lebih",
+  "milik"
+ ],
+ "k:服": [
+  "taat",
+  "mematuhi",
+  "menuruti",
+  "mengaku",
+  "lepas",
+  "sandang"
+ ],
+ "k:望": [
+  "harap",
+  "berharap",
+  "ingin",
+  "aspirasi"
+ ],
+ "k:朝": [
+  "subuh",
+  "kerajaan",
+  "pemerintahan",
+  "era",
+  "abad",
+  "kurun",
+  "waktu",
+  "pagi-pagi"
+ ],
+ "k:期": [
+  "jangka waktu",
+  "tempo",
+  "kurun",
+  "zaman",
+  "batas waktu"
+ ],
+ "k:木": [
+  "pepohonan"
+ ],
+ "k:未": [
+  "tak",
+  "sampai kini",
+  "hingga sekarang",
+  "sampai sekarang",
+  "kambing",
+  "domba"
+ ],
+ "k:末": [
+  "kesudahan",
+  "penghabisan"
+ ],
+ "k:本": [
+  "kitab",
+  "kini",
+  "saat ini",
+  "betul",
+  "nyata",
+  "sejati",
+  "asli",
+  "pangkal",
+  "mula",
+  "asal usul",
+  "penghitung benda panjang"
+ ],
+ "k:材": [
+  "kayu balok",
+  "balok",
+  "papan",
+  "bakat"
+ ],
+ "k:村": [
+  "kampung",
+  "dusun",
+  "pedesaan",
+  "perkampungan"
+ ],
+ "k:条": [
+  "ayat",
+  "poin",
+  "item",
+  "jalur",
+  "loreng",
+  "coret",
+  "dahan"
+ ],
+ "k:来": [
+  "tiba",
+  "mendatang",
+  "mendatangi",
+  "mendatangkan",
+  "selanjutnya",
+  "jadi",
+  "menimbulkan",
+  "mengakibatkan",
+  "sebabkan"
+ ],
+ "k:東": [],
+ "k:板": [
+  "plat",
+  "lempeng",
+  "pentas",
+  "podium",
+  "panel",
+  "balok"
+ ],
+ "k:林": [
+  "rimba",
+  "semak",
+  "hutan lebat"
+ ],
+ "k:果": [
+  "berhasil",
+  "sukses",
+  "meraih",
+  "menggapai",
+  "menuntaskan",
+  "merampungkan",
+  "selesai",
+  "imbalan",
+  "hadiah",
+  "laksanakan",
+  "pencapaian",
+  "ujung"
+ ],
+ "k:査": [
+  "menginvestigasi",
+  "mengusut",
+  "mengecek",
+  "menelaah",
+  "meninjau",
+  "menguji",
+  "periksa"
+ ],
+ "k:校": [
+  "uji",
+  "pemeriksaan",
+  "penyuntingan",
+  "suntingan",
+  "bukti cetak",
+  "cetak percobaan",
+  "lembaga pendidikan"
+ ],
+ "k:根": [],
+ "k:格": [
+  "kedudukan",
+  "tingkat",
+  "sifat",
+  "perkara",
+  "kelas"
+ ],
+ "k:案": [
+  "ide",
+  "gagasan",
+  "konsep",
+  "proposal",
+  "anjuran",
+  "rekomendasi",
+  "memikirkan",
+  "khawatir",
+  "harapan",
+  "dugaan",
+  "pertimbangan"
+ ],
+ "k:森": [
+  "belantara",
+  "wana",
+  "hutan lebat",
+  "hutan belantara"
+ ],
+ "k:植": [
+  "tanaman",
+  "membudidayakan",
+  "menyemai"
+ ],
+ "k:検": [
+  "periksa",
+  "penyelidikan",
+  "pengecekan",
+  "cek",
+  "menguji",
+  "uji",
+  "menginspeksi",
+  "inspeksi",
+  "meneliti",
+  "penelitian",
+  "mengaudit"
+ ],
+ "k:業": [
+  "keahlian",
+  "seni",
+  "pertunjukan",
+  "kinerja",
+  "prestasi",
+  "industri",
+  "karier",
+  "karma"
+ ],
+ "k:極": [
+  "puncak",
+  "ujung",
+  "teramat"
+ ],
+ "k:楽": [
+  "nyaman",
+  "senang",
+  "kesenangan",
+  "hiburan",
+  "riang",
+  "gembira",
+  "santai"
+ ],
+ "k:構": [
+  "membentuk",
+  "menyusun",
+  "struktur",
+  "pose"
+ ],
+ "k:様": [
+  "situasi",
+  "gelar",
+  "terhormat",
+  "akhiran hormat",
+  "sapaan sopan",
+  "macam"
+ ],
+ "k:標": [
+  "penunjuk",
+  "papan tanda",
+  "rambu",
+  "merek",
+  "merk",
+  "lambang",
+  "meterai",
+  "stempel"
+ ],
+ "k:権": [
+  "kuasa",
+  "otoritas",
+  "kewenangan",
+  "kekuatan",
+  "pengaruh",
+  "hak istimewa",
+  "privilese"
+ ],
+ "k:横": [
+  "melintang",
+  "horisontal",
+  "pakan",
+  "sampingan",
+  "tidak wajar",
+  "menyimpang",
+  "ke samping",
+  "lintang"
+ ],
+ "k:橋": [],
+ "k:機": [
+  "peluang",
+  "pesawat",
+  "kekuatan",
+  "tenaga",
+  "potensi",
+  "kemampuan",
+  "pesawat udara",
+  "kapal terbang"
+ ],
+ "k:欠": [
+  "kekosongan",
+  "tidak ada",
+  "hilang",
+  "cacat",
+  "bolong"
+ ],
+ "k:次": [
+  "selanjutnya",
+  "kemudian",
+  "lanjutan",
+  "susunan",
+  "deretan",
+  "setelah"
+ ],
+ "k:歌": [
+  "nyanyi",
+  "menyanyikan",
+  "nyanyian"
+ ],
+ "k:止": [
+  "stop",
+  "terhenti",
+  "penghentian",
+  "hentikan",
+  "mencegah",
+  "menahan",
+  "mengakhiri"
+ ],
+ "k:正": [
+  "betul",
+  "adil",
+  "jujur",
+  "kebenaran",
+  "kejujuran",
+  "tegak"
+ ],
+ "k:武": [
+  "tentara",
+  "serdadu",
+  "persenjataan",
+  "perang",
+  "ksatria"
+ ],
+ "k:歩": [
+  "melangkah",
+  "langkah",
+  "berjalan kaki",
+  "jalan kaki"
+ ],
+ "k:歴": [
+  "sejarah",
+  "kurikulum",
+  "pengalaman",
+  "riwayat hidup",
+  "latar belakang",
+  "lanjutan"
+ ],
+ "k:死": [
+  "wafat",
+  "meninggal dunia",
+  "tewas",
+  "gugur",
+  "maut",
+  "ajal",
+  "mampus"
+ ],
+ "k:残": [
+  "sisa-sisa",
+  "ampas",
+  "residu",
+  "kelebihan"
+ ],
+ "k:殺": [
+  "mematikan",
+  "menghabisi",
+  "membantai",
+  "bantai",
+  "sembelih",
+  "potong",
+  "belah",
+  "membinasakan",
+  "merusak"
+ ],
+ "k:母": [
+  "mama",
+  "bunda",
+  "emak",
+  "mak",
+  "ibunda",
+  "mami"
+ ],
+ "k:毎": [
+  "tiap-tiap",
+  "masing-masing"
+ ],
+ "k:比": [
+  "membanding",
+  "nisbah",
+  "ras",
+  "jenis",
+  "bangsa",
+  "komparasi",
+  "pilipina"
+ ],
+ "k:毛": [
+  "bulu binatang",
+  "bulu unggas",
+  "bulu lembut",
+  "wol",
+  "rambut halus"
+ ],
+ "k:氏": [
+  "nama belakang",
+  "fam",
+  "keluarga",
+  "keturunan",
+  "garis keturunan"
+ ],
+ "k:民": [
+  "penduduk",
+  "warga",
+  "masyarakat",
+  "warga negara",
+  "kaum",
+  "orang"
+ ],
+ "k:気": [
+  "energi",
+  "gairah",
+  "roh",
+  "nyawa",
+  "akal",
+  "rasa",
+  "atmosfer",
+  "suasana hati"
+ ],
+ "k:水": [],
+ "k:求": [
+  "minta",
+  "memohon",
+  "permohonan",
+  "keinginan",
+  "berharap",
+  "menginginkan",
+  "membutuhkan",
+  "kebutuhan",
+  "tuntutan",
+  "mencari"
+ ],
+ "k:池": [
+  "telaga",
+  "empang",
+  "balong",
+  "tangki",
+  "bak air",
+  "penampungan air",
+  "genangan",
+  "tandon"
+ ],
+ "k:決": [
+  "keputusan",
+  "ketetapan",
+  "menentukan",
+  "memilih",
+  "menyelesaikan"
+ ],
+ "k:油": [
+  "oli",
+  "pelumas",
+  "gemuk"
+ ],
+ "k:治": [
+  "menyembuhkan",
+  "mengobati",
+  "sembuh",
+  "penyembuhan",
+  "pengobatan",
+  "obat",
+  "berkuasa",
+  "menguasai",
+  "kekuasaan"
+ ],
+ "k:法": [
+  "undang-undang",
+  "peraturan",
+  "kaidah",
+  "asas",
+  "prosedur",
+  "tata cara",
+  "ajaran",
+  "doktrin",
+  "tata bahasa"
+ ],
+ "k:波": [
+  "alun",
+  "riak",
+  "gelora"
+ ],
+ "k:注": [
+  "menuangkan",
+  "menyiram",
+  "meneteskan air mata",
+  "memusatkan",
+  "fokus",
+  "konsentrasi",
+  "mencatat",
+  "komentar",
+  "mengomentari",
+  "perhatian",
+  "pesanan",
+  "suntikan"
+ ],
+ "k:洋": [
+  "samudera",
+  "lautan",
+  "barat",
+  "kebaratan",
+  "luar negeri",
+  "negeri asing",
+  "ala barat",
+  "kebarat-baratan"
+ ],
+ "k:活": [
+  "aktif",
+  "keaktifan",
+  "segar",
+  "vital"
+ ],
+ "k:流": [
+  "wastafel",
+  "alir",
+  "mengalirkan",
+  "membatalkan",
+  "hangus",
+  "gagal",
+  "dicabut"
+ ],
+ "k:海": [
+  "samudera",
+  "lautan",
+  "segara"
+ ],
+ "k:消": [
+  "padamkan",
+  "matikan",
+  "hapus",
+  "menghapus",
+  "batal",
+  "menonaktifkan",
+  "menghilangkan",
+  "melenyapkan",
+  "menghentikan",
+  "menghapuskan"
+ ],
+ "k:深": [
+  "mendalam",
+  "kedalaman",
+  "menguatkan",
+  "memperhebat"
+ ],
+ "k:清": [
+  "suci",
+  "jernih",
+  "bening",
+  "bersihkan",
+  "murnikan",
+  "sucikan",
+  "pembersihan",
+  "pemurnian",
+  "mengusir",
+  "dinasti manchu"
+ ],
+ "k:済": [
+  "lunasi",
+  "lunas",
+  "beres",
+  "membereskan",
+  "bereskan",
+  "tuntas",
+  "menuntaskan",
+  "usai",
+  "mengakhiri",
+  "akhir",
+  "dimaafkan",
+  "tak perlu"
+ ],
+ "k:減": [
+  "susut",
+  "kurang",
+  "pengurangan",
+  "menurunkan",
+  "turun",
+  "memotong",
+  "potong",
+  "pangkas",
+  "mengecil",
+  "menyusutkan",
+  "lapar",
+  "merosot"
+ ],
+ "k:温": [
+  "suam",
+  "menghangatkan",
+  "kehangatan"
+ ],
+ "k:港": [
+  "bandar",
+  "labuhan"
+ ],
+ "k:満": [
+  "memenuhi",
+  "puas"
+ ],
+ "k:準": [
+  "setengah",
+  "sesuai",
+  "cocok",
+  "sepadan",
+  "sebanding",
+  "ikut",
+  "sesuaikan",
+  "tiru",
+  "mencontoh",
+  "mengimitasi"
+ ],
+ "k:演": [
+  "akting",
+  "pementasan",
+  "sandiwara",
+  "drama",
+  "menampilkan",
+  "mempertunjukkan"
+ ],
+ "k:火": [
+  "nyala",
+  "bara"
+ ],
+ "k:点": [
+  "poin",
+  "noktah",
+  "skor"
+ ],
+ "k:無": [
+  "tak",
+  "tak ada",
+  "tiada",
+  "kosong",
+  "hampa",
+  "tanpa"
+ ],
+ "k:然": [
+  "seperti itu",
+  "kalau demikian",
+  "jika demikian",
+  "maka",
+  "jadi",
+  "semacam",
+  "demikianlah",
+  "yah",
+  "baiklah"
+ ],
+ "k:熱": [
+  "hangat",
+  "hasrat",
+  "nafsu",
+  "antusias",
+  "bersemangat",
+  "bergairah",
+  "memanaskan",
+  "pemanasan",
+  "maniak"
+ ],
+ "k:爪": [
+  "kuku jari",
+  "cakar burung",
+  "kuku burung"
+ ],
+ "k:父": [
+  "papa",
+  "bapa",
+  "papi",
+  "abi",
+  "ayahanda"
+ ],
+ "k:牛": [
+  "lembu"
+ ],
+ "k:物": [
+  "sesuatu",
+  "materi",
+  "masalah",
+  "urusan",
+  "produk",
+  "artikel",
+  "komoditas"
+ ],
+ "k:特": [
+  "spesial",
+  "khas",
+  "luar biasa"
+ ],
+ "k:犬": [],
+ "k:状": [
+  "situasi",
+  "wujud",
+  "tampilan"
+ ],
+ "k:独": [
+  "solo",
+  "individu",
+  "spontan",
+  "otomatis"
+ ],
+ "k:玄": [
+  "gaib",
+  "misteri",
+  "rahasia",
+  "gelap",
+  "kelam"
+ ],
+ "k:率": [
+  "perbandingan",
+  "persentase",
+  "taraf",
+  "kecepatan",
+  "tarif",
+  "pimpin",
+  "mengomando",
+  "komando",
+  "mengepalai",
+  "pemimpin"
+ ],
+ "k:玉": [
+  "batu permata",
+  "batu mulia",
+  "ratna",
+  "bulatan",
+  "bola kecil"
+ ],
+ "k:王": [
+  "penguasa",
+  "berkuasa",
+  "menguasai",
+  "taipan",
+  "konglomerat",
+  "magnat"
+ ],
+ "k:現": [
+  "saat ini",
+  "masa kini",
+  "dewasa ini",
+  "hadir",
+  "eksis",
+  "riil",
+  "konkret",
+  "berwujud",
+  "faktual",
+  "muncul",
+  "tampak",
+  "terwujud"
+ ],
+ "k:球": [
+  "bulat",
+  "bundar",
+  "lingkaran",
+  "sferis"
+ ],
+ "k:理": [
+  "penalaran",
+  "rasionalitas",
+  "prinsip",
+  "akal",
+  "aturan",
+  "hukum"
+ ],
+ "k:甘": [
+  "merayu",
+  "menggoda",
+  "memuaskan",
+  "senang",
+  "memanja"
+ ],
+ "k:生": [
+  "nyawa",
+  "hayat",
+  "tulen",
+  "sejati",
+  "otentik",
+  "dilahirkan",
+  "melahirkan",
+  "mentah",
+  "segar",
+  "tumbuh"
+ ],
+ "k:産": [
+  "produksi",
+  "kelahiran",
+  "memproduksi",
+  "properti",
+  "membuahkan"
+ ],
+ "k:用": [
+  "menggunakan",
+  "memakai",
+  "gunakan",
+  "guna",
+  "kebutuhan",
+  "kegunaan",
+  "jasa"
+ ],
+ "k:田": [
+  "persawahan",
+  "lahan pertanian",
+  "tanah pertanian"
+ ],
+ "k:由": [
+  "penyebab",
+  "karena",
+  "lantaran",
+  "asal",
+  "sumber",
+  "mengapa"
+ ],
+ "k:申": [
+  "hormat",
+  "dengan rendah hati",
+  "berkenan",
+  "monyet",
+  "zodiak monyet",
+  "shio kesembilan",
+  "zodiak tiongkok kesembilan",
+  "jam 3-5 sore",
+  "pukul tiga sampai lima sore",
+  "pukul 15.00-17.00"
+ ],
+ "k:男": [
+  "lelaki",
+  "jantan",
+  "cowok",
+  "laki"
+ ],
+ "k:町": [
+  "kampung",
+  "dusun",
+  "jalanan",
+  "kota"
+ ],
+ "k:画": [
+  "goresan",
+  "coretan",
+  "garis",
+  "sketsa",
+  "ilustrasi",
+  "gambaran",
+  "citra",
+  "potret"
+ ],
+ "k:界": [
+  "perbatasan",
+  "wilayah",
+  "lingkungan",
+  "bidang",
+  "alam",
+  "ranah",
+  "semesta",
+  "kalangan"
+ ],
+ "k:番": [
+  "nomor",
+  "urutan",
+  "gilir",
+  "angka",
+  "jaga",
+  "penjagaan",
+  "penjaga"
+ ],
+ "k:疑": [
+  "ragu",
+  "meragukan",
+  "kecurigaan",
+  "tidak percaya",
+  "mencurigai",
+  "tanya",
+  "menanyakan",
+  "pertanyaan",
+  "was-was"
+ ],
+ "k:病": [
+  "berpenyakit",
+  "menderita sakit",
+  "keluhan"
+ ],
+ "k:発": [
+  "berangkat",
+  "keluar",
+  "mengeluarkan",
+  "pemberangkatan",
+  "pengeluaran",
+  "terbit",
+  "menembak",
+  "penembakan",
+  "mengumumkan",
+  "mengungkapkan",
+  "pancar",
+  "peluncuran"
+ ],
+ "k:登": [
+  "memanjat",
+  "menaiki",
+  "menanjak"
+ ],
+ "k:白": [],
+ "k:百": [],
+ "k:的": [
+  "pusat",
+  "titik pusat",
+  "mata sasaran",
+  "akhiran adjektiva",
+  "kata sifat"
+ ],
+ "k:皮": [
+  "belulang",
+  "kulit binatang",
+  "kulit mentah"
+ ],
+ "k:皿": [
+  "pinggan",
+  "piring ceper"
+ ],
+ "k:目": [
+  "penglihatan",
+  "pendapat",
+  "tingkatan",
+  "tingkat",
+  "kategori",
+  "kelompok",
+  "kepedulian",
+  "minat",
+  "pemahaman",
+  "visi"
+ ],
+ "k:直": [
+  "lurus",
+  "jujur",
+  "terus terang",
+  "benar",
+  "membenarkan"
+ ],
+ "k:相": [
+  "aspek",
+  "fase",
+  "segi",
+  "penasehat",
+  "menteri",
+  "bersama-sama"
+ ],
+ "k:省": [
+  "kementrian",
+  "mengabaikan"
+ ],
+ "k:県": [
+  "provinsi",
+  "propinsi"
+ ],
+ "k:真": [
+  "asli",
+  "nyata",
+  "fakta",
+  "realitas",
+  "murni",
+  "kebenaran",
+  "sungguh"
+ ],
+ "k:着": [
+  "tiba di",
+  "sampai di",
+  "berpakaian"
+ ],
+ "k:矛": [
+  "lembing",
+  "kendaraan hias",
+  "kereta hias",
+  "tombak kapak"
+ ],
+ "k:矢": [
+  "panah"
+ ],
+ "k:知": [
+  "pengetahuan",
+  "bijaksana",
+  "bijak",
+  "mengerti",
+  "paham",
+  "sadar",
+  "kenal"
+ ],
+ "k:短": [
+  "singkat",
+  "ringkas",
+  "kekurangan",
+  "cela",
+  "aib",
+  "defek",
+  "salah",
+  "sebentar"
+ ],
+ "k:石": [],
+ "k:研": [
+  "meneliti",
+  "mempelajari",
+  "asah",
+  "poles",
+  "riset",
+  "mengilapkan"
+ ],
+ "k:確": [
+  "pasti",
+  "yakin",
+  "mantap",
+  "kuat",
+  "kukuh",
+  "kencang",
+  "rapat",
+  "padu",
+  "memastikan",
+  "meyakinkan",
+  "jelas",
+  "nyata"
+ ],
+ "k:示": [
+  "menunjuk",
+  "menampilkan",
+  "menampakkan",
+  "mengindikasikan",
+  "menyatakan",
+  "mengisyaratkan",
+  "memamerkan",
+  "menandai"
+ ],
+ "k:社": [
+  "organisasi",
+  "serikat",
+  "himpunan",
+  "perhimpunan",
+  "korporasi",
+  "badan usaha"
+ ],
+ "k:神": [
+  "ilah",
+  "arwah",
+  "batin",
+  "akal",
+  "spirit",
+  "dewi",
+  "rohani"
+ ],
+ "k:福": [
+  "berkat",
+  "rahmat",
+  "anugerah",
+  "hoki",
+  "untung",
+  "nasib baik",
+  "harta",
+  "kemakmuran",
+  "kesejahteraan"
+ ],
+ "k:私": [
+  "diriku",
+  "diri saya",
+  "ku",
+  "gue",
+  "gua",
+  "privat",
+  "swasta",
+  "perseorangan"
+ ],
+ "k:秋": [],
+ "k:科": [
+  "fakultas",
+  "program studi",
+  "mata kuliah",
+  "pelajaran",
+  "bidang",
+  "divisi",
+  "seksi",
+  "unit",
+  "subjek"
+ ],
+ "k:秒": [
+  "sekon"
+ ],
+ "k:移": [
+  "beralih",
+  "mengalihkan",
+  "berpindah",
+  "mengubah",
+  "menular",
+  "merambat",
+  "geser",
+  "alih"
+ ],
+ "k:税": [
+  "retribusi",
+  "pungutan",
+  "iuran",
+  "bea cukai",
+  "bea masuk"
+ ],
+ "k:種": [
+  "tipe",
+  "varietas",
+  "kelas",
+  "bibit"
+ ],
+ "k:積": [
+  "hasil perkalian",
+  "luas",
+  "menimbun",
+  "mengumpulkan",
+  "muatan",
+  "timbun"
+ ],
+ "k:穴": [
+  "rongga",
+  "goa",
+  "liang",
+  "ceruk",
+  "lubang kecil"
+ ],
+ "k:究": [
+  "riset",
+  "kajian",
+  "mengkaji",
+  "penyelidikan",
+  "menyelidiki",
+  "studi"
+ ],
+ "k:空": [
+  "hampa",
+  "ruang hampa",
+  "cakrawala",
+  "angkasa",
+  "kekosongan",
+  "terluang",
+  "nihil"
+ ],
+ "k:立": [
+  "membangun",
+  "bangun",
+  "membangkitkan",
+  "bangkitkan",
+  "menaikkan",
+  "naikkan",
+  "dirikan",
+  "tegakkan",
+  "berdiri tegak",
+  "menyusun"
+ ],
+ "k:章": [
+  "lambang",
+  "emblem",
+  "pasal",
+  "bagian",
+  "komposisi",
+  "sajak",
+  "syair",
+  "rancangan",
+  "motif",
+  "corak"
+ ],
+ "k:競": [
+  "bersaing",
+  "berkompetisi",
+  "menandingi",
+  "mencontoh",
+  "menirukan",
+  "lelang",
+  "kompetisi",
+  "perlombaan",
+  "pertarungan"
+ ],
+ "k:竹": [
+  "buluh"
+ ],
+ "k:第": [
+  "rumah",
+  "tempat tinggal",
+  "hunian"
+ ],
+ "k:等": [
+  "dsb",
+  "dan seterusnya",
+  "serupa",
+  "setara",
+  "sederajat",
+  "golongan",
+  "peringkat",
+  "derajat"
+ ],
+ "k:答": [
+  "jawab",
+  "menjawab",
+  "penyelesaian",
+  "pemecahan masalah"
+ ],
+ "k:算": [
+  "perhitungan",
+  "berhitung",
+  "hitungan",
+  "kalkulasi",
+  "mengalkulasi",
+  "peluang",
+  "meramalkan",
+  "ramalan",
+  "aritmatika",
+  "aritmetika"
+ ],
+ "k:管": [
+  "kontrol",
+  "pengawasan",
+  "wewenang",
+  "manajemen"
+ ],
+ "k:米": [
+  "amerika",
+  "as"
+ ],
+ "k:糸": [
+  "tali",
+  "serat"
+ ],
+ "k:約": [
+  "berjanji",
+  "perjanjian",
+  "kontrak",
+  "lebih kurang",
+  "hampir",
+  "mengkerut",
+  "mengecil",
+  "berkurang",
+  "reservasi",
+  "pemesanan"
+ ],
+ "k:紙": [],
+ "k:級": [
+  "golongan",
+  "tingkatan",
+  "jenjang"
+ ],
+ "k:細": [
+  "kurus",
+  "runcing",
+  "rinci",
+  "teliti",
+  "cermat",
+  "kecil",
+  "tipis",
+  "menirus",
+  "lancip"
+ ],
+ "k:終": [
+  "mengakhiri",
+  "tamat",
+  "usai",
+  "penutup",
+  "menutup",
+  "selesaikan",
+  "menamatkan"
+ ],
+ "k:組": [
+  "grup",
+  "organisasi",
+  "tim",
+  "mengepang",
+  "jalinan",
+  "memasang"
+ ],
+ "k:経": [
+  "kitab",
+  "kitab suci",
+  "bujur",
+  "lewat",
+  "melalui",
+  "melintas",
+  "kadaluarsa",
+  "habis masa berlaku",
+  "benang lungsin"
+ ],
+ "k:結": [
+  "ikatan",
+  "terikat",
+  "gabung",
+  "gabungan",
+  "menyatukan",
+  "bersatu",
+  "sambung",
+  "sambungan",
+  "kesepakatan",
+  "menyimpul",
+  "simpul",
+  "jilid"
+ ],
+ "k:給": [
+  "memberi",
+  "bayaran",
+  "imbalan",
+  "menghadiahkan",
+  "membolehkan",
+  "mengabulkan",
+  "anugerah",
+  "karunia"
+ ],
+ "k:統": [
+  "total",
+  "umum",
+  "kaitan",
+  "relasi",
+  "silsilah",
+  "keturunan",
+  "pemerintah",
+  "kuasa",
+  "wewenang",
+  "menguasai",
+  "mengelola",
+  "atur"
+ ],
+ "k:絵": [
+  "lukis",
+  "ilustrasi",
+  "gambar tangan",
+  "coretan"
+ ],
+ "k:続": [
+  "lanjut",
+  "meneruskan",
+  "terus",
+  "kelanjutan",
+  "sambungan",
+  "sambung",
+  "berkelanjutan",
+  "berkesinambungan",
+  "kontinu",
+  "serial"
+ ],
+ "k:総": [
+  "keseluruhan",
+  "segenap",
+  "lengkap",
+  "utuh",
+  "menyeluruh",
+  "totalitas"
+ ],
+ "k:線": [
+  "kabel",
+  "kawat",
+  "lintasan",
+  "trek",
+  "jalur kereta"
+ ],
+ "k:編": [
+  "menyusun",
+  "susun",
+  "menghimpun",
+  "kumpulan",
+  "mengedit",
+  "menyunting",
+  "sunting",
+  "memelintir",
+  "pilin",
+  "kepang",
+  "anyam",
+  "rajut"
+ ],
+ "k:練": [
+  "mempraktikkan",
+  "praktik",
+  "mengasah",
+  "menyempurnakan",
+  "mengilap",
+  "menggembleng",
+  "mengulang"
+ ],
+ "k:置": [
+  "menempatkan",
+  "tempatkan",
+  "ditempatkan",
+  "letakkan",
+  "simpan",
+  "titip",
+  "tinggalkan",
+  "memasang",
+  "pasang",
+  "menetapkan",
+  "mempekerjakan",
+  "menggadaikan"
+ ],
+ "k:羊": [
+  "biri-biri"
+ ],
+ "k:美": [
+  "elok",
+  "molek",
+  "permai",
+  "jelita",
+  "rupawan",
+  "menawan",
+  "kecantikan",
+  "keelokan",
+  "estetika",
+  "bagus"
+ ],
+ "k:羽": [
+  "penghitung",
+  "pembilang",
+  "kata bantu bilangan",
+  "bulu unggas",
+  "bulu sayap"
+ ],
+ "k:習": [
+  "pelajari",
+  "dipelajari",
+  "pembelajaran",
+  "menuntut ilmu",
+  "menimba ilmu",
+  "berlatih",
+  "latihan",
+  "kebiasaan",
+  "studi"
+ ],
+ "k:老": [
+  "tua",
+  "lanjut usia",
+  "lansia",
+  "orangtua",
+  "sepuh",
+  "sesepuh",
+  "jompo",
+  "uzur",
+  "menjadi tua",
+  "penuaan",
+  "usia lanjut"
+ ],
+ "k:考": [
+  "berpikir",
+  "pikir",
+  "menimbang",
+  "timbang",
+  "merenungkan",
+  "renungkan",
+  "memperhitungkan",
+  "menganggap"
+ ],
+ "k:者": [
+  "individu",
+  "pribadi",
+  "oknum",
+  "sosok",
+  "pelaku"
+ ],
+ "k:耳": [
+  "kuping"
+ ],
+ "k:聞": [
+  "menanyakan",
+  "menanyai",
+  "menyimak"
+ ],
+ "k:職": [
+  "profesi",
+  "karier",
+  "karir",
+  "tugas",
+  "posisi",
+  "kedudukan",
+  "pangkat",
+  "mata pencaharian",
+  "okupasi"
+ ],
+ "k:肉": [],
+ "k:育": [
+  "tumbuh",
+  "bertumbuh",
+  "menumbuhkan",
+  "mendidik",
+  "merawat",
+  "membina",
+  "mengembangkan",
+  "asuh",
+  "didik",
+  "pelihara"
+ ],
+ "k:能": [
+  "keahlian",
+  "kecakapan",
+  "kepandaian",
+  "kemahiran",
+  "daya"
+ ],
+ "k:自": [
+  "diri",
+  "sendiri",
+  "pribadi",
+  "swa"
+ ],
+ "k:至": [
+  "sampai",
+  "datang",
+  "meneruskan",
+  "menggapai",
+  "berujung",
+  "klimaks",
+  "mengakibatkan"
+ ],
+ "k:舌": [
+  "alat pengecap",
+  "pemukul lonceng",
+  "gelagah"
+ ],
+ "k:舟": [
+  "bahtera"
+ ],
+ "k:航": [
+  "penerbangan",
+  "melayari",
+  "mengarung",
+  "menyeberangi",
+  "berpesiar",
+  "pesiar",
+  "menerbangkan"
+ ],
+ "k:船": [
+  "bahtera"
+ ],
+ "k:良": [
+  "pandai",
+  "mahir",
+  "cakap"
+ ],
+ "k:色": [
+  "rona"
+ ],
+ "k:花": [
+  "kembang",
+  "puspa"
+ ],
+ "k:芸": [
+  "keterampilan",
+  "keahlian",
+  "kemahiran",
+  "kesenian",
+  "pementasan",
+  "pagelaran",
+  "sandiwara",
+  "drama",
+  "akrobatik",
+  "kecakapan"
+ ],
+ "k:苦": [
+  "pahit",
+  "susah",
+  "sulit",
+  "kepahitan",
+  "kegelisahan"
+ ],
+ "k:英": [
+  "inggeris",
+  "orang inggris",
+  "negeri inggris",
+  "britania",
+  "hebat",
+  "luar biasa",
+  "terkemuka",
+  "menonjol",
+  "kelopak"
+ ],
+ "k:茶": [],
+ "k:草": [
+  "tumbuhan",
+  "tanaman",
+  "rancangan"
+ ],
+ "k:落": [
+  "terjatuh",
+  "gugur",
+  "runtuh",
+  "tumbang",
+  "kampung",
+  "dukuh",
+  "pedukuhan",
+  "menurunkan",
+  "turunkan",
+  "pedesaan"
+ ],
+ "k:葉": [
+  "lembar",
+  "lembaran",
+  "bilah",
+  "mata tombak",
+  "dedaunan",
+  "fragmen",
+  "serpihan",
+  "pecahan",
+  "penghitung",
+  "pembilang",
+  "kata bantu bilangan"
+ ],
+ "k:薬": [
+  "obat-obatan",
+  "zat kimia",
+  "bubuk mesiu",
+  "kegunaan",
+  "faedah",
+  "guna",
+  "lapisan email",
+  "email gigi"
+ ],
+ "k:虫": [
+  "insekta",
+  "watak",
+  "tabiat",
+  "sifat"
+ ],
+ "k:血": [],
+ "k:行": [
+  "jalan",
+  "berjalan",
+  "melakukan",
+  "lakukan",
+  "bertindak",
+  "kelakuan",
+  "perbuatan",
+  "aksi",
+  "baris",
+  "deret",
+  "bank",
+  "tingkah"
+ ],
+ "k:術": [
+  "keahlian",
+  "kemahiran",
+  "kecakapan",
+  "sihir",
+  "siasat",
+  "muslihat",
+  "ilmu",
+  "akal"
+ ],
+ "k:衣": [
+  "sandang",
+  "kostum",
+  "perban",
+  "membalut",
+  "penutup"
+ ],
+ "k:表": [
+  "daftar",
+  "skema",
+  "muka",
+  "tampilan"
+ ],
+ "k:製": [
+  "dibuat",
+  "pembuatan",
+  "produksi",
+  "membikin",
+  "menghasilkan",
+  "buat",
+  "bikin"
+ ],
+ "k:西": [
+  "sebelah barat",
+  "arah barat",
+  "sepanyol"
+ ],
+ "k:要": [
+  "keperluan",
+  "perlu",
+  "memerlukan",
+  "membutuhkan",
+  "butuh",
+  "penting",
+  "kepentingan",
+  "utama"
+ ],
+ "k:見": [
+  "memandang",
+  "menonton",
+  "mengamati",
+  "tampak",
+  "terlihat",
+  "harap",
+  "asa",
+  "kemungkinan",
+  "pikiran",
+  "usul",
+  "opini",
+  "pandangan"
+ ],
+ "k:規": [
+  "patokan",
+  "tolok ukur",
+  "kaidah",
+  "aturan",
+  "pedoman"
+ ],
+ "k:覚": [
+  "hafal",
+  "mempelajari",
+  "terbangun",
+  "siuman",
+  "menyadari",
+  "kesadaran",
+  "hafalan"
+ ],
+ "k:親": [
+  "orangtua",
+  "keluarga",
+  "sanak",
+  "sanak saudara",
+  "akrab",
+  "dekat",
+  "pembagi kartu"
+ ],
+ "k:観": [
+  "mengamati",
+  "tampilan",
+  "kondisi"
+ ],
+ "k:角": [
+  "bujur sangkar",
+  "penjuru",
+  "siku",
+  "siku-siku",
+  "cula"
+ ],
+ "k:解": [
+  "memahami",
+  "mengerti",
+  "pengertian",
+  "menjelaskan",
+  "keterangan",
+  "uraian",
+  "menyelesaikan",
+  "memecahkan",
+  "pemecahan",
+  "jawaban",
+  "solusi",
+  "membuka ikatan"
+ ],
+ "k:言": [
+  "ucap",
+  "ucapan",
+  "perkataan",
+  "tutur",
+  "tuturan",
+  "bicara",
+  "berbicara",
+  "mengucapkan"
+ ],
+ "k:計": [
+  "merencanakan",
+  "rencanakan",
+  "perencanaan",
+  "strategi",
+  "taktik",
+  "konspirasi",
+  "tipu daya",
+  "ukuran",
+  "pengukuran",
+  "perhitungan"
+ ],
+ "k:記": [
+  "tulis",
+  "mencatat",
+  "catat",
+  "penulis",
+  "cerita",
+  "rekaman",
+  "sekretaris"
+ ],
+ "k:設": [
+  "mendirikan",
+  "didirikan",
+  "membangun",
+  "pembangunan",
+  "membentuk",
+  "pembentukan",
+  "menyediakan",
+  "sediakan",
+  "siapkan",
+  "persiapan",
+  "mempersiapkan",
+  "pemasangan"
+ ],
+ "k:試": [
+  "menguji",
+  "uji",
+  "pengujian",
+  "pengetesan",
+  "berusaha",
+  "mengusahakan"
+ ],
+ "k:話": [
+  "dongeng",
+  "pembicaraan",
+  "obrolan",
+  "omongan",
+  "bincang",
+  "bincang-bincang",
+  "ngobrol",
+  "ceritera"
+ ],
+ "k:認": [
+  "mengaku",
+  "akui",
+  "mengenal",
+  "kenal",
+  "melihat",
+  "saksi",
+  "hargai",
+  "menghormati",
+  "menilai",
+  "yakin",
+  "mempercayai"
+ ],
+ "k:語": [
+  "perkataan",
+  "pembicaraan",
+  "omongan",
+  "bicara",
+  "tutur",
+  "kata-kata"
+ ],
+ "k:説": [
+  "opini",
+  "anggapan",
+  "pandangan",
+  "keterangan",
+  "uraian",
+  "gosip",
+  "kabar burung"
+ ],
+ "k:読": [],
+ "k:課": [
+  "unit",
+  "bidang",
+  "mata pelajaran"
+ ],
+ "k:調": [
+  "melodi",
+  "ritme",
+  "birama",
+  "kunci",
+  "gaya penulisan",
+  "mempersiapkan",
+  "menyelidiki",
+  "mengusir",
+  "mengatur"
+ ],
+ "k:談": [
+  "pembicaraan",
+  "obrolan",
+  "mengobrol",
+  "berbicara",
+  "bincang",
+  "perbincangan",
+  "konsultasi",
+  "bermusyawarah"
+ ],
+ "k:論": [
+  "teori",
+  "perdebatan",
+  "diskusi",
+  "pendapat",
+  "ulasan",
+  "alasan",
+  "makalah",
+  "tesis"
+ ],
+ "k:議": [
+  "diskusi",
+  "perundingan",
+  "rapat",
+  "sidang",
+  "membahas",
+  "berunding",
+  "bermusyawarah",
+  "mempertimbangkan",
+  "parlemen"
+ ],
+ "k:谷": [
+  "jurang",
+  "ngarai",
+  "cekungan",
+  "kanyon"
+ ],
+ "k:豆": [
+  "kedelai",
+  "kecil",
+  "mungil",
+  "polong",
+  "buncis"
+ ],
+ "k:象": [
+  "mencontoh",
+  "mengikuti",
+  "gambar",
+  "rupa",
+  "wujud",
+  "lambang",
+  "isyarat"
+ ],
+ "k:貝": [
+  "kerang-kerangan",
+  "tiram",
+  "cangkang",
+  "kulit kerang"
+ ],
+ "k:負": [
+  "mengalahkan",
+  "kalahkan",
+  "berhutang",
+  "punya utang",
+  "bertanggung jawab",
+  "menanggung beban",
+  "menggendong"
+ ],
+ "k:貨": [
+  "komoditas",
+  "barang dagangan",
+  "harta benda",
+  "kekayaan",
+  "properti",
+  "uang",
+  "mata uang"
+ ],
+ "k:買": [
+  "berbelanja",
+  "pembelian",
+  "dibeli",
+  "belanja",
+  "membelikan"
+ ],
+ "k:貸": [
+  "meminjami",
+  "memberi pinjaman",
+  "memberikan pinjaman"
+ ],
+ "k:費": [
+  "ongkos",
+  "belanja",
+  "memakai",
+  "boros"
+ ],
+ "k:資": [
+  "kekayaan",
+  "sarana",
+  "menyokong",
+  "mendukung",
+  "berkontribusi",
+  "menyumbang"
+ ],
+ "k:賞": [
+  "anugerah",
+  "sanjungan",
+  "menyanjung",
+  "apresiasi"
+ ],
+ "k:質": [
+  "sifat",
+  "karakter",
+  "perangai",
+  "kepribadian",
+  "material",
+  "hakikat",
+  "inti",
+  "kadar"
+ ],
+ "k:赤": [],
+ "k:走": [
+  "berlari-lari"
+ ],
+ "k:起": [
+  "terbangun",
+  "kebangkitan",
+  "muncul",
+  "membangun",
+  "beranjak"
+ ],
+ "k:足": [
+  "tungkai",
+  "memadai",
+  "tercukupi",
+  "penghitung sepatu",
+  "pasang alas kaki"
+ ],
+ "k:路": [
+  "lintasan",
+  "jalan raya",
+  "setapak",
+  "lorong"
+ ],
+ "k:身": [
+  "diri",
+  "tubuh",
+  "badan",
+  "sosok",
+  "pribadi",
+  "status",
+  "posisi",
+  "diri sendiri"
+ ],
+ "k:車": [
+  "otomobil",
+  "oto",
+  "kereta",
+  "roda",
+  "kendaraan roda empat"
+ ],
+ "k:軍": [
+  "militer",
+  "peperangan",
+  "bala tentara",
+  "angkatan bersenjata",
+  "pasukan bersenjata",
+  "serdadu"
+ ],
+ "k:転": [
+  "memutar",
+  "berpindah",
+  "perubahan",
+  "putaran",
+  "berguling",
+  "bergeser"
+ ],
+ "k:軽": [
+  "enteng",
+  "sepele",
+  "remeh temeh",
+  "tidak berarti",
+  "kurang penting"
+ ],
+ "k:輪": [
+  "lingkar",
+  "bundaran",
+  "gelung",
+  "putaran",
+  "siklus",
+  "penghitung"
+ ],
+ "k:輸": [
+  "angkut",
+  "kirim",
+  "pengiriman",
+  "pengangkutan",
+  "membawa",
+  "mengantarkan",
+  "kalah",
+  "lebih rendah"
+ ],
+ "k:辛": [
+  "pedis",
+  "getir",
+  "perih",
+  "pedih"
+ ],
+ "k:辞": [
+  "mundur",
+  "berhenti",
+  "keluar",
+  "sebutan",
+  "ucapan",
+  "ekspresi",
+  "frasa"
+ ],
+ "k:農": [
+  "tani",
+  "agrikultur",
+  "bercocok tanam",
+  "agraris",
+  "penggarap",
+  "pekebun"
+ ],
+ "k:辺": [
+  "tepi",
+  "pinggir",
+  "sisi",
+  "daerah",
+  "lingkungan",
+  "kawasan"
+ ],
+ "k:近": [
+  "berdekatan",
+  "mendekati",
+  "hampir",
+  "rapat",
+  "sama",
+  "sebanding",
+  "sepadan",
+  "terdekat",
+  "seperti"
+ ],
+ "k:返": [
+  "pulang",
+  "balik",
+  "membalas",
+  "melunasi",
+  "balas"
+ ],
+ "k:述": [
+  "sebut",
+  "menyebut",
+  "sebutkan",
+  "nyatakan",
+  "bicara",
+  "tutur",
+  "menutur",
+  "cerita",
+  "mengatakan",
+  "mengungkapkan",
+  "menjelaskan",
+  "berkata"
+ ],
+ "k:追": [
+  "usir",
+  "ikut",
+  "buru",
+  "menyusul",
+  "membuntuti",
+  "menguntit",
+  "menghalau",
+  "mengenyahkan",
+  "berburu",
+  "sementara",
+  "sedangkan",
+  "mengejar-ngejar"
+ ],
+ "k:退": [
+  "undur",
+  "menyingkir",
+  "menyingkirkan",
+  "berhenti",
+  "menolak",
+  "tolak",
+  "mengundurkan",
+  "menepis"
+ ],
+ "k:送": [
+  "mengirimkan",
+  "mengantarkan",
+  "pengiriman",
+  "menghantarkan"
+ ],
+ "k:通": [
+  "melalui",
+  "melintasi",
+  "jalan",
+  "jalanan",
+  "komutasi",
+  "pergi-pulang",
+  "penghitung"
+ ],
+ "k:速": [
+  "lekas",
+  "gesit",
+  "kilat",
+  "kecepatan"
+ ],
+ "k:造": [
+  "menghasilkan",
+  "membentuk",
+  "membangun",
+  "susunan",
+  "bentuk tubuh",
+  "postur"
+ ],
+ "k:連": [
+  "menggandeng",
+  "menyertakan",
+  "menyambung",
+  "kelompok",
+  "komplotan",
+  "gerombolan",
+  "bawa serta"
+ ],
+ "k:週": [],
+ "k:進": [
+  "memajukan",
+  "meneruskan",
+  "melaju",
+  "berkembang",
+  "meningkat",
+  "peningkatan",
+  "naik"
+ ],
+ "k:遊": [
+  "permainan",
+  "memainkan",
+  "bermain-main",
+  "rekreasi",
+  "hiburan",
+  "bersenang-senang"
+ ],
+ "k:運": [
+  "bawa",
+  "angkut",
+  "pengangkutan",
+  "transport",
+  "untung",
+  "hoki",
+  "kemujuran",
+  "kemajuan"
+ ],
+ "k:過": [
+  "terlalu",
+  "lewat",
+  "melewati",
+  "lebih"
+ ],
+ "k:道": [
+  "rute",
+  "arah",
+  "ajaran",
+  "pelajaran",
+  "etika",
+  "akhlak",
+  "lorong",
+  "lintasan"
+ ],
+ "k:達": [
+  "sampai",
+  "datang",
+  "ahli",
+  "terampil",
+  "mampu",
+  "memperoleh",
+  "mendapat",
+  "menggapai"
+ ],
+ "k:遠": [
+  "berjauhan",
+  "terpencil",
+  "terasing",
+  "jauh sekali"
+ ],
+ "k:選": [
+  "pemilihan",
+  "pemilu",
+  "terpilih",
+  "dipilih",
+  "seleksi",
+  "menyortir",
+  "sortir",
+  "lebih memilih",
+  "mengutamakan",
+  "menyukai"
+ ],
+ "k:部": [
+  "divisi",
+  "unit",
+  "potongan",
+  "komponen",
+  "salinan"
+ ],
+ "k:都": [
+  "kota",
+  "ibukota",
+  "metropolitan",
+  "pusat pemerintahan",
+  "seluruh",
+  "segala",
+  "kapital"
+ ],
+ "k:配": [
+  "membagi",
+  "bagikan",
+  "distribusi",
+  "penyaluran",
+  "pembagian",
+  "jatah",
+  "ransum",
+  "alokasi",
+  "mengasingkan"
+ ],
+ "k:酒": [
+  "miras",
+  "arak",
+  "minuman beralkohol",
+  "likuor"
+ ],
+ "k:里": [
+  "dusun",
+  "kampung halaman",
+  "rumah orangtua",
+  "tanah kelahiran"
+ ],
+ "k:重": [
+  "tumpuk",
+  "timbun",
+  "hormat",
+  "hargai",
+  "memuliakan",
+  "kepentingan",
+  "beban"
+ ],
+ "k:野": [
+  "medan",
+  "sawah",
+  "liar",
+  "alam bebas",
+  "desa",
+  "kampung",
+  "sipil"
+ ],
+ "k:量": [
+  "mengukur",
+  "menimbang",
+  "banyaknya"
+ ],
+ "k:金": [
+  "uang",
+  "logam",
+  "duit"
+ ],
+ "k:鉄": [],
+ "k:銀": [],
+ "k:録": [
+  "mencatat",
+  "merekam",
+  "rekam",
+  "arsip"
+ ],
+ "k:長": [
+  "ketua",
+  "pimpinan",
+  "bos",
+  "lama",
+  "lebih tua"
+ ],
+ "k:門": [
+  "gapura",
+  "pintu gerbang",
+  "pintu masuk",
+  "lawang",
+  "gerbang masuk"
+ ],
+ "k:開": [
+  "terbuka",
+  "membentang",
+  "bentangkan",
+  "mengembangkan",
+  "menyingkap",
+  "mengungkap",
+  "mengurai"
+ ],
+ "k:間": [
+  "antara",
+  "jeda",
+  "sela",
+  "spasi",
+  "ruangan",
+  "periode",
+  "masa"
+ ],
+ "k:関": [
+  "terkait",
+  "berkaitan",
+  "koneksi",
+  "relasi",
+  "berhubungan",
+  "penghalang",
+  "rintangan",
+  "hambatan",
+  "pintu gerbang",
+  "perihal",
+  "soal",
+  "pos jaga"
+ ],
+ "k:防": [
+  "tangkis",
+  "menangkis",
+  "cegah",
+  "mempertahankan",
+  "pertahanan",
+  "perlindungan",
+  "pencegahan",
+  "penangkal",
+  "menghalau",
+  "menolak",
+  "menahan",
+  "proteksi"
+ ],
+ "k:限": [
+  "batasi",
+  "batasan",
+  "terbatas",
+  "pembatasan",
+  "semampu mungkin",
+  "sebisanya",
+  "sejauh mungkin"
+ ],
+ "k:院": [
+  "institut",
+  "yayasan",
+  "rumah sakit",
+  "biara",
+  "pura",
+  "akademi"
+ ],
+ "k:陸": [
+  "tanah",
+  "lahan",
+  "bumi",
+  "6"
+ ],
+ "k:階": [
+  "anak tangga",
+  "undakan",
+  "tingkatan"
+ ],
+ "k:際": [
+  "waktu",
+  "peluang",
+  "momen",
+  "ketika",
+  "pinggir",
+  "bahaya",
+  "tidak senonoh",
+  "cabul"
+ ],
+ "k:集": [
+  "kumpul",
+  "kumpulkan",
+  "menghimpun",
+  "himpun",
+  "mengerumuni",
+  "kerumun",
+  "berduyun-duyun",
+  "mengumpul"
+ ],
+ "k:雨": [],
+ "k:雪": [],
+ "k:電": [
+  "tenaga listrik",
+  "elektrisitas",
+  "daya listrik",
+  "elektrik"
+ ],
+ "k:青": [
+  "muda",
+  "pucat"
+ ],
+ "k:静": [
+  "sepi",
+  "hening",
+  "diam",
+  "senyap",
+  "tenteram",
+  "kalem"
+ ],
+ "k:非": [
+  "tak",
+  "bukan",
+  "salah",
+  "keliru",
+  "tidak adil"
+ ],
+ "k:面": [
+  "paras",
+  "paras wajah",
+  "roman muka",
+  "sisi",
+  "bidang",
+  "raut muka"
+ ],
+ "k:革": [
+  "kulit samak",
+  "belulang",
+  "perubahan",
+  "perbaikan",
+  "perombakan",
+  "serius",
+  "bersungguh-sungguh"
+ ],
+ "k:音": [
+  "nada",
+  "bunyi-bunyian",
+  "bersuara",
+  "deru",
+  "gemuruh",
+  "audio"
+ ],
+ "k:順": [
+  "taat",
+  "mematuhi",
+  "mengikuti",
+  "ikut",
+  "tertib",
+  "teratur",
+  "betul",
+  "sesuai",
+  "peluang",
+  "ketaatan"
+ ],
+ "k:領": [
+  "daerah",
+  "kawasan",
+  "otoritas",
+  "kewenangan",
+  "kuasa",
+  "berkuasa",
+  "memimpin",
+  "menguasai",
+  "pemerintahan",
+  "zona"
+ ],
+ "k:頭": [
+  "hulu",
+  "pimpinan",
+  "ketua",
+  "atasan",
+  "penghitung ternak",
+  "penghitung hewan"
+ ],
+ "k:題": [
+  "subjek",
+  "masalah",
+  "soal",
+  "perkara",
+  "isu",
+  "tajuk",
+  "kepala berita"
+ ],
+ "k:額": [
+  "total",
+  "nominal",
+  "kuantitas",
+  "nilai",
+  "besaran",
+  "angka",
+  "gambar berbingkai",
+  "papan nama",
+  "prasasti"
+ ],
+ "k:顔": [
+  "paras",
+  "air muka",
+  "roman muka",
+  "mimik",
+  "rupa",
+  "tampang"
+ ],
+ "k:類": [
+  "tipe",
+  "kelompok",
+  "kategori",
+  "varietas"
+ ],
+ "k:風": [
+  "hawa",
+  "corak",
+  "ragam"
+ ],
+ "k:飛": [
+  "lompat",
+  "melompat",
+  "melayang",
+  "terpencar",
+  "tersebar",
+  "melewati"
+ ],
+ "k:食": [
+  "santap",
+  "menyantap",
+  "pangan",
+  "santapan",
+  "hidangan",
+  "konsumsi",
+  "mengonsumsi"
+ ],
+ "k:飯": [
+  "hidangan",
+  "sajian",
+  "pangan",
+  "masakan"
+ ],
+ "k:飲": [
+  "isap",
+  "menghisap",
+  "hisap",
+  "menyeruput",
+  "meneguk",
+  "mengonsumsi",
+  "makan",
+  "menelan",
+  "minuman"
+ ],
+ "k:館": [
+  "balai",
+  "aula",
+  "wisma",
+  "rumah",
+  "kediaman",
+  "rumah mewah",
+  "puri",
+  "keraton"
+ ],
+ "k:首": [
+  "kepala",
+  "pemimpin",
+  "penghitung sajak",
+  "penghitung nyanyian"
+ ],
+ "k:馬": [],
+ "k:駅": [],
+ "k:験": [
+  "pengalaman",
+  "ujian",
+  "eksperimen",
+  "uji",
+  "menguji",
+  "tes",
+  "percobaan",
+  "pembuktian",
+  "bukti",
+  "dampak",
+  "akibat",
+  "manfaat"
+ ],
+ "k:高": [
+  "luhur",
+  "agung",
+  "selangit"
+ ],
+ "k:魚": [],
+ "k:鳥": [
+  "unggas"
+ ],
+ "k:麻": [
+  "baal",
+  "henep",
+  "lenan",
+  "kain lenan",
+  "tidak berasa"
+ ],
+ "k:黄": [],
+ "k:黒": [],
+ "w:1160820": [
+  "pertama",
+  "satu di antaranya",
+  "cuma",
+  "saja",
+  "satu buah",
+  "salah satu jenis"
+ ],
+ "w:1175570": [
+  "bulatan",
+  "bundaran",
+  "lingkar"
+ ],
+ "w:1242590": [
+  "duit",
+  "dana",
+  "metal"
+ ],
+ "w:1243600": [
+  "sembilan buah",
+  "usia sembilan tahun",
+  "jam dua belas"
+ ],
+ "w:1255430": [
+  "rembulan",
+  "candra",
+  "sinar bulan",
+  "satelit alam"
+ ],
+ "w:1259290": [
+  "memandang",
+  "menyaksikan",
+  "mengecek",
+  "menguji",
+  "memelihara",
+  "mengasuh",
+  "menemui",
+  "mencoba-coba",
+  "menemukan",
+  "menyadari"
+ ],
+ "w:1268060": [],
+ "w:1268070": [
+  "lima buah",
+  "usia lima tahun",
+  "jam delapan"
+ ],
+ "w:1275640": [
+  "rongga",
+  "jalan masuk",
+  "jalan keluar",
+  "perkataan",
+  "pembicaraan",
+  "gunjingan",
+  "desas-desus",
+  "formasi",
+  "tipe",
+  "ragam",
+  "pembukaan"
+ ],
+ "w:1299740": [
+  "tiga buah",
+  "usia tiga tahun",
+  "umur tiga tahun"
+ ],
+ "w:1302680": [
+  "onggokan",
+  "dek kartu",
+  "mahkota topi",
+  "tapak ban",
+  "titik puncak",
+  "titik kritis",
+  "dugaan",
+  "perkiraan",
+  "perkara",
+  "tindak pidana",
+  "pendakian",
+  "kereta hias"
+ ],
+ "w:1307040": [
+  "empat buah",
+  "usia empat tahun",
+  "jam sepuluh",
+  "orang burakumin",
+  "kuncian silang"
+ ],
+ "w:1307770": [
+  "kanak-kanak",
+  "belia",
+  "anak kandung",
+  "turunan",
+  "cewek",
+  "wanita muda",
+  "anak binatang",
+  "bunga uang",
+  "telur"
+ ],
+ "w:1327190": [
+  "tipe",
+  "ragam",
+  "golongan",
+  "punya",
+  "usaha",
+  "jalan",
+  "kiat",
+  "trik",
+  "metode",
+  "gerakan",
+  "tulisan",
+  "kartu"
+ ],
+ "w:1338180": [
+  "mengungkap",
+  "menyingkap",
+  "mengajukan",
+  "mempublikasikan",
+  "merilis",
+  "mengirimkan",
+  "menyalakan",
+  "memunculkan",
+  "menghidangkan",
+  "menanggung",
+  "membiayai sekolah",
+  "membuka usaha"
+ ],
+ "w:1338240": [
+  "meninggalkan",
+  "bertolak",
+  "melangkah",
+  "tiba",
+  "terlihat",
+  "dirilis",
+  "berpartisipasi",
+  "diungkapkan",
+  "terjual",
+  "melampaui",
+  "berperilaku",
+  "tamat"
+ ],
+ "w:1352290": [
+  "terangkat",
+  "menanjak",
+  "bertambah",
+  "melonjak",
+  "berkembang",
+  "naik jabatan",
+  "berakhir",
+  "kelar",
+  "grogi",
+  "nyaring",
+  "mengunjungi",
+  "terang"
+ ],
+ "w:1352570": [
+  "menanjak",
+  "memanjat",
+  "muncul",
+  "menuju ibu kota",
+  "dipromosikan",
+  "naik jabatan",
+  "mencapai jumlah",
+  "melonjak",
+  "berenang ke hulu",
+  "masuk agenda"
+ ],
+ "w:1366410": [
+  "penduduk",
+  "rakyat",
+  "pekerja",
+  "insan",
+  "individu"
+ ],
+ "w:1378520": [
+  "eksis",
+  "mencari makan",
+  "berjalan",
+  "aktif",
+  "hidup kembali",
+  "mendedikasikan hidup",
+  "menjalani hidup",
+  "melewati masa",
+  "bertahan",
+  "bernyawa"
+ ],
+ "w:1412880": [
+  "amat",
+  "sekali",
+  "benar-benar",
+  "sebanyak-banyaknya",
+  "leluasa"
+ ],
+ "w:1412890": [
+  "gede",
+  "raksasa",
+  "hebat",
+  "jumbo"
+ ],
+ "w:1423310": [
+  "antara",
+  "saat",
+  "selagi",
+  "jeda",
+  "rerata",
+  "menengah",
+  "lokalisasi",
+  "sentral",
+  "interval"
+ ],
+ "w:1461140": [],
+ "w:1461160": [
+  "dua buah"
+ ],
+ "w:1463770": [
+  "mentari",
+  "surya",
+  "sinar mentari",
+  "batas waktu",
+  "tenggat waktu",
+  "masa lalu",
+  "masa lampau",
+  "zaman",
+  "kejadian",
+  "perkara",
+  "waktu siang"
+ ],
+ "w:1465580": [
+  "memasuki",
+  "tenggelam",
+  "meraih",
+  "sampai"
+ ],
+ "w:1468060": [
+  "masa tua",
+  "usia lanjut",
+  "lansia"
+ ],
+ "w:1522150": [
+  "kitab",
+  "jilid",
+  "sekarang",
+  "tersebut",
+  "induk",
+  "tulen",
+  "murni",
+  "kepala"
+ ],
+ "w:1534520": [
+  "perdu",
+  "belukar",
+  "kentongan"
+ ],
+ "w:1578150": [],
+ "w:1579350": [],
+ "w:1579470": [],
+ "w:1579840": [
+  "antologi puisi",
+  "kumpulan puisi",
+  "buku puisi",
+  "usia sepuluh tahun",
+  "umur sepuluh tahun"
+ ],
+ "w:1587070": [
+  "mengoptimalkan",
+  "mendayagunakan",
+  "menghidupi",
+  "membangkitkan",
+  "memulihkan",
+  "menggunakan"
+ ],
+ "w:1588880": [
+  "gede",
+  "jumbo",
+  "nyaring",
+  "lantang",
+  "lapang",
+  "lega",
+  "krusial",
+  "berharga",
+  "tua",
+  "matang"
+ ],
+ "w:1597040": [
+  "tegak",
+  "bangun",
+  "terdapat",
+  "bertolak",
+  "meninggalkan",
+  "tertusuk",
+  "terbit",
+  "meluas",
+  "ikut pemilihan",
+  "beraksi",
+  "logis",
+  "bertahan hidup"
+ ],
+ "w:1603510": [
+  "mengangin-anginkan",
+  "meniriskan",
+  "menenggak",
+  "meminum",
+  "memecat",
+  "menganggurkan"
+ ],
+ "w:1604890": [
+  "biji mata",
+  "visi",
+  "daya lihat",
+  "pengamatan",
+  "perspektif",
+  "ketajaman",
+  "kecermatan",
+  "tampilan",
+  "kesempatan",
+  "anyaman",
+  "pusat badai",
+  "gerigi"
+ ],
+ "w:1629200": [
+  "maharaja",
+  "sultan",
+  "ahli",
+  "jago",
+  "raja shogi"
+ ]
+}
