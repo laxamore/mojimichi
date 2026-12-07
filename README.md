@@ -32,10 +32,10 @@ So expect mistakes, especially in the mnemonics and translations. Corrections ar
 
 **Study**
 - Learning path of ~3,000 kanji (Jōyō, then Jinmeiyō) in 98 levels, with 98 components and ~5,500 words on the main track plus ~3,500 optional extra words.
-- Components unlock kanji, kanji unlock words, 90% of a level's kanji at Sprout (a week or more) levels you up.
+- Components unlock kanji, kanji unlock words, an item reaches Sprout when it finishes its learning reviews (about 3.5 days if you get it right), and 90% of a level's kanji at Sprout levels you up.
 - Lessons in batches, then typed reviews: meaning and reading are separate questions; romaji turns into kana as you type, so no Japanese keyboard is needed.
-- Typo tolerance, your own synonyms, a "shake" for a valid but different kanji reading, and "I made a typo" undo.
-- FSRS-5 scheduling with learning steps (4 h → 8 h), leech detection and a workload guard (daily new-item limit, lessons paused when Seed-stage items pile up).
+- Typo tolerance, hidden extra answers (synonyms, other word forms and spellings), your own synonyms, any reading of the taught kind (all on'yomi, or kun'yomi with or without okurigana), a "shake" for a reading of the other kind, and "I made a typo" undo.
+- FSRS-5 scheduling with learning steps (4 h → 8 h → 1 day → 2 days), leech detection and a workload guard (daily new-item limit, lessons paused when Seed-stage items pile up).
 
 **Strict level skipping**
 - Placement test (adaptive, ~15 minutes) suggests a level; nothing is unlocked by it.

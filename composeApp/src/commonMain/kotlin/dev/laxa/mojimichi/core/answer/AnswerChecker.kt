@@ -53,24 +53,39 @@ object AnswerChecker {
     private val punctuation = Regex("[^\\p{L}\\p{N} ]")
     private val spaces = Regex("\\s+")
 
+    private val leadingMarker = Regex("^(to|a|an|the|yang) ")
+
     fun normalizeMeaning(text: String): String {
         var s = Kana.normalizeWidth(text).lowercase()
         s = s.replace(parenthesised, " ")
         s = s.replace('-', ' ').replace(punctuation, "")
         s = s.replace(spaces, " ").trim()
-        // Drop a single leading article / infinitive marker ("to eat" == "eat").
-        val stripped = s.replace(Regex("^(to|a|an|the) "), "")
+        // Drop a single leading article / infinitive marker ("to eat" == "eat", "yang lalu" == "lalu").
+        val stripped = s.replace(leadingMarker, "")
         return stripped.ifBlank { s }
     }
+
+    /**
+     * The ways a meaning may be typed: without its parenthesised note or with the note's words
+     * ("pergi (ke suatu tempat)"), and, for Indonesian, with or without the "-nya" suffix
+     * ("sebelumnya" == "sebelum").
+     */
+    fun meaningForms(text: String): Set<String> {
+        val base = listOf(normalizeMeaning(text), normalizeMeaning(text.replace('(', ' ').replace(')', ' ').replace('（', ' ').replace('）', ' ')))
+        return (base + base.mapNotNull(::withoutNya)).filter { it.isNotEmpty() }.toSet()
+    }
+
+    private fun withoutNya(s: String): String? = if (s.endsWith("nya") && s.length - 3 >= 4) s.dropLast(3) else null
 
     fun checkMeaning(input: String, answers: MeaningAnswers, allowTypos: Boolean = true): Verdict {
         val given = normalizeMeaning(input)
         if (given.isEmpty()) return Verdict.Shake(ShakeReason.Empty)
         if (Kana.hasJapanese(input)) return Verdict.Shake(ShakeReason.KanaInMeaning)
+        val givenForms = meaningForms(input)
 
-        val accepted = answers.accepted.map { it to normalizeMeaning(it) }.filter { it.second.isNotEmpty() }
-        accepted.firstOrNull { it.second == given }?.let { return Verdict.Correct(true, it.first) }
-        if (answers.twin.any { normalizeMeaning(it) == given }) return Verdict.Shake(ShakeReason.OtherWord)
+        val accepted = answers.accepted.flatMap { a -> meaningForms(a).map { a to it } }
+        accepted.firstOrNull { it.second in givenForms }?.let { return Verdict.Correct(true, it.first) }
+        if (answers.twin.any { t -> meaningForms(t).any { it in givenForms } }) return Verdict.Shake(ShakeReason.OtherWord)
         if (!allowTypos) return Verdict.Wrong
 
         val best = accepted.minByOrNull { distance(given, it.second) } ?: return Verdict.Wrong

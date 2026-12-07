@@ -314,6 +314,7 @@ def build(cfg: BuildConfig) -> bool:
             db.execute("INSERT INTO prerequisite VALUES (?,?)", (key, req))
 
     mnemonic_count = _write_mnemonics(db, cfg.content_dir, kanji, {lit: pr for lit, (pr, _) in primary.items()})
+    extra_count = _write_extra_answers(db, cfg.content_dir, {it.item_key for it in items})
 
     # ---- metadata and attribution
     meta = {
@@ -332,6 +333,7 @@ def build(cfg: BuildConfig) -> bool:
 
     ok = validate(db, items, prerequisites)
     log.info("mnemonics loaded: %d", mnemonic_count)
+    log.info("extra answers loaded: %d item(s)", extra_count)
     db.commit()
     db.execute("ANALYZE")
     db.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
@@ -375,6 +377,25 @@ def _write_mnemonics(db: sqlite3.Connection, content_dir: Path, kanji: dict, pri
                         (key, lang_dir.name, kind, text, int(entry.get("draft", True))),
                     )
                     count += 1
+    return count
+
+
+def _write_extra_answers(db: sqlite3.Connection, content_dir: Path, path_keys: set[str]) -> int:
+    """content/answers/<lang>.json: {"k:先": ["sebelum", ...], "w:1387210": [...]}."""
+    root = content_dir / "answers"
+    if not root.exists():
+        return 0
+    known = {k for k in path_keys if not k.startswith("w:")} | {"w:" + k.split(":")[1] for k in path_keys if k.startswith("w:")}
+    count = 0
+    for path in sorted(root.glob("*.json")):
+        for key, answers in json.loads(path.read_text(encoding="utf-8")).items():
+            if key not in known:
+                log.warning("extra answers for %s in %s: not a course item", key, path.name)
+                continue
+            clean = [a.strip() for a in answers if isinstance(a, str) and a.strip()]
+            if clean:
+                db.execute("INSERT OR REPLACE INTO extra_answer VALUES (?,?,?)", (key, path.stem, _j(clean)))
+                count += 1
     return count
 
 

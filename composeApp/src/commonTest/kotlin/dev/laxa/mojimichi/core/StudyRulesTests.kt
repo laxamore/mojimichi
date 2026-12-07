@@ -90,8 +90,24 @@ class SchedulerTest {
         assertEquals(CardState.Learning, c.state)
         assertEquals(t0 + 12 * HOUR_MS, c.due)
         c = scheduler.answer(c, Grade.Good, t0 + 12 * HOUR_MS).card
+        assertEquals(t0 + 36 * HOUR_MS, c.due)
+        c = scheduler.answer(c, Grade.Good, t0 + 36 * HOUR_MS).card
+        assertEquals(t0 + 84 * HOUR_MS, c.due)
+        assertFalse(c.passed)
+        c = scheduler.answer(c, Grade.Good, t0 + 84 * HOUR_MS).card
         assertEquals(CardState.Review, c.state)
-        assertTrue((c.intervalDays ?: 0.0) >= 1.0)
+        assertTrue(c.passed)
+        assertEquals(Stage.Sprout, c.stage)
+    }
+
+    @Test fun lateMistakeInLearningGoesBackOneStep() {
+        var c = scheduler.completeLesson(lesson(), t0).card
+        c = scheduler.answer(c, Grade.Good, t0 + 4 * HOUR_MS).card
+        c = scheduler.answer(c, Grade.Good, t0 + 12 * HOUR_MS).card
+        c = scheduler.answer(c, Grade.Good, t0 + 36 * HOUR_MS).card
+        c = scheduler.answer(c, Grade.Again, t0 + 84 * HOUR_MS).card
+        assertEquals(2, c.learningStep)
+        assertEquals(t0 + 84 * HOUR_MS + DAY_MS, c.due)
     }
 
     @Test fun mistakeInLearningRestartsSteps() {

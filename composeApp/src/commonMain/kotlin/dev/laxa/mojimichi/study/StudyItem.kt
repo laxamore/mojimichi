@@ -76,6 +76,10 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
         return pick("meaning") to pick("reading")
     }
 
+    /** Hidden answers that also count (synonyms, other word forms), plus the English ones when English is accepted. */
+    private suspend fun extras(key: ItemKey, lang: Lang, englishToo: Boolean): List<String> =
+        dict.extraAnswers(key, lang) + if (englishToo && lang != Lang.English) dict.extraAnswers(key, Lang.English) else emptyList()
+
     private suspend fun component(key: ItemKey, lang: Lang, details: Boolean): StudyItem? {
         val c = dict.component(key.text) ?: return null
         val synonyms = study.synonyms(key, lang)
@@ -83,7 +87,7 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
         val meanings = listOf(c.name(lang))
         return StudyItem(
             key = key, display = c.glyph, meanings = meanings, meaningsDraft = false, englishMeanings = listOf(c.nameEn),
-            prompt = Prompt(key, MeaningAnswers(meanings + synonyms + if (lang != Lang.English) listOf(c.nameEn) else emptyList()), null),
+            prompt = Prompt(key, MeaningAnswers(meanings + synonyms + extras(key, lang, englishToo = lang != Lang.English) + if (lang != Lang.English) listOf(c.nameEn) else emptyList()), null),
             speechText = null, readingLabel = null, readingType = null, otherReadings = emptyList(),
             components = emptyList(), kanjiParts = emptyList(), exampleWords = emptyList(),
             kanjiUsingComponent = if (details) dict.kanjiUsingComponent(c.id).take(12) else emptyList(),
@@ -97,15 +101,20 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
         val translated = lang == Lang.Indonesian && !k.meaningsId.isNullOrEmpty()
         val meanings = k.meaningsIn(lang)
         val synonyms = study.synonyms(key, lang)
-        val accepted = meanings + synonyms + if (lang == Lang.Indonesian && (!translated || acceptEnglish)) k.meanings else emptyList()
+        val withEnglish = lang == Lang.Indonesian && (!translated || acceptEnglish)
+        val accepted = meanings + synonyms + extras(key, lang, withEnglish) + if (withEnglish) k.meanings else emptyList()
         val primary = k.primaryReading
-        val allReadings = (k.onReadings.map { Kana.toHiragana(it) } + k.kunReadings).map(AnswerChecker::normalizeReading)
-        val kunStems = k.kunReadings.map { Kana.toHiragana(it.substringBefore('.').replace("-", "")) }
-        val alternatives = (allReadings + kunStems).distinct().filter { it != primary }
+        val on = k.onReadings.map(AnswerChecker::normalizeReading)
+        val kun = k.kunReadings.map(AnswerChecker::normalizeReading) +
+            k.kunReadings.map { Kana.toHiragana(it.substringBefore('.').replace("-", "")) }
+        // Any reading of the taught kind counts (all on'yomi, or every kun'yomi with or without
+        // okurigana); a reading of the other kind shakes.
+        val readingAnswers = (listOfNotNull(primary) + if (k.primaryReadingType == "kun") kun else on).distinct()
+        val alternatives = (on + kun).distinct().filter { it !in readingAnswers }
         val (mm, mr) = mnemonics(key, lang)
         return StudyItem(
             key = key, display = k.literal, meanings = meanings, meaningsDraft = translated && !k.meaningsIdVerified, englishMeanings = k.meanings,
-            prompt = Prompt(key, MeaningAnswers(accepted), primary?.let { ReadingAnswers(listOf(it), alternatives) }),
+            prompt = Prompt(key, MeaningAnswers(accepted), primary?.let { ReadingAnswers(readingAnswers, alternatives) }),
             speechText = primary, readingLabel = primary, readingType = k.primaryReadingType,
             otherReadings = (k.onReadings + k.kunReadings).filter { AnswerChecker.normalizeReading(it) != primary },
             components = if (details) dict.componentsOf(k.literal) else emptyList(),
@@ -133,7 +142,8 @@ class StudyItemFactory(private val dict: DictionaryRepository, private val study
         val verified = senses.all { it.translated == null || it.translationVerified }
         val meanings = if (translated) translatedSenses else english
         val synonyms = study.synonyms(key, lang)
-        val accepted = meanings + synonyms + if (lang == Lang.Indonesian && (!translated || acceptEnglish)) english else emptyList()
+        val withEnglish = lang == Lang.Indonesian && (!translated || acceptEnglish)
+        val accepted = meanings + synonyms + extras(key, lang, withEnglish) + if (withEnglish) english else emptyList()
         val reading = readings.first()
         val (mm, mr) = mnemonics(key, lang)
         // A word spelled like another course word: that word's answers shake instead of failing.

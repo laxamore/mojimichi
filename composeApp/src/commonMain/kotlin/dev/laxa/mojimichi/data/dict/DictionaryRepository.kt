@@ -297,6 +297,12 @@ class DictionaryRepository(
         db.pathQueries.mnemonicsFor(key.raw, lang.code).executeAsList().associate { it.kind to (it.text to (it.draft == 1L)) }
     }
 
+    /** Answers that also count as correct for [key] in [lang] (a word's apply to all its forms). */
+    suspend fun extraAnswers(key: ItemKey, lang: Lang): List<String> = withContext(io) {
+        val k = key.entSeq?.let { "w:$it" } ?: key.raw
+        db.pathQueries.extraAnswers(k, lang.code).executeAsOneOrNull()?.let { json.decodeFromString<List<String>>(it) }.orEmpty()
+    }
+
     suspend fun meta(key: String): String? = withContext(io) { db.pathQueries.metaValue(key).executeAsOneOrNull() }
 
     suspend fun attributions(): List<Attribution> = withContext(io) {

@@ -1,6 +1,9 @@
 package dev.laxa.mojimichi
 
 import app.cash.sqldelight.driver.jdbc.sqlite.JdbcSqliteDriver
+import dev.laxa.mojimichi.core.answer.AnswerChecker
+import dev.laxa.mojimichi.core.answer.ShakeReason
+import dev.laxa.mojimichi.core.answer.Verdict
 import dev.laxa.mojimichi.core.model.ItemKey
 import dev.laxa.mojimichi.core.model.ItemType
 import dev.laxa.mojimichi.core.model.Lang
@@ -30,6 +33,7 @@ import java.util.zip.GZIPOutputStream
 import kotlin.test.BeforeTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertIs
 import kotlin.test.assertNotNull
 import kotlin.test.assertNull
 import kotlin.test.assertTrue
@@ -131,10 +135,26 @@ class IntegrationTest {
         val factory = StudyItemFactory(dict, study)
         val kanji = assertNotNull(factory.build(ItemKey.kanji("生"), Lang.English, true))
         assertTrue("life" in kanji.prompt.meanings.accepted)
-        assertEquals(listOf("せい"), kanji.prompt.readings?.accepted)
+        // Every on'yomi counts when an on'yomi is taught; a kun'yomi shakes.
+        assertEquals(listOf("せい", "しょう"), kanji.prompt.readings?.accepted)
+        assertIs<Verdict.Correct>(AnswerChecker.checkReading("しょう", kanji.prompt.readings!!))
+        assertEquals(Verdict.Shake(ShakeReason.OtherReading), AnswerChecker.checkReading("いきる", kanji.prompt.readings!!))
         val word = assertNotNull(factory.build(ItemKey.word(1206900, "学生"), Lang.English, true))
         assertEquals("がくせい", word.speechText)
         assertTrue(word.furigana!!.isNotEmpty())
+    }
+
+    @Test fun kunReadingAcceptedWithOrWithoutOkurigana() = runBlocking {
+        if (!ready) return@runBlocking
+        val au = assertNotNull(StudyItemFactory(dict, study).build(ItemKey.kanji("逢"), Lang.English, true)).prompt.readings!!
+        assertIs<Verdict.Correct>(AnswerChecker.checkReading("あ", au))
+        assertIs<Verdict.Correct>(AnswerChecker.checkReading("あう", au))
+    }
+
+    @Test fun indonesianSakiAcceptsSebelum() = runBlocking {
+        if (!ready) return@runBlocking
+        val saki = assertNotNull(StudyItemFactory(dict, study).build(ItemKey.word(1387210, "先"), Lang.Indonesian, false))
+        assertIs<Verdict.Correct>(AnswerChecker.checkMeaning("sebelum", saki.prompt.meanings))
     }
 
     @Test fun sameSpellingWordsKnowEachOther() = runBlocking {

@@ -24,6 +24,14 @@ CREATE TABLE mnemonic (
     PRIMARY KEY (item_key, lang, kind)
 ) WITHOUT ROWID;
 
+-- More answers that count as correct but aren't shown: synonyms, other word forms, spellings.
+CREATE TABLE extra_answer (
+    item_key TEXT NOT NULL,             -- c:<id> | k:<kanji> | w:<ent_seq> (every form of the word)
+    lang TEXT NOT NULL,                 -- 'en' | 'id'
+    answers TEXT NOT NULL,              -- JSON list of strings
+    PRIMARY KEY (item_key, lang)
+) WITHOUT ROWID;
+
 CREATE TABLE meta (
     key TEXT NOT NULL PRIMARY KEY,
     value TEXT NOT NULL
@@ -55,6 +63,9 @@ WHERE item_type = 'word' AND item_key != :key
 
 mnemonicsFor:
 SELECT * FROM mnemonic WHERE item_key = ? AND lang = ?;
+
+extraAnswers:
+SELECT answers FROM extra_answer WHERE item_key = ? AND lang = ?;
 
 metaValue:
 SELECT value FROM meta WHERE key = ?;

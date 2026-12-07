@@ -93,6 +93,10 @@ class StudyService(
         val s = settingsRepo.current()
         val path = path()
         val progression = Progression(path)
+        // Cards that graduated before passing meant finishing the learning steps (it used to take a
+        // week-long interval) count as passed now.
+        val graduated = study.allCards().filter { it.state == CardState.Review && !it.passed }
+        if (graduated.isNotEmpty()) study.saveAll(graduated.map { it.copy(passed = true) })
         val passed = study.passedKeys()
         val skipped = study.levelSkips().filter { it.status == "passed" }.map { it.level }.toSet()
         val level = progression.levelAfterLevelUps(s.currentLevel, passed, skipped)

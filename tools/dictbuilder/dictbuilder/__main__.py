@@ -55,10 +55,18 @@ def main(argv: list[str] | None = None) -> int:
     p_tr.add_argument("--limit", type=int, help="translate at most this many items (for a pilot)")
     p_tr.add_argument("--direct", action="store_true", help="regular calls instead of the Batch API (twice the price, no queue)")
 
+    p_ans = sub.add_parser("draft-answers", help="draft extra accepted answers for course items (uses API credits)")
+    p_ans.add_argument("lang", choices=["en", "id"])
+    p_ans.add_argument("what", nargs="?", default="all", choices=["all", "components", "kanji", "words"])
+    p_ans.add_argument("--model", default="claude-opus-5-5", choices=["claude-opus-5-5", "claude-sonnet-5-5"])
+    p_ans.add_argument("--effort", default="medium", choices=["low", "medium", "high"])
+    p_ans.add_argument("--chunk-size", type=int, default=40, help="items per request (default 40)")
+    p_ans.add_argument("--limit", type=int, help="draft at most this many items (for a pilot)")
+
     p_cov = sub.add_parser("coverage", help="report translation and mnemonic coverage per language")
     p_cov.add_argument("--write", action="store_true", help="write docs/COVERAGE.md instead of printing")
 
-    for p in (p_brief, p_check, p_gen, p_tr, p_cov):
+    for p in (p_brief, p_check, p_gen, p_tr, p_ans, p_cov):
         p.add_argument("--db", type=Path, default=DEFAULT_OUT)
 
     for p in (p_fetch, p_build):
@@ -107,6 +115,15 @@ def main(argv: list[str] | None = None) -> int:
         translate(
             args.db, DEFAULT_CONTENT, TOOL_DIR / "generation-log.jsonl", args.what, args.model, args.effort,
             args.chunk_size or (100 if args.what == "kanji" else 40), args.limit, use_batch=not args.direct,
+        )
+        return 0
+
+    if args.command == "draft-answers":
+        from .answers import draft_answers
+
+        draft_answers(
+            args.db, DEFAULT_CONTENT, TOOL_DIR / "generation-log.jsonl", args.lang, args.what, args.model, args.effort,
+            args.chunk_size, args.limit,
         )
         return 0
 

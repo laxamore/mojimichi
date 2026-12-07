@@ -52,13 +52,15 @@ data class Card(
             CardState.Lesson -> Stage.Lesson
             CardState.Verify -> Stage.Seed
             CardState.Learning, CardState.Relearning -> Stage.Seed
-            CardState.Suspended, CardState.Review -> Stage.forInterval(intervalDays ?: 0.0)
+            CardState.Suspended, CardState.Review ->
+                Stage.forInterval(intervalDays ?: 0.0).let { if (passed && it == Stage.Seed) Stage.Sprout else it }
         }
 }
 
 /**
- * Display stages, derived from the interval: a card grows from a seed into a forest. Sprout (a week
- * or more) is the "passed" mark that unlocks later items.
+ * Display stages, derived from the interval: a card grows from a seed into a forest. Sprout is the
+ * "passed" mark that unlocks later items: a card reaches it when it finishes its learning steps
+ * (or proves itself in an exam), even if its first interval is under a week.
  */
 enum class Stage {
     Lesson, Seed, Sprout, Bloom, Tree, Forest;
@@ -75,10 +77,10 @@ enum class Stage {
 }
 
 data class SchedulerConfig(
-    val learningStepsMs: List<Long> = listOf(4 * HOUR_MS, 8 * HOUR_MS),
+    /** About 3.5 days from lesson to passing when every answer is right. */
+    val learningStepsMs: List<Long> = listOf(4 * HOUR_MS, 8 * HOUR_MS, DAY_MS, 2 * DAY_MS),
     val relearningStepsMs: List<Long> = listOf(8 * HOUR_MS),
     val leechLapses: Int = 6,
-    val guruDays: Double = 7.0,
 )
 
 /** The outcome of answering a card: its new state and what to log. */
@@ -120,9 +122,12 @@ class Scheduler(
         val next = when (card.state) {
             CardState.Learning, CardState.Relearning -> {
                 val steps = if (card.state == CardState.Learning) config.learningStepsMs else config.relearningStepsMs
-                val newS = fsrs.shortTermStability(s, grade)
+                // Steps of a day or more are real recall, not same-day repetition.
+                val newS = if (elapsed >= 1.0) fsrs.recallStability(d, s, fsrs.retrievability(elapsed, s), grade) else fsrs.shortTermStability(s, grade)
                 if (grade == Grade.Again) {
-                    card.copy(stability = newS, difficulty = newD, learningStep = 0, due = now + steps.first())
+                    // A miss goes back one step, not to the start, so a late slip doesn't cost days.
+                    val back = (card.learningStep - 1).coerceAtLeast(0)
+                    card.copy(stability = fsrs.shortTermStability(s, grade), difficulty = newD, learningStep = back, due = now + steps[back])
                 } else if (card.learningStep + 1 < steps.size) {
                     card.copy(stability = newS, difficulty = newD, learningStep = card.learningStep + 1, due = now + steps[card.learningStep + 1])
                 } else {
@@ -193,8 +198,9 @@ class Scheduler(
         )
     }
 
+    /** A card passes when it graduates from its learning steps; passing is never taken back. */
     private fun markPassed(card: Card): Card =
-        if (!card.passed && card.state == CardState.Review && (card.intervalDays ?: 0.0) >= config.guruDays) card.copy(passed = true) else card
+        if (!card.passed && card.state == CardState.Review) card.copy(passed = true) else card
 
     /** Spreads reviews by up to ±5% (deterministic per item) so items learned together don't stay together. */
     private fun fuzz(days: Double, key: ItemKey): Double {

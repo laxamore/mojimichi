@@ -10,6 +10,7 @@ every learner who meets that kanji.
 |---|---|---|
 | Report something wrong | GitHub issues | The flag icon in the app, or a [new issue](../../issues/new/choose) |
 | Fix an Indonesian meaning | `content/translations/id/` | Pull request ([below](#indonesian-meanings)) |
+| Make a right answer count | `content/answers/` | Pull request ([below](#extra-answers)) |
 | Improve or review a mnemonic | `content/mnemonics/` | Pull request ([below](#mnemonics)) |
 | Fix an English meaning, reading, stroke order or pitch accent | Upstream data (JMdict, KANJIDIC2, KanjiVG, Kanjium) | Report it upstream ([below](#english-meanings-readings-and-other-dictionary-data)) |
 | Rename a component or a sound keyword | `content/components.toml`, `content/sound_keywords.toml` | Open an issue first |
@@ -84,6 +85,23 @@ Guidelines:
 - Don't edit `source_en`: it records what was translated.
 - When you have checked an entry (or a word's senses), set `"verified": true`. The "translated"
   tag then disappears in the app. Only verify what you have actually checked.
+
+## Extra answers
+
+Learners type meanings from memory, so besides the meanings shown, other right answers should
+count: synonyms, other forms of the same word, other spellings. These live in
+`content/answers/<lang>.json` (`en.json`, `id.json`), keyed like the mnemonics plus `w:<entry number>`
+for words (it applies to every spelling of the word). They are accepted but never shown.
+
+```json
+"w:1387210": ["sebelum", "dahulu", "dulu", "terlebih dahulu"],
+"k:先": ["dahulu", "duluan", "terdahulu"]
+```
+
+The app already ignores case, punctuation, notes in parentheses, a leading "to"/"a"/"the" or
+"yang", a trailing "-nya", and small typos, so don't add variants that differ only in those.
+Add only answers that really mean what the item means. The first lists were drafted by AI
+(`python3 -m dictbuilder draft-answers id`), so if you see a wrong one, removing it is just as useful.
 
 ## Mnemonics
 

@@ -55,6 +55,22 @@ class AnswerCheckerTest {
     @Test fun infinitiveMarkerIgnored() { assertIs<Verdict.Correct>(AnswerChecker.checkMeaning("To Eat", eat)) }
     @Test fun parenthesesIgnored() { assertIs<Verdict.Correct>(AnswerChecker.checkMeaning("live on", eat)) }
 
+    @Test fun parenthesisedNoteMayBeTyped() {
+        assertIs<Verdict.Correct>(AnswerChecker.checkMeaning("pergi ke suatu tempat", MeaningAnswers(listOf("pergi (ke suatu tempat)"))))
+    }
+
+    @Test fun indonesianNyaSuffixIgnored() {
+        val saki = MeaningAnswers(listOf("lebih dulu", "sebelumnya", "lalu"))
+        assertEquals(Verdict.Correct(true, "sebelumnya"), AnswerChecker.checkMeaning("sebelum", saki))
+        assertIs<Verdict.Correct>(AnswerChecker.checkMeaning("depannya", MeaningAnswers(listOf("depan"))))
+        // Short words that merely end in "nya" keep their ending.
+        assertEquals(Verdict.Wrong, AnswerChecker.checkMeaning("ta", MeaningAnswers(listOf("tanya"))))
+    }
+
+    @Test fun indonesianYangIgnored() {
+        assertIs<Verdict.Correct>(AnswerChecker.checkMeaning("lalu", MeaningAnswers(listOf("yang lalu"))))
+    }
+
     @Test fun shortAnswersNeedExactMatch() {
         assertEquals(Verdict.Wrong, AnswerChecker.checkMeaning("eet", eat))
     }
