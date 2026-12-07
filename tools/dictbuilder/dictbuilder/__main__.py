@@ -58,7 +58,8 @@ def main(argv: list[str] | None = None) -> int:
     p_ans = sub.add_parser("draft-answers", help="draft extra accepted answers for course items (uses API credits)")
     p_ans.add_argument("lang", choices=["en", "id"])
     p_ans.add_argument("what", nargs="?", default="all", choices=["all", "components", "kanji", "words"])
-    p_ans.add_argument("--model", default="deepseek-flash", choices=["deepseek-flash", "claude-opus-5-5", "claude-sonnet-5-5"])
+    p_ans.add_argument("--model", default="deepseek-flash", choices=["deepseek-flash", "deepseek-v4.1-flash-1017", "claude-opus-5-5", "claude-sonnet-5-5"],
+                       help="deepseek-flash: DeepSeek's API (DEEPSEEK_API_KEY); deepseek-v4.1-flash-1017: Experiential Labs (EXPLABS_API_KEY)")
     p_ans.add_argument("--effort", default="high", choices=["low", "medium", "high"], help="DeepSeek supports low and high")
     p_ans.add_argument("--chunk-size", type=int, default=40, help="items per request (default 40)")
     p_ans.add_argument("--limit", type=int, help="draft at most this many items (for a pilot)")

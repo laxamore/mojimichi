@@ -17,10 +17,10 @@ import threading
 import time
 import urllib.error
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from .generate import Usage, _parse_json_text
+from .generate import PRICES, Usage, _parse_json_text
 
 log = logging.getLogger(__name__)
 
@@ -157,7 +157,12 @@ def _params(model: str, effort: str, lang: str, message: str) -> dict:
     }
 
 
-DEEPSEEK_URL = "https://api.deepseek.com/chat/completions"
+# OpenAI-style chat APIs: model -> (endpoint, environment variable holding the key).
+OPENAI_STYLE = {
+    "deepseek-flash": ("https://api.deepseek.com/chat/completions", "DEEPSEEK_API_KEY"),
+    # The same model through the Experiential Labs gateway.
+    "deepseek-v4.1-flash-1017": ("https://api.experientiallabs.ai/v1/chat/completions", "EXPLABS_API_KEY"),
+}
 JSON_REPLY = (
     '\nReply with only a JSON object: {"items": [{"key": "<the item key>", "answers": ["..."]}]}, '
     "one entry per item, in the order given.\n"
@@ -168,8 +173,9 @@ class OutOfCredit(RuntimeError):
     """The account has no balance left: no point sending the remaining requests."""
 
 
-def _deepseek(model: str, effort: str, lang: str, message: str, usage: Usage) -> list[dict]:
-    """One request to DeepSeek's OpenAI-style chat API, in JSON mode."""
+def _openai_style(model: str, effort: str, lang: str, message: str, usage: Usage) -> list[dict]:
+    """One request to an OpenAI-style chat API, in JSON mode."""
+    url, key_var = OPENAI_STYLE[model]
     body = json.dumps({
         "model": model,
         "messages": [
@@ -180,18 +186,19 @@ def _deepseek(model: str, effort: str, lang: str, message: str, usage: Usage) ->
         "reasoning_effort": effort,
         "max_tokens": 32000,
     }).encode()
-    headers = {"Authorization": f"Bearer {os.environ['DEEPSEEK_API_KEY']}", "Content-Type": "application/json"}
+    headers = {"Authorization": f"Bearer {os.environ[key_var]}", "Content-Type": "application/json"}
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(urllib.request.Request(DEEPSEEK_URL, body, headers), timeout=900) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, body, headers), timeout=900) as r:
                 data = json.load(r)
             break
         except (urllib.error.URLError, TimeoutError) as e:
             detail = e.read().decode(errors="replace")[:300] if isinstance(e, urllib.error.HTTPError) else ""
-            if isinstance(e, urllib.error.HTTPError) and e.code == 402:
-                raise OutOfCredit(f"DeepSeek: {detail}") from e
+            # DeepSeek says 402; the Experiential Labs gateway says 429 "insufficient_credits".
+            if isinstance(e, urllib.error.HTTPError) and (e.code == 402 or "insufficient_credits" in detail):
+                raise OutOfCredit(f"{model}: {detail}") from e
             if isinstance(e, urllib.error.HTTPError) and e.code in (400, 401, 403) or attempt == 3:
-                raise RuntimeError(f"DeepSeek: {e} {detail}") from e
+                raise RuntimeError(f"{model}: {e} {detail}") from e
             time.sleep(10 * (attempt + 1))
     u = data.get("usage", {})
     usage.input += u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
@@ -206,10 +213,10 @@ def _deepseek(model: str, effort: str, lang: str, message: str, usage: Usage) ->
 def draft_answers(
     db_path: Path, content_dir: Path, log_path: Path, lang: str, what: str, model: str, effort: str, chunk_size: int, limit: int | None,
 ) -> float:
-    deepseek = model.startswith("deepseek")
-    if not deepseek:
+    openai_style = model in OPENAI_STYLE
+    if not openai_style:
         import anthropic
-    client = None if deepseek else anthropic.Anthropic(max_retries=4)
+    client = None if openai_style else anthropic.Anthropic(max_retries=4)
     db = sqlite3.connect(db_path)
     out_path = content_dir / "answers" / f"{lang}.json"
     existing = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {}
@@ -231,8 +238,8 @@ def draft_answers(
             return []
         message = "\n".join([f"Items ({len(chunk)}):", ""] + [f"- key {it['id']}: {it['brief']}" for it in chunk])
         try:
-            if deepseek:
-                return _deepseek(model, effort, lang, message, usage)
+            if openai_style:
+                return _openai_style(model, effort, lang, message, usage)
             with client.messages.stream(**_params(model, effort, lang, message)) as stream:
                 reply = stream.get_final_message()
             usage.add(reply.usage)
@@ -254,22 +261,25 @@ def draft_answers(
         chunks = [pending[i : i + chunk_size] for i in range(0, len(pending), chunk_size)]
         log.info("round %d: %d request(s)", round_no, len(chunks))
         with ThreadPoolExecutor(max_workers=8) as pool:
-            for rows in pool.map(one, chunks):
-                for row in rows:
+            for n, future in enumerate(as_completed([pool.submit(one, c) for c in chunks]), start=1):
+                for row in future.result():
                     it = by_id.get(str(row.get("key", "")).strip())
                     if it and isinstance(row.get("answers"), list):
                         done[it["key"]] = clean(it, row["answers"])
-        # Save after each round so an interrupted run keeps what it paid for.
-        existing.update(done)
-        out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_text(json.dumps(existing, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+                # Save every few requests so an interrupted run keeps what it paid for.
+                if n % 10 == 0 or n == len(chunks):
+                    existing.update(done)
+                    out_path.parent.mkdir(parents=True, exist_ok=True)
+                    out_path.write_text(json.dumps(existing, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+                    log.info("%d/%d request(s) done, %d item(s) saved", n, len(chunks), len(done))
         if stop.is_set():
             break
 
     missing = [it["key"] for it in items if it["key"] not in done]
     if missing:
         log.warning("%d item(s) without a response: %s", len(missing), ", ".join(missing[:20]))
-    cost = usage.cost(model, batch=False)
+    # Gateway prices aren't known here: estimate with DeepSeek's own.
+    cost = usage.cost(model if model in PRICES else "deepseek-flash", batch=False)
     with log_path.open("a", encoding="utf-8") as f:
         f.write(json.dumps({"answers": f"{lang}/{what}", "items": len(done), "model": model, "batch": False, "usage": usage.__dict__, "usd": round(cost, 4)}) + "\n")
     log.info("%s/%s: %d item(s); tokens in %d / out %d -> about $%.2f", lang, what, len(done), usage.input, usage.output, cost)
