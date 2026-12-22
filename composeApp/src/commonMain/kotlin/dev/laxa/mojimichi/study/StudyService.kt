@@ -102,10 +102,18 @@ class StudyService(
         val level = progression.levelAfterLevelUps(s.currentLevel, passed, skipped)
         if (level != s.currentLevel) settingsRepo.update { it.copy(currentLevel = level) }
 
-        val existing = study.allCards()
+        var existing = study.allCards()
+        if (!s.learnComponents) {
+            // Components already in study rest while the setting is off (they keep their progress).
+            val active = existing.filter { it.type == ItemType.Component && it.state != CardState.Suspended }
+            if (active.isNotEmpty()) {
+                study.saveAll(active.map { it.copy(state = CardState.Suspended) })
+                existing = study.allCards()
+            }
+        }
         val unlocked = existing.filter { it.skill == Skill.Recognition }.map { it.key }.toSet()
         val now = clock.now()
-        val fresh = progression.newlyUnlocked(ProgressSnapshot(level, unlocked, passed, s.extraVocabulary)).map { item ->
+        val fresh = progression.newlyUnlocked(ProgressSnapshot(level, unlocked, passed, s.extraVocabulary, s.learnComponents)).map { item ->
             Card(key = item.key, skill = Skill.Recognition, level = item.level, state = CardState.Lesson, unlockedAt = now, cachedText = item.key.text)
         }
         if (fresh.isNotEmpty()) study.saveAll(fresh)
@@ -187,7 +195,7 @@ class StudyService(
     }
 
     private fun seedCount(cards: List<Card>) =
-        cards.count { it.skill == Skill.Recognition && it.state != CardState.Lesson && it.state != CardState.Verify && it.stage == Stage.Seed }
+        cards.count { it.skill == Skill.Recognition && it.state in REVIEWABLE && it.state != CardState.Verify && it.stage == Stage.Seed }
 
     private fun writingSeedCount(cards: List<Card>) =
         cards.count { it.skill == Skill.Writing && it.state != CardState.Lesson && it.stage == Stage.Seed }
@@ -426,6 +434,21 @@ class StudyService(
         if (study.card(key) != null) return@withLock
         val now = clock.now()
         study.save(Card(key, Skill.Recognition, path().item(key)?.level, CardState.Lesson, unlockedAt = now, cachedText = key.text))
+    }
+
+    /**
+     * Turns component study on or off. Off suspends every component card; on brings the suspended
+     * ones back where they were, and the components of reached levels unlock again.
+     */
+    suspend fun setLearnComponents(on: Boolean) {
+        mutex.withLock {
+            settingsRepo.update { it.copy(learnComponents = on) }
+            if (on) {
+                val resting = study.allCards().filter { it.type == ItemType.Component && it.state == CardState.Suspended }
+                study.saveAll(resting.map { it.copy(state = if (it.stability == null) CardState.Lesson else CardState.Review) })
+            }
+        }
+        sync()
     }
 
     suspend fun suspend(key: ItemKey, suspended: Boolean) = mutex.withLock {

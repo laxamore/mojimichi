@@ -425,6 +425,8 @@ object IdStrings : Strings {
     }
     override val extraVocab = "Kosakata tambahan"
     override val extraVocabBody = "Sekitar tiga kata tambahan per kanji, setelah kanji mencapai Tunas."
+    override val learnComponents = "Pelajari nama komponen"
+    override val learnComponentsBody = "Mati: tanpa pelajaran dan ulasan komponen, dan kanji terbuka tanpa menunggunya. Halaman kanji dan jembatan keledai tetap menampilkan bagian-bagiannya."
     override val writingEnabled = "Ulasan menulis"
     override val writingEnabledBody = "Tulis tiap kanji dari ingatan setelah kamu bisa membacanya."
     override val strictnessTitle = "Pemeriksaan goresan"

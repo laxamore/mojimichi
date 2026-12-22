@@ -425,6 +425,8 @@ object JaStrings : Strings {
     }
     override val extraVocab = "語彙を増やす"
     override val extraVocabBody = "漢字が「芽」に達したあと、漢字ごとに3語ほど追加します。"
+    override val learnComponents = "部品の名前を学ぶ"
+    override val learnComponentsBody = "オフにすると部品のレッスンと復習がなくなり、漢字は部品を待たずに解放されます。漢字のページと覚え方には部品がそのまま表示されます。"
     override val writingEnabled = "書き取りの復習"
     override val writingEnabledBody = "読めるようになった漢字を何も見ずに書きます。"
     override val strictnessTitle = "画の判定"

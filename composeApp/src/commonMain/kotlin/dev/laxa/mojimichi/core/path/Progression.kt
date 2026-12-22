@@ -32,6 +32,8 @@ data class ProgressSnapshot(
     /** Items that count as passed (Sprout reached, or proven in an exam). */
     val passed: Set<ItemKey>,
     val extraVocabulary: Boolean,
+    /** Off: components get no cards and don't hold back the kanji built from them. */
+    val learnComponents: Boolean = true,
 )
 
 /**
@@ -59,7 +61,10 @@ class Progression(private val path: LearningPath, private val levelUpShare: Doub
             item.level <= progress.currentLevel &&
                 item.key !in progress.unlocked &&
                 (!item.extraTrack || progress.extraVocabulary) &&
-                path.prerequisitesOf(item.key).all { it in progress.passed || path.item(it) == null }
+                (progress.learnComponents || item.type != ItemType.Component) &&
+                path.prerequisitesOf(item.key).all {
+                    it in progress.passed || path.item(it) == null || (!progress.learnComponents && it.type == ItemType.Component)
+                }
         }
 
     fun levelProgress(level: Int, passed: Set<ItemKey>): LevelProgress {

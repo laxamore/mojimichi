@@ -321,6 +321,8 @@ interface Strings {
     fun reviewOrderName(o: ReviewOrder): String
     val extraVocab: String
     val extraVocabBody: String
+    val learnComponents: String
+    val learnComponentsBody: String
     val writingEnabled: String
     val writingEnabledBody: String
     val strictnessTitle: String

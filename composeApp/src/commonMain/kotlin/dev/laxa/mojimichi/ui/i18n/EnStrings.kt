@@ -428,6 +428,8 @@ object EnStrings : Strings {
     }
     override val extraVocab = "More vocabulary"
     override val extraVocabBody = "About three extra words per kanji, after the kanji reaches Sprout."
+    override val learnComponents = "Learn component names"
+    override val learnComponentsBody = "Off: no component lessons or reviews, and kanji unlock without them. Kanji pages and mnemonics still show the parts."
     override val writingEnabled = "Writing reviews"
     override val writingEnabledBody = "Write each kanji from memory once you can read it."
     override val strictnessTitle = "Stroke checking"

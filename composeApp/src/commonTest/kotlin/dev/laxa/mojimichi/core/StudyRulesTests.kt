@@ -209,6 +209,11 @@ class ProgressionTest {
         assertEquals(2, prog.levelAfterLevelUps(1, setOf(ItemKey("k:口"), ItemKey("k:日")), emptySet()))
     }
 
+    @Test fun withoutComponentsKanjiUnlockAtOnce() {
+        val p = ProgressSnapshot(1, emptySet(), emptySet(), false, learnComponents = false)
+        assertEquals(listOf("k:口", "k:日"), Progression(path()).newlyUnlocked(p).map { it.key.raw })
+    }
+
     @Test fun skippedLevelsAreJumped() { assertEquals(2, Progression(path()).levelAfterLevelUps(1, emptySet(), setOf(1))) }
 
     @Test fun extraTrackOnlyWhenEnabled() {

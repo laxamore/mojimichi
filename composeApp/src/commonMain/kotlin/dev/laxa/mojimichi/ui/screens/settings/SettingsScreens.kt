@@ -83,6 +83,8 @@ class SettingsViewModel(private val repo: SettingsRepository, private val servic
         service.sync()
     }
 
+    fun setLearnComponents(on: Boolean) = viewModelScope.launch { service.setLearnComponents(on) }
+
     fun setVacation(on: Boolean) = viewModelScope.launch { if (on) service.startVacation() else service.endVacation() }
 }
 
@@ -114,6 +116,7 @@ fun SettingsScreen(onBackup: () -> Unit, onAbout: () -> Unit, vm: SettingsViewMo
         }
         Choice(s.reviewOrder, ReviewOrder.entries, settings.reviewOrder, s::reviewOrderName) { v -> vm.update { it.copy(reviewOrder = v) } }
         Toggle(s.extraVocab, s.extraVocabBody, settings.extraVocabulary) { v -> vm.update { it.copy(extraVocabulary = v) } }
+        Toggle(s.learnComponents, s.learnComponentsBody, settings.learnComponents) { v -> vm.setLearnComponents(v) }
         Toggle(s.vacation, s.vacationBody, settings.vacationStartedAt > 0) { v -> vm.setVacation(v) }
 
         SectionTitle(s.sectionWriting)

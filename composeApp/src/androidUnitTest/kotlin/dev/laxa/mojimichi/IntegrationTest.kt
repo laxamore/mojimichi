@@ -130,6 +130,33 @@ class IntegrationTest {
         assertTrue(study.passedKeys().any { it.type == ItemType.Kanji })
     }
 
+    @Test fun componentsCanBeTurnedOff() = runBlocking {
+        if (!ready) return@runBlocking
+        service.sync()
+        val components = study.allCards().filter { it.type == ItemType.Component }
+        assertTrue(components.isNotEmpty())
+        val levelOne = dict.learningPath().kanjiInLevel(1)
+        val lockedKanji = levelOne.count { k -> study.card(k.key) == null }
+        assertTrue(lockedKanji > 0)
+        // One component already in reviews keeps its progress while it rests.
+        service.completeLessons(listOf(components.first().key))
+
+        service.setLearnComponents(false)
+        val cards = study.allCards()
+        assertTrue(cards.filter { it.type == ItemType.Component }.all { it.state == CardState.Suspended })
+        // Kanji that only needed components unlock at once; kanji built from other kanji still wait for those.
+        val path = dict.learningPath()
+        val onlyComponents = levelOne.filter { k -> path.prerequisitesOf(k.key).all { it.type == ItemType.Component } }
+        assertTrue(onlyComponents.size > levelOne.size - lockedKanji)
+        assertTrue(onlyComponents.all { k -> cards.any { it.key == k.key } })
+        assertTrue(service.nextLessonBatch().none { it.type == ItemType.Component })
+
+        service.setLearnComponents(true)
+        val back = study.allCards().filter { it.type == ItemType.Component }
+        assertEquals(CardState.Review, back.first { it.key == components.first().key }.state)
+        assertTrue(back.filter { it.key != components.first().key }.all { it.state == CardState.Lesson })
+    }
+
     @Test fun studyItemsHaveAnswers() = runBlocking {
         if (!ready) return@runBlocking
         val factory = StudyItemFactory(dict, study)

@@ -38,6 +38,8 @@ data class AppSettings(
     /** Keep the learner's own ink for accepted strokes instead of redrawing the model stroke. */
     val writingFreehand: Boolean = false,
     val extraVocabulary: Boolean = false,
+    /** Off: no component lessons or reviews, and kanji don't wait for their components. */
+    val learnComponents: Boolean = true,
     val examSeconds: Int = 30,
     val examPassPercent: Int = 90,
     val verificationsPerDay: Int = 40,
@@ -108,6 +110,7 @@ class SettingsRepository(
                 writingStrictness = m["writing_strictness"]?.let { v -> Strictness.entries.firstOrNull { it.name == v } } ?: d.writingStrictness,
                 writingFreehand = bool("writing_freehand", d.writingFreehand),
                 extraVocabulary = bool("extra_vocabulary", d.extraVocabulary),
+                learnComponents = bool("learn_components", d.learnComponents),
                 examSeconds = int("exam_seconds", d.examSeconds),
                 examPassPercent = int("exam_pass_percent", d.examPassPercent),
                 verificationsPerDay = int("verifications_per_day", d.verificationsPerDay),
@@ -140,6 +143,7 @@ class SettingsRepository(
             "writing_strictness" to s.writingStrictness.name,
             "writing_freehand" to s.writingFreehand.toString(),
             "extra_vocabulary" to s.extraVocabulary.toString(),
+            "learn_components" to s.learnComponents.toString(),
             "exam_seconds" to s.examSeconds.toString(),
             "exam_pass_percent" to s.examPassPercent.toString(),
             "verifications_per_day" to s.verificationsPerDay.toString(),
